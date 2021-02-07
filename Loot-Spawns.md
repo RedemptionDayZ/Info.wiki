@@ -13,3 +13,5 @@ This page will just detail where to find select important items.
 | Raiding Firefighter Axe| `Farm` `Industrial` `Fire Station` |
 | Raiding SledgeHammer | `Farm` `Village` `Industrial` |
 | Raiding Hacksaw | `Farm` `Industrial` |
+| Weed Seed Packs (all varieties) | `Town` `Village` `Farm` `Hunting` |
+
