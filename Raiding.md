@@ -1,6 +1,6 @@
 # Raiding
 
-This section will talk about the mechanics behind raiding. To see the rules please see #server-rules in Discord.
+This section will talk about the mechanics behind raiding. To see the rules please see [#server-rules](https://discord.com/channels/715233593475072080/715274744097800244/802608750149238814) in Discord.
 
 ## Raid Tools
 
