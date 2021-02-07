@@ -3,7 +3,7 @@ This section will talk about the mechanics behind raiding. To see the rules plea
 ## Raid Tools
 
 - Raiding Hatchet ( Industrial, Village, Farm )
-- Raiding Fireaxe ( Industrial + Fire stations, Farm )
+- Raiding Fireaxe ( Industrial, Fire stations, Farm )
 - Raiding Sledgehammer ( Industrial, Village, Farm )
 - Raiding Hacksaw ( Industrial, Farm )
 - Breaching Charge ( Crafted )
