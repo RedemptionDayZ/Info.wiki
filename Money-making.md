@@ -81,7 +81,7 @@ Here is a list with them ordered from rarest to most common
 - Nomad
 - Black Frost
 
-Each pack of seeds contains 9 seeds.
+Each pack of seeds contains 9 seeds. Where they spawn can be found [here](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns).
 
 ### Setup
 
