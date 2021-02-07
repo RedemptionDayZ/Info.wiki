@@ -1,0 +1,15 @@
+This page will just detail where to find select important items.
+
+| Item | Locations |
+|---|---|
+| Sulphur Powder | `Police` `Military` `Tier 1` `Tier 2` |
+| Charcoal Powder | `Police` `Military` `Tier 1` `Tier 2` |
+| Burlap Sack | `Industrial` `Farm` |
+| Handheld Transceiver | `Police` `Military` `Medic` `Firefighter` `Tier 1` (also buyable at traders) |
+| C4 Stick | `Military` `Tier 4` |
+| Duct Tape | `Industrial` `Farm` `Town` `Village` (also buyable at traders) |
+| Electrical Repair Kit | `Industrial` |
+| Raiding Hatchet | `Farm` `Village` `Industrial` |
+| Raiding Firefighter Axe| `Farm` `Industrial` `Fire Station` |
+| Raiding SledgeHammer | `Farm` `Village` `Industrial` |
+| Raiding Hacksaw | `Farm` `Industrial` |
