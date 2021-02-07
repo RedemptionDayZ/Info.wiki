@@ -20,7 +20,7 @@ This section will talk about the mechanics behind raiding. To see the rules plea
 | **C4 with no wiring** | Taped C4 Sticks | Detonator |
 | **Heavy Breaching Charge** | C4 with no wiring | Electrical Repair Kit |
 
-To see where you can find these items refer to [Loot spawns]().
+To see where you can find these items refer to [Loot spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns).
 
 ## Raiding Tiers
 
