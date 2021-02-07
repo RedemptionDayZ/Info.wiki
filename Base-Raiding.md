@@ -42,4 +42,4 @@ Alongside this we have disabled players being able to raid roof panels to stop a
 ### Codelock Raiding
 
 Codelocks can be attached to tents and certain storage containers and can be raided using the **Raiding Hacksaw** and takes **30 mins**.
-Please refer to the [Base Building](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Building) section for what codelocks can attach to what.
+Please refer to the [Base Building](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Building#codelock--protection) section for what codelocks can attach to what.
