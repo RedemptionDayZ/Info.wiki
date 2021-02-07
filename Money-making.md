@@ -1,5 +1,10 @@
 This page will attempt to help you understand how best to start making money. This includes looting (what items to look out for), weed farming and other profitable endeavours.
 
+- [Military Loot Runs](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#military-loot-runs)
+- [Weed Farming](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#weed-farming)
+- [Survivor Missions](https://github.com/RedemptionUK/RedemptionWiki/wiki/Survivor-Missions)
+- [Hunting](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#hunting)
+
 ## Military Loot runs
 
 By far the quickest and easiest way of gaining quick cash with the drawback of having to travel to high risk areas on the map! For best results having a car is definitely recommended as it allows you to travel from trader to a location quickly whilst also having a large inventory to store all the items you find. However not particularly possible for your first loot run.
@@ -123,3 +128,23 @@ _prices last updated 07/02/2021_
 | Black Frost | 3,000 | 50,000 |
 
 These prices are set out so that you get a slight profit if you sell a brick rather than a bag
+
+## Hunting
+
+Although you won't pull in the same profits compared to the above this is still a way to get some extra cash.
+
+Wild animals roam around the map, kill them and skin them to sell their pelts at Novy and Pulk Safezones.
+
+| Pelt | Sell Price |
+|---|---|
+| Pig | 1,000 |
+| Goat | 1,500 |
+| Sheep | 2,000 |
+| Deer | 3,000 |
+| Cow | 3,500 |
+| Wolf | 7,500 |
+| Bear | 10,000 |
+
+It is worth noting:
+- Pelts can be sold for full price regardless of condition (unless ruined)
+- [Player Airdrops]() spawn wolves and bears and skinning them can be quite profitable
