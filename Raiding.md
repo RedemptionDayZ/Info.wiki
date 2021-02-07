@@ -26,12 +26,19 @@ To see where you can find these items refer to [Loot spawns](https://github.com/
 
 | Tool | Tier 1 | Tier 2 | Tier 3 |
 |------|--------|--------|--------|
-| Raiding Hatchet | **Yes** | No | No |
-| Raiding Fireaxe | **Yes** | **Yes** | No |
-| Raiding Sledgehammer | **Yes** | **Yes** | No |
-| Breaching Charge | **Yes** | **Yes** | No |
-| Heavy Breaching Charge | **Yes** | **Yes** | **Yes** |
+| Raiding Hatchet | 40 Mins | No | No |
+| Raiding Fireaxe | 40 Mins | 50 Mins | No |
+| Raiding Sledgehammer | 40 Mins | 50 Mins | No |
+| Breaching Charge | 10.5 Mins | 10.5 Mins | No |
+| Heavy Breaching Charge | 16 Mins | 16 Mins | 16 Mins |
 
+**Note:**
+- Breaching Charge Timings: 30 Secs Plant, 10 Mins Detonate
+- Heavy Breaching Charge Timings: 1 Min Plant, 15 Mins Detonate
+
+Alongside this we have disabled players being able to raid roof panels to stop a brute force raid from above. However, players can still raid walls with following methods:
+- Breaching Charge: Tier 1 and 2 walls
+- Heavy Breaching Charge: tier 1, 2 and 3 walls
 ### Codelock Raiding
 
 Codelocks can be attached to tents and certain storage containers and can be raided using the **Raiding Hacksaw** and takes **30 mins**.
