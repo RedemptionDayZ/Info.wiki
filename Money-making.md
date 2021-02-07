@@ -1,5 +1,3 @@
-# How to make money
-
 This page will attempt to help you understand how best to start making money. This includes looting (what items to look out for), weed farming and other profitable endeavours.
 
 ## Military Loot runs
