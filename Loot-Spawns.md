@@ -14,4 +14,5 @@ This page will just detail where to find select important items.
 | Raiding SledgeHammer | `Farm` `Village` `Industrial` |
 | Raiding Hacksaw | `Farm` `Industrial` |
 | Weed Seed Packs (all varieties) | `Town` `Village` `Farm` `Hunting` |
+| Suspicious Blue Candy | `Industrial` `Farm` `Town` `Village` `Hunting` `Tier 1` `Tier 2` `Tier 3` `Tier 4` |
 
