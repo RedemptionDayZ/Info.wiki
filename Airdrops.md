@@ -20,7 +20,7 @@ They can spawn a variety of different items. Ones to look out for are:
 - **Player Airdrop Flare** (more info below)
 - Desh MSAAA (.338 DMR)
 - Kivaari (.338 DMR)
-- Claymore [more info]()
+- Claymore [more info](https://github.com/RedemptionUK/RedemptionWiki/wiki/Claymores)
 - Claymore Remote Detonator
 - PKM
 - MK48
