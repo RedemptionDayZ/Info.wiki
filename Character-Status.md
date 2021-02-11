@@ -2,7 +2,7 @@
 
 Every DayZ character has a global health stat of 100HP, once you hit 0HP your character dies. Your global health is reduced when a body part (or multiple) take damage.
 
-Global Health is what you are shown in your HUD. There are 5 different stage to the icon:
+Global Health is what you are shown in your HUD. There are 5 different stages to the icon:
 
 | Icon | Health Range |
 |---|---|
@@ -68,6 +68,7 @@ This new damage value is then subtracted from your global health. Below I will w
 3. Full health character wearing a Mich style helmet (50% prot) gets shot in the head with a 5.56x45mm (55DMG)
     - Character is wearing a Mich style helmet so Equipment Protection = 0.5
     - Headshot so Damage Transference is 2.0
+    - `Damage Applied Locally: 55 * 0.5 = 22.5HP` - less than 33HP so still alive
     - `Damage Applied: 55 * 0.5 * 2.0 = 55`
     - Damage is now subtracted from 100Hp global pool leaving you with 45HP (yellow HP)
 
