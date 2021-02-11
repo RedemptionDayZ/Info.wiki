@@ -22,6 +22,7 @@ From best to 'worst' of the items I would pick up when doing a Tisy run
 | Item | Sell Price |
 | -----|------------|
 | PKM | 57,500 |
+| Suspicious Blue Candy | 50,000 |
 | MG-42 | 30,000 |
 | M60E4 | 30,000 |
 | M240 | 28,125 |
