@@ -38,14 +38,6 @@ Codelocks can be applied onto these items
 - All tier gates (including vanilla)
 - BBP Hatches (Roof and Floor)
 - Tents
-- MSP Lockers
-    - Locker
-    - Solo Locker
-    - Old Locker
-    - Four Door Military Locker
-    - Rifle Safe
-    - Gun Cabinet
-    - Safe
 
 
 
