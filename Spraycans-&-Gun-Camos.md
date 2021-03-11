@@ -4,6 +4,8 @@ Here on Redemption we have revived a legacy DayZ feature - spray painting.
 
 As our server has a large variety of custom guns and camos the weapon trader list becomes never ending. A solution to this was to remove the ability to buy/sell all the different camos and move it towards this new feature.
 
+If you want a custom camo added you can create a donation ticket on Discord to further discuss.
+
 ## Warning of use
 
 Due to the way recipes are set up within DayZ sometimes it allows you to paint/remove paint on an item that isn't applicable.
