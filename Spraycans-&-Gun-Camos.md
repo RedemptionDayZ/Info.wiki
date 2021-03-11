@@ -86,3 +86,32 @@ Along with the guns there are select attachments that can also be painted. These
 | 30Rnd AKM Palm Mag | Green |
 | 75Rnd AKM Drum Mag | Green |
 
+## List of Spraycans
+
+- Paint Remover
+- Black
+- Green
+- Hornet
+- Relish
+- Autumn
+- Gold
+- BGU
+- White
+- Royal
+- Noble
+- Toxic
+- Flag
+- Meme
+- Elysium
+- Cartel
+- Tan
+- Tan Camo
+- Digital Tan
+- Green Camo
+- UCP
+- Blood Moon
+- Frostbite
+- Snow
+- Woodland
+
+
