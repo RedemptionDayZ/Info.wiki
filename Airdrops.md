@@ -1,20 +1,36 @@
 ## Scheduled Airdrops
-Airdrops occur once every two hours dropped randomly into one of these locations:
-- Devil's Castle
-- Balota Airstrip
-- Berezino
-- Chernogorsk
-- Elektrozavodsk
-- Gorka
-- North East Airfield (Krasnotav AF)
-- Myshkino
-- North West Airfield
-- Novaya Petrovka
-- Novodmitrovsk
-- Skalisty Island
-- Severograd
-- Veresnik
-- Zelenogorsk
+Airdrops occur once every 55 minutes dropped randomly into one of these locations:
+
+X,Z can be put directly into [iZurvive map](https://dayz.ginfo.gg/)
+| Location Name | X,Z | 
+|---|---|
+| Altar | 8143,9109 |
+| Drozhino| 3372,4926 |
+| Devil's Castle | 6888,11438 |
+| Grishino | 5976,10334 |
+| Guglovo | 8431,6669 | 
+| Gorka | 8775,9200 |
+| Kabanino | 5328,8596 |
+| Kozlovka | 4395,4658 |
+| NEAF 1 | 11864,12617 |
+| NEAF 2 | 12364,12554 |
+| Mogilevka | 7533,5166 |
+| Myshkino | 1900,7600 |
+| Nadezhdino | 5833,4785 |
+| NWAF 1 | 4218,10789 |
+| NWAF 2 | 4863,9723 |
+| Novaya Petrovka | 3100,12840 |
+| Novodmitrovsk | 11475,14356 |
+| Polyana | 10682,8063 |
+| Shakhovka | 9648,6561 |
+| Sosnovka | 2508,6382 |
+| Soverograd | 8566,12755 |
+| Stary/Novy | 6600,7800 |
+| Veresnik | 4000,7850 |
+| VMC | 4526,8301 |
+| Vybor | 3786,8895 |
+| Vyshnoe | 6534,6070 |
+| Zelenogorsk | 1875,5210 |
 
 They can spawn a variety of different items. Ones to look out for are:
 - **Player Airdrop Flare** (more info below)
