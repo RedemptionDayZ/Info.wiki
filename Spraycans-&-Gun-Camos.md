@@ -57,6 +57,7 @@ Along with the guns there are select attachments that can also be painted. These
 | M110 | Hornet, Inferno, Gold, Black, BGU |
 | M110 CSASS | Black. Green, Tan |
 | MBR | Black, Tan, Digi Tan, UCP, Woodland, BloodMoon, Frostbite, Snow |
+| MPT-76 | Black, Tan |
 | MK16 | Black |
 | SR-25 | Tan, Black |
 | SRSA2 | Autumn |
