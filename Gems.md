@@ -3,3 +3,8 @@ Initially Gems were put into Redemption DayZ for an event. After a few requests 
 ## Gem Types
 
 Five different Gems are available and are as follows:
+
+![](https://i.imgur.com/qUlnfbP.png)
+### Han Gem
+
+A red coloured Gem, worth 100,000 rubles.
