@@ -2,6 +2,7 @@ Initially Gems were put into Redemption DayZ for an event. After a few requests 
 
 Simply find the a Gem, take it to either traders PULK or NOVY and sell via the "Currency & Documents" trader.
 
+
 ## Gem Types
 
 Five different Gems are available and are as follows:
@@ -9,7 +10,7 @@ Five different Gems are available and are as follows:
 ### Han Gem
 
 The Han Gem, the most common of our Gems, red in colour and worth 100,000 rubles.
-![](https://i.imgur.com/qUlnfbP.png)
+![](https://i.imgur.com/4KxG3A9.png)
 
 ### Pine Gem
 Like the Han this Gem is quite common, green in colour and worth 200,000 rubles.
