@@ -14,4 +14,3 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [King of The Hill](https://github.com/RedemptionUK/RedemptionWiki/wiki/King-of-the-Hill)
 - [Care Package](https://github.com/RedemptionUK/RedemptionWiki/wiki/Care-Package)
 - [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
-- [Survivor Missions](https://github.com/RedemptionUK/RedemptionWiki/wiki/Survivor-Missions)
