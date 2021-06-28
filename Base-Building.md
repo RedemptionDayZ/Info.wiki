@@ -19,7 +19,7 @@ All tools that are necessary can be bought from either Black Market, Builder Tra
 
 _prices updated 28/06/2021_
 | Tool | Use | Price | SZ Price |
-|---|---|---|---|
+|:---:|:---:|---:|---:|
 | Splitting Axe | Getting logs by chopping down trees | 2,500 | 2,500 |
 | Handsaw | Creating planks by sawing logs or by sawing plank piles | 1,000 | 1,000 |
 | Hammer | Used to build walls etc. | 1,000 | 1,000 |
@@ -37,7 +37,7 @@ _prices updated 28/06/2021_
 ### Tier 1 (Wood)
 
 | Kit | Price | SZ Price |
-|---|---|---|
+|:---:|---:|---:|
 | Foundation | 3,000 | 6,000 |
 | Wall | 3,000 | 6,000 |
 | Half Wall | 1,500 | 3,000 |
@@ -55,7 +55,7 @@ _prices updated 28/06/2021_
 ### Tier 2 (Metal)
 
 | Kit | Price | SZ Price |
-|---|---|---|
+|:---:|---:|---:|
 | Foundation | 15,000 | 30,000 |
 | Wall | 15,000 | 30,000 |
 | Half Wall | 13,500 | 27,000 |
@@ -71,7 +71,7 @@ _prices updated 28/06/2021_
 ### Tier 3 (Concrete)
 
 | Kit | Price | SZ Price |
-|---|---|---|
+|:---:|---:|---:|
 | Foundation | 30,000 | 60,000 |
 | Wall | 30,000 | 60,000 |
 | Half Wall | 15,000 | 30,000 |
