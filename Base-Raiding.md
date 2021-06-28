@@ -2,44 +2,32 @@ This section will talk about the mechanics behind raiding. To see the rules plea
 
 ## Raid Tools
 
-- Raiding Hatchet ( Industrial, Village, Farm )
-- Raiding Fireaxe ( Industrial, Fire stations, Farm )
-- Raiding Sledgehammer ( Industrial, Village, Farm )
-- Raiding Hacksaw ( Industrial, Farm )
-- Breaching Charge ( Crafted )
-- Heavy Breaching Charge ( Crafted )
+| Tool | Spawn Location |
+|:---:|:---:|
+| Redemption Hatchet | `Industrial` `Village` `Farm` |
+| Redemption Fireaxe | `Industrial` `Fire Station` `Farm` |
+| Redemption Sledge Hammer | `Industrial` `Village` `Farm` |
+| Redemption Hacksaw | `Industrial` `Farm` |
+| Redemption Lock Pick | `TBC` |
+| Mokia | `Redemption Teddy Bear` |
 
-### Recipes
-
-| Item | Ingredient 1 | Ingredient 2 |
-|------|--------------|--------------|
-| **Gunpowder** | Sulphur Powder | Charcoal Powder |
-| **Explosive** | 5x Gunpowder | Burlap Sack |
-| **Breaching Charge** | Explosive | Handheld Transceiver |
-| **Taped C4 Sticks** | 2x C4 Sticks | Duct Tape |
-| **C4 with no wiring** | Taped C4 Sticks | Detonator |
-| **Heavy Breaching Charge** | C4 with no wiring | Electrical Repair Kit |
+Also all raiding tools can be found in the [Care Package](https://github.com/RedemptionUK/) Drop except for the Mokia, that has a chance to be found inside a Redemption Teddy Bear. These are found all over the map.
 
 To see where you can find these items refer to [Loot spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns).
 
 ## Raiding Tiers
 
 | Tool | Tier 1 | Tier 2 | Tier 3 |
-|------|--------|--------|--------|
+|:---:|:---:|:---:|:---:|
 | Raiding Hatchet | 40 Mins | No | No |
 | Raiding Fireaxe | 40 Mins | 50 Mins | No |
 | Raiding Sledgehammer | 40 Mins | 50 Mins | No |
-| Breaching Charge | 10.5 Mins | 10.5 Mins | No |
-| Heavy Breaching Charge | 16 Mins | 16 Mins | 16 Mins |
+| Mokia | TBC | TBC | TBC |
 
-**Note:**
-- Breaching Charge Timings: 30 Secs Plant, 10 Mins Detonate
-- Heavy Breaching Charge Timings: 1 Min Plant, 15 Mins Detonate
+### Car Raiding
+Although cars are find only, you are still able to buy keys from the vehicle trader and assign keys to them. However this does not make them 100% safe. You are able to raid a car with the **Redemption Lock Pick** There is an _x_ amount of chance of success and takes _x_ mins.
 
-Alongside this we have disabled players being able to raid roof panels to stop a brute force raid from above. However, players can still raid walls with following methods:
-- Breaching Charge: Tier 1 and 2 walls
-- Heavy Breaching Charge: tier 1, 2 and 3 walls
 ### Codelock Raiding
 
-Codelocks can be attached to tents and can be raided using the **Raiding Hacksaw** and takes **30 mins**.
+Codelocks can be attached to tents, lockers and storage they can be raided using the **Raiding Hacksaw** and takes **30 mins?**.
 Please refer to the [Base Building](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Building#codelock--protection) section for what codelocks can attach to what.
