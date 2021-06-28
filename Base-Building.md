@@ -1,12 +1,13 @@
 This is a page for the mechanics around base building. To see base building rules please refer to [#server-rules](https://discord.com/channels/715233593475072080/715274744097800244/802608733191405650) in the Discord.
 
-On Redemption we allow players to build using either vanilla or the [Base Building Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=1710977250) mod (BBP). Most players prefer to use BBP over vanilla due to the better mechanics and customisation.
+On Redemption we use [Base Building Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=1710977250). We feel it offers better building mechanics and more customisation.
 
-On this page I will not tell you how to use BBP instead I will refer you to the modder's own wiki [here](https://github.com/FelixForesight2020/BaseBuildingPlus/wiki) as it is fully detailed and gives you everything you need to know! Everything on there applies to Redemption (cement mixer locations and recipes etc. are all default).
+On this page I will not tell you how to use BBP instead I will refer you to the modder's own wiki [here](https://github.com/FelixForesight2020/BaseBuildingPlus/wiki) as it is fully detailed and gives you everything you need to know! Everything on there applies to Redemption (cement mixer locations and recipes etc. are all default) with one exception, we do not use blueprints or the workbench. Simply buy the kits needed from the various traders and gather the items required to build that kit.
 
 ## Claiming Land
 
-Before you can place your first base item, be it vanilla or BBP you must claim the land first. This can be done through the **land claim kit** bought at BM or Builder Trader for 5,000. Place this in a location that outsiders cannot access easily as you can enable construction using it.
+Before you can place your first base item, you must claim the land first. This can be done through the **land claim kit** bought at BM or Builder Trader 5,000, alternatively you can purchase this in Pulk or Novy Safezones for 10,000.
+Place the **land claim kit** in a location that outsiders cannot access easily as you can enable construction using it.
 
 Now that you have placed it you can disable/enable construction anytime by walking up to it and pressing your action key `F` when the prompt appears.
 
@@ -14,31 +15,87 @@ Land claiming covers a 30 metre radius around the centre of the flagpole.
 
 ## Tools
 
-All tools that are necessary can be bought from either Black Market or Builder Traders:
+All tools that are necessary can be bought from either Black Market, Builder Traders and Safe Zone Traders:
 
-_prices updated 07/02/2021_
-| Tool | Use | Price |
+_prices updated 28/06/2021_
+| Tool | Use | Price | SZ Price |
+|---|---|---|---|
+| Splitting Axe | Getting logs by chopping down trees | 2,500 | 2,500 |
+| Handsaw | Creating planks by sawing logs or by sawing plank piles | 1,000 | 1,000 |
+| Hammer | Used to build walls etc. | 1,000 | 1,000 |
+| Pliers | Create a vanilla gate | 500 | 500 |
+| Shovel | Used to build Tier 3 and vanilla fence | 1,000 | 1,000 |
+| Box of Nails | An ingredient in most building recipes | 1,000 | 2,000 |
+| Plank | An ingredient used in most building recipes | 5,000 | 10,000 |
+| Wooden Log | An ingredient used in most building recipes | 6,000 | 12,000 |
+| Metal Sheet | An ingredient used for T2 and some T3 recipes | 5,000 | 10,000 |
+| Mortar Mix | An ingredient used for T3 recipes and concrete bricks | 5,000 | 10,000 |
+| Concrete Mix | An ingredient used for making concrete bricks | Find Only, King of the Hill Reward, Airdrop | - |
+
+## Building Kits
+
+### Tier 1 (Wood)
+
+| Kit | Price | SZ Price |
 |---|---|---|
-| Splitting Axe | Getting logs by chopping down trees | 2,500 |
-| Handsaw | Creating planks by sawing logs or by sawing plank piles | 1,000 |
-| Hammer | Used to build walls etc. | 1,000 |
-| Pliers | Create a vanilla gate | 500 |
-| Shovel | Used to build Tier 3 and vanilla fence | 1,000 |
-| Box of Nails | An ingredient in most building recipes | 1,000 |
-| Metal Sheet | An ingredient used for T2 and some T3 recipes | 5,000 |
+| Foundation | 3,000 | 6,000 |
+| Wall | 3,000 | 6,000 |
+| Half Wall | 1,500 | 3,000 |
+| Door | 3,000 | 6,000 |
+| Gate | 3,000 | 6,000 |
+| Window | 3,000 | 6,000 |
+| Roof | 2,000 | 4,000 |
+| Floor | 2,000 | 4,000 |
+| Roof Hatch | 3,000 | 6,000 |
+| Floor Hatch | 3,000 | 6,000 |
+| Stair | 3,000 | 6,000 |
+| Ramp | 3,000 | 6,000 |
+| Wide Ramp | 5,000 | 10,000 |
+
+### Tier 2 (Metal)
+
+| Kit | Price | SZ Price |
+|---|---|---|
+| Foundation | 15,000 | 30,000 |
+| Wall | 15,000 | 30,000 |
+| Half Wall | 13,500 | 27,000 |
+| Door | 15,000 | 30,000 |
+| Gate | 15,000 | 30,000 |
+| Window | 15,000 | 30,000 |
+| Roof | 14,000 | 28,000 |
+| Floor | 14,000 | 28,000 |
+| Roof Hatch | 15,000 | 30,000 |
+| Floor Hatch | 15,000 | 30,000 |
+| Stair | 15,000 | 30,000 |
+
+### Tier 3 (Concrete)
+
+| Kit | Price | SZ Price |
+|---|---|---|
+| Foundation | 30,000 | 60,000 |
+| Wall | 30,000 | 60,000 |
+| Half Wall | 15,000 | 30,000 |
+| Door | 30,000 | 60,000 |
+| Gate | 30,000 | 60,000 |
+| Window | 30,000 | 60,000 |
+| Roof | 20,000 | 40,000 |
+| Floor | 20,000 | 40,000 |
+| Roof Hatch | 30,000 | 60,000 |
+| Floor Hatch | 30,000 | 60,000 |
+| Stair | 30,000 | 60,000 |
 
 ## Codelock / Protection
 
 We have the codelock mod to make locking down your base as easy as possible.
 
-Codelocks are findable around the map or bought at BM or Builder Trader for 10,000.
+Codelocks are findable around the map but can also be bought at BM and Builder trader for 10,000 and SZ for 20,000
 
 Codelocks can be applied onto these items
 
-- All tier gates (including vanilla)
+- All tier gates
 - BBP Hatches (Roof and Floor)
 - Tents
-
+- Lockers and some other storage items
 
 
 
