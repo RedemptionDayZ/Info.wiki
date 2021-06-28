@@ -11,5 +11,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Weapon and Ammo Balancing Meta](https://github.com/RedemptionUK/RedemptionWiki/wiki/Weapon-and-Ammo-Balancing---Meta)
 - [Character Status](https://github.com/RedemptionUK/RedemptionWiki/wiki/Character-Status)
 - [Airdrops](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops)
+- [King of The Hill]
+- [Care Package]
 - [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
 - [Survivor Missions](https://github.com/RedemptionUK/RedemptionWiki/wiki/Survivor-Missions)
