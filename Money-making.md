@@ -1,9 +1,15 @@
 This page will attempt to help you understand how best to start making money. This includes looting (what items to look out for), weed farming and other profitable endeavours.
 
+It is also important to understand that a player ATM holds a maximum of 500,000
+If you have a full ATM it's wise to think about finding a safe place to bury it. However other players can find these hidden stashes and dig them up.
+
 - [Military Loot Runs](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#military-loot-runs)
 - [Weed Farming](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#weed-farming)
 - [Survivor Missions](https://github.com/RedemptionUK/RedemptionWiki/wiki/Survivor-Missions)
 - [Hunting](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#hunting)
+- [Teddy Bears](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#Teddy-Bears)
+- [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#Gems)
+- [ATM Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#ATM-Robbery)
 
 ## Military Loot runs
 
@@ -17,22 +23,23 @@ The best loot spawns within Tier 4 Military loot areas. You can find these all f
 
 ### Items to look out for
 
-From best to 'worst' of the items I would pick up when doing a Tisy run
+From best to 'worst' of the items I would pick up when doing a Tisy run.
 
+Prices Updated: 28/06/2021
 | Item | Sell Price |
-| -----|------------|
-| PKM | 57,500 |
+|:-----:|------------:|
+| PKM | 30,000 |
 | Suspicious Blue Candy | 50,000 |
 | MG-42 | 30,000 |
 | M60E4 | 30,000 |
-| M240 | 28,125 |
-| MK48 | 27,500 |
-| M249 | 18,750 |
-| AWM_S | 14,500 |
-| VSV-338 | 14,500 |
+| M240 | 20,000 |
+| MK48 | 20,000 |
+| M249 | 15,000 |
+| AWM_S | 10,000 |
+| VSV-338 | 10,000 |
 | Bullpup | 9,500 |
-| AWM | 9,500 |
-| MSR | 9,500 |
+| AWM | 6,500 |
+| MSR | 6,500 |
 | Legion Suppressor | 4,750 |
 | Hybrid Suppressor | 4,750 |
 | Standardised Suppressor | 3,500 |
@@ -40,7 +47,7 @@ From best to 'worst' of the items I would pick up when doing a Tisy run
 
 ### Miscellaneous Tips
 - The MVS rucksack has 120 slots and can attach a rifle to it too. By far best bag for loot runs
-- Bullpup is smaller than AWM / MSR, save inventory space with the same sell price
+- Bullpup is smaller than AWM / MSR, save inventory space and sell for more
 - Suppressors sell for a decent amount considering their size
 - Consider taking optics and other attachments to fill up your inventory
 - If you get particularly unlucky or are looting lower tier areas then switch out weapons if the new one fits some of these:
@@ -53,11 +60,13 @@ From best to 'worst' of the items I would pick up when doing a Tisy run
 Some items to look out for that are valuable for either player trading or raiding etc.
 
 | Item | Reason to pick up |
-|---|---|
-| Detonator | Raid tool ingredient |
-| C4 Stick | Raid tool ingredient |
-| Sulphur Powder | Raid tool ingredient |
-| Charcoal Powder | Raid tool ingredient |
+|:---:|:---:|
+| Redemption Hatchet | Raid Tool |
+| Redemption Fireaxe | Raid Tool |
+| Redemption Sledge Hammer | Raid Tool |
+| Redemption Hacksaw | Raid Tool |
+| Redemption Lock Pick | Raid Tool |
+| Mokia | Raid Tool |
 | Weed Seeds | Weed Farming |
 
 ## Weed Farming
@@ -69,6 +78,7 @@ Weed farming is a mostly risk free approach and if set up correctly can be just 
 - A base with some floor space available (technically optional but without it people could steal your farm)
 - Weed seeds (more down below)
 - Greenhouse (more down below)
+- Planter Boxs (more down below)
 
 ### Seeds
 
@@ -76,7 +86,7 @@ You can find these in towns, villages, farms and hunting locations or buy them o
 
 There are 8 different variant of weed, all are grown in the same way but are sold for different prices ( shown later )
 
-Here is a list with them ordered from rarest to most common
+Here is a list with them ordered from common to rarest
 
 - Skunk
 - Blue God
@@ -91,7 +101,7 @@ Each pack of seeds contains 9 seeds. Where they spawn can be found [here](https:
 
 ### Setup
 
-- You need a greenhouse which can be bought from either builder traders or Black Market for 20k each. Each greenhouse can hold 9 plants.
+- You need a greenhouse which can be bought from either builder traders or Black Market for 20k each. Each greenhouse can hold 9 plants. Alternatively you can buy a planter box, each box holds 3 seeds but is smaller than greenhouse, consider 3 of these if you are tight on space.
 - Seeds (see above)
 - Need water (can be in any container form: canteen, water barrel etc.)
 - Optional: Garden Lime - this is a fertiliser that can be placed down in each plant slot to double your yield from each plant
@@ -101,6 +111,7 @@ Each pack of seeds contains 9 seeds. Where they spawn can be found [here](https:
 - Place down your greenhouse (can be packed back up with a screwdriver)
 - Optional: place garden lime in each tile of the greenhouse dirt
 - Unpack your seeds (hold in hand and unpack)
+- Add Fertiliser (Garden Lime)
 - Plant a seed in each tile
 - Water plant (hold water container in your hand and look at tile)
 - Wait 1 hour for your plant to grow
@@ -115,10 +126,10 @@ Weed can only be sold as either bags or bricks:
 - Bag: combine two buds to get a bag
 - Brick: combine 16 bags and duct tape to get a brick
 
-_prices last updated 07/02/2021_
+_prices last updated 28/06/2021_
 
 | Strain | Bag Price | Brick Price |
-|---|---|---|
+|:---:|---:|---:|
 | Skunk | 1,100 | 20,000 |
 | Blue God | 1,600 | 30,000 |
 | Purple Kush | 2,250 | 40,000 |
@@ -136,16 +147,56 @@ Although you won't pull in the same profits compared to the above this is still 
 
 Wild animals roam around the map, kill them and skin them to sell their pelts at Novy and Pulk Safezones.
 
+_prices last updated 28/06/2021_
+
 | Pelt | Sell Price |
-|---|---|
-| Pig | 1,000 |
-| Goat | 1,500 |
-| Sheep | 2,000 |
-| Deer | 3,000 |
-| Cow | 3,500 |
-| Wolf | 7,500 |
-| Bear | 10,000 |
+|:---:|---:|
+| Pig | 5,000 |
+| Boar | 6,000 |
+| Goat | 10,000 |
+| Sheep | 10,000 |
+| Cow | 20,000 |
+| Deer | 22,500 |
+| Wolf | 22,500 |
+| Bear | 25,000 |
+| Black Bear | 35,000 |
 
 It is worth noting:
 - Pelts can be sold for full price regardless of condition (unless ruined)
 - [Player Airdrops]() spawn wolves and bears and skinning them can be quite profitable
+
+## Teddy Bears
+Teddy bears spawn around the map randomanly in all zones except Military. 
+Each teddy bear can sold at SZ, but it's always better to check what's inside. These teddy bears have a chance to hide a gem or a Mokia inside of them.
+
+_prices last updated 28/06/2021_
+
+| Pelt | Sell Price |
+|:---:|---:|
+| Beige Teddy Bear | 5,000 |
+| Black Teddy Bear | 7,500 |
+| White Teddy Bear | 10,000 |
+| Pink Teddy Bear | 15,000 |
+| Redemption Teddy Bear | 20,000 |
+
+## Gems
+Gems can be found all over the map they are incredible hard to find. They also have a chance of spawning inside of a Teddy Bear. These can be sold at SZ
+
+_prices last updated 28/06/2021_
+
+| Gem | Sell Price |
+|:---:|---:|
+| Han | 100,000 |
+| Pine | 200,000 |
+| Persian | 250,000 |
+| Bloody | 300,000 |
+| Night | 400,000 |
+
+## ATM Robbery
+Perhaps one of the best ways to make money is by robbing ATMs across the map. These are marked on your map, which can be viewed by pressing the `m` key.
+
+These ATMs can be robbed every 2 hours, walk up to the ATM and press `f` key, you do **NOT** have to fold the `f` key. Once the robbery is in process you will need to stay within 5 meters of the ATM and stay within that 5 meters for the duration of the robbery which takes 15 minutes. If you manage to sucessfully rob the ATM the money will automatically go into your inventory if you have space.
+
+ATM robberies can yield **100,000** to **300,000** which also makes them a PvP hotspot so be prepared to fight your way out. 
+
+If a player dies or moves outside of the 5 meter radius during the ATM event no one else can rob that ATM for 2 hours, however you are free to move on to another ATM on the map.
