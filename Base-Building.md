@@ -1,4 +1,4 @@
-This is a page for the mechanics around base building. To see base building rules please refer to [#server-rules](https://discord.com/channels/715233593475072080/715274744097800244/802608733191405650) in the Discord.
+This is a page for the mechanics around base building. To see base building rules please refer to [#server-rules](https://discord.com/channels/715233593475072080/715274744097800244/843084246796337152) in the Discord.
 
 On Redemption we allow players to build using either vanilla or the [Base Building Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=1710977250) mod (BBP). Most players prefer to use BBP over vanilla due to the better mechanics and customisation.
 
