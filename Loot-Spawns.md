@@ -8,7 +8,7 @@ This page will just detail where to find select important items.
 | Redemption SledgeHammer | `Farm` `Village` `Industrial` | Raiding |
 | Redemption Hacksaw | `Farm` `Industrial` | Raiding |
 | Redemption Lockpick | `???` | Raiding Cars |
-| Mokia | 'Redemption Teddy Bear' | Raiding |
+| Mokia | `Redemption Teddy Bear` | Raiding |
 | Weed Seed Packs (all varieties) | `Town` `Village` `Farm` `Hunting` |
 | Suspicious Blue Candy | `Industrial` `Farm` `Town` `Village` `Hunting` `Tier 1` `Tier 2` `Tier 3` `Tier 4` |
 
