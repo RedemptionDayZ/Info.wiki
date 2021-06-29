@@ -180,17 +180,20 @@ _prices last updated 28/06/2021_
 | Redemption Teddy Bear | 20,000 |
 
 ## Gems
-Gems can be found all over the map they are incredible hard to find. They also have a chance of spawning inside of a Teddy Bear. These can be sold at SZ
+
+Initially Gems were put into the Redemption DayZ for an event. After numerous requests there were put into the server as a world spawn. 
+
+Gems can be found all over the map they are incredible hard to find. They also have a chance of spawning inside of a Teddy Bear. These can be sold both Pulk and Novy Safezone Traders under the "Currency & Documents" trader.
 
 _prices last updated 28/06/2021_
 
-| Gem | Sell Price |
-|:---:|---:|
-| Han | 100,000 |
-| Pine | 200,000 |
-| Persian | 250,000 |
-| Bloody | 300,000 |
-| Night | 400,000 |
+| | Gem | Sell Price |
+|---|:---:|---:|
+| ![](https://i.imgur.com/4KxG3A9.png) | Han | 100,000 |
+| ![](https://i.imgur.com/LUaornG.png) | Pine | 200,000 |
+| ![](https://i.imgur.com/8Bbtr10.png) | Persian | 250,000 |
+| ![](https://i.imgur.com/lK6MxvT.png) | Bloody | 300,000 |
+| ![](https://i.imgur.com/7X3T4fx.png) | Night | 400,000 |
 
 ## ATM Robbery
 Perhaps one of the best ways to make money is by robbing ATMs across the map. These are marked on your map, which can be viewed by pressing the `m` key.
