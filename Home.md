@@ -11,7 +11,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 
 ### Looting
 - [Money Making](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making)
-- [Loot Spawns](htpps;//github.com/RedemtionUK/RedemptionWiki/wiki/Loot-Spawns)
+- [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
 
 ### Dynamic Events
 - [Care Package](https://github.com/RedemptionUK/RedemptionWiki/wiki/Care-Package)
