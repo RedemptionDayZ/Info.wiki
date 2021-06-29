@@ -12,3 +12,4 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Care Package](https://github.com/RedemptionUK/RedemptionWiki/wiki/Care-Package)
 - [King of The Hill](https://github.com/RedemptionUK/RedemptionWiki/wiki/King-of-the-Hill)
 - [Airdrops](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops)
+- [Spraycans & Gun Camo](https://github.com/RedemptionUK/RedemptionWiki/wiki/Spraycans-&-Gun-Camos)
