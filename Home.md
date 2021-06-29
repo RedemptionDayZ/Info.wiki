@@ -8,6 +8,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Base Building](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Building)
 - [Base Raiding](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding)
 - [Money Making](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making)
+- [Loot Spawns](htpps;//github.com/RedemtionUK/RedemptionWiki/wiki/Loot-Spawns)
 - [Weapon and Ammo Balancing Meta](https://github.com/RedemptionUK/RedemptionWiki/wiki/Weapon-and-Ammo-Balancing---Meta)
 - [Character Status](https://github.com/RedemptionUK/RedemptionWiki/wiki/Character-Status)
 - [Airdrops](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops)
