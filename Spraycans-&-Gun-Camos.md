@@ -38,7 +38,7 @@ Along with the guns there are select attachments that can also be painted. These
 _Updated 30/06/2021_
 
 | Gun Name | Camos Applicable |
-|---|---|
+|:---:|:---:|
 | ACR | Black, Tan |
 | AK101 | Green |
 | AKALFA | White, BGU, Royal, Noble |
