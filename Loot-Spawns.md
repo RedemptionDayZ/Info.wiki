@@ -9,7 +9,7 @@ This page will just detail where to find select important items.
 | Redemption Hacksaw | `Farm` `Industrial` `Industrial` `Town` | Raiding |
 | Redemption Lockpick | `TBC` | Raiding Cars |
 | Mokia | `Redemption Teddy Bear` | Raiding |
-| Gems | `Teddy` `Floor` `Tier 1` `Tier 2` `Tier 3` `Tier 4` | Money Making |
+| Gems | `Teddy` `Tier 1` `Tier 2` `Tier 3` `Tier 4` | Money Making |
 | Teddy | `Tier 1` `Tier 2` `Tier 3` `Tier 4` | Money Making, gems and Mokias |
 | Weed Seed Packs (all varieties) | `Town` `Village` `Farm` `Hunting` | Weed Farming |
 | Suspicious Blue Candy | `Industrial` `Farm` `Town` `Village` `Hunting` `Tier 1` `Tier 2` `Tier 3` `Tier 4` | Money Making |
@@ -18,3 +18,4 @@ This page will just detail where to find select important items.
 | Car Radiator | `Industrial` `Town` `Village` | Car part |
 | Wheels | `Farm` `Town` `Village` | Car Part |
 | Doors / Hood / Trunk | `Industrial` `Town` `Village` `Buyable at trader`| Car part |
+| Concrete Bricks | `Industrial` | Base Building |
