@@ -41,26 +41,27 @@ Along with the guns there are select attachments that can also be painted. These
 | AK101 | Green |
 | AKALFA | White, BGU, Royal, Noble |
 | AKM | Gold, BGU |
-| AUG | Meme (CPT) |
+| AUG | CPT |
 | AWM / AWM_s | Autumn |
 | Bullpup | Autumn, Relish |
-| DDM4V5 | BGU, Toxic, Flag |
+| DDM4V5 | Toxic, Pink, Flag, BGU, Hex |
 | Deagle | Gold |
 | DSA-58 | Cartel |
-| LAR | Hornet, Relish, Toxic, BGU |
+| LAR | Hornet, Relish, Toxic, BGU, Impact |
 | HK417 | BGU, Autumn |
+| HK-417 | Autumn |
 | HoneyBadger (5.56 & .300BO) | Black, Green, Tan, Green Camo, Tan Camo |
 | M4-A1 | Green, Gold, BGU |
 | M14 | Inferno |
 | M24A2 | Relish |
 | M70S | BGU, Relish |
-| M110 | Hornet, Inferno, Gold, Black, BGU |
-| M110 CSASS | Black. Green, Tan |
+| M110 | Black, Inferno, Gold, Hornet, BGU, Tan |
+| M110 CSASS | Black, Green, Tan, ERDL, Hornet, Fire, Paddyflage |
 | MBR | Black, Tan, Digi Tan, UCP, Woodland, BloodMoon, Frostbite, Snow |
-| MPT-76 | Black, Tan |
+| MPT-76 | Black, Tan, Hornet, ERDL, Paddyflage |
 | MK16 | Black |
 | SR-25 | Tan, Black |
-| SRSA2 | Autumn |
+| SRSA2 | Impact, Autumn |
 | VSD | Autumn |
 | Tar21 / Tar21S | Elysium |
 | VSV | Gold |
