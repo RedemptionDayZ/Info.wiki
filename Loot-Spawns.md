@@ -16,4 +16,5 @@ This page will just detail where to find select important items.
 | Spark Plug | `Industrial` `Town` `Village` | Car part |
 | Car / Truck Battery | `Industrial` `Town` `Village` | Car part |
 | Car Radiator | `Industrial` `Town` `Village` | Car part |
+| Wheels | `Farm` `Town` `Village` | Car Part |
 | Doors / Hood / Trunk | `Industrial` `Town` `Village` `Buyable at trader`| Car part |
