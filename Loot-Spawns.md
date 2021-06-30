@@ -3,13 +3,17 @@ This page will just detail where to find select important items.
 | Item | Locations | Reason |
 |---|---|---|
 | Duct Tape | `Industrial` `Farm` `Town` `Village` | For making bottle suppressors & Weed Bricks |
-| Redemption Hatchet | `Farm` `Village` `Industrial` | Raiding |
+| Redemption Hatchet | `Farm` `Village` `Industrial` `Town`| Raiding |
 | Redemption Firefighter Axe| `Farm` `Industrial` `Fire Station` | Raiding |
-| Redemption SledgeHammer | `Farm` `Village` `Industrial` | Raiding |
-| Redemption Hacksaw | `Farm` `Industrial` | Raiding |
+| Redemption SledgeHammer | `Farm` `Village` `Industrial` `Town` | Raiding |
+| Redemption Hacksaw | `Farm` `Industrial` `Industrial` `Town` | Raiding |
 | Redemption Lockpick | `TBC` | Raiding Cars |
 | Mokia | `Redemption Teddy Bear` | Raiding |
-| Gems | `TBC` | Money Making |
+| Gems | `Teddy` `floor` `Tier 1` `Tier 2` `Tier 3` `Tier 4` | Money Making |
+| Teddy | `Tier 1` `Tier 2` `Tier 3` `Tier 4` | Money Making, gems and Mokias |
 | Weed Seed Packs (all varieties) | `Town` `Village` `Farm` `Hunting` | Weed Farming |
 | Suspicious Blue Candy | `Industrial` `Farm` `Town` `Village` `Hunting` `Tier 1` `Tier 2` `Tier 3` `Tier 4` | Money Making |
-
+| Spark Plug | `Industrial` `Town` `Village` | Car part |
+| Car / Truck Battery | `Industrial` `Town` `Village` | Car part |
+| Car Radiator | `Industrial` `Town` `Village` | Car part |
+| Doors / Hood / Trunk | `Industrial` `Town` `Village` `Buyable at trader`| Car part |
