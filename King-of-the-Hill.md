@@ -12,7 +12,7 @@ Event occurs roughly once every 2.5 hours so there will be 2 per restart.
 You can paste the X,Z coordinate straight into [iZurvive map](https://dayz.ginfo.gg/)
 
 | Location Name | X, Z |
-|:---:|:---:|
+|---|:---:|
 | NW Airfield (Tents) | 4209, 11063 |
 | NW Airfield (ATC) | 4673, 10332 |
 | VMC | 4573, 8324 |
