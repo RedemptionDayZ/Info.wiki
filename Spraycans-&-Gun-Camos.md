@@ -35,6 +35,8 @@ Along with the guns there are select attachments that can also be painted. These
 
 ## Guns
 
+_Updated 30/06/2021_
+
 | Gun Name | Camos Applicable |
 |---|---|
 | ACR | Black, Tan |
