@@ -24,3 +24,4 @@ This wiki was created to help new and experienced DayZ players understand the ec
 
 ### Other
 - [Spraycans & Gun Camo](https://github.com/RedemptionUK/RedemptionWiki/wiki/Spraycans-&-Gun-Camos)
+- [Claymores](https://github.com/RedemptionUK/RedemptionWiki/wiki/Claymores)
