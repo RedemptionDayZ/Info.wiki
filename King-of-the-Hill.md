@@ -31,27 +31,38 @@ You can paste the X,Z coordinate straight into [iZurvive map](https://dayz.ginfo
 
 ### Reward 1
 
-- M300 (Hunting scope + 3 mags)
-- ARX-160 (ACOG + Suppressor + 2 mags)
-- 4 x M67 Frag Grenade
-- 3 x Landmine
+- M200 (Hunting Scope + Mags)
+- Cement
+- Claymore + Remote Detonator
+- Grenades
+- Cannabis Seeds
 
 ### Reward 2
 
-- AS50 (Hunting scope + 5 mags)
-- ACR17S (ACOG + Suppressor + 5 mags)
-- 4 x M67 Frag Grenade
+- M107 (Hunting Scope + Mags)
+- Cement 
+- Claymore + Remote Detonator
+- Grenades
+- Cannabis Seeds
 
 ### Reward 3
 
-- M107 (Hunting scope + 3 mags)
-- ARX-160 (ACOG + Suppressor + 2 mags)
-- 4 x M67 Frag Grenade
-- 3 x Landmine
+- SRSA2 (Hunting scope + Mags)
+- Ghullie Set
+- Meds
+- Range Finder
 
 ### Reward 4
 
-- VSSK (Hunting scope + 3 mags)
-- ACR17S (ACOG + Suppressor + 5 mags)
-- 4 x M67 Frag Grenade
-- 2 x Landmine
+- ACR17S (Scope + Mags)
+- Heavy Plate Vest
+- Warrior Helmet (Night Vision Goggles)
+- Nades
+
+### Reward 5
+
+- M24A2 (Scope + Mags)
+- Cement
+- Claymore
+- Grenades
+- Cannabis Seeds
