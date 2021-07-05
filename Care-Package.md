@@ -1,5 +1,5 @@
 This is a contested PvP area due to the rarity of this drop. 
-It drops once per restart and is a mega drop. Although the contents will remain a secret, it is most certainly worth paying attention to this event, it can contain some serious loot and gear.
+It drops every 3 hours so once per restart and is a sort of mega drop. Although the contents will remain a secret, it is most certainly worth paying attention to this event, it can contain some serious loot and gear.
 
 It works much the same way as an Airdrop. There will be a notifcation 20 minutes before it drops telling you the drop location. 
 You will get another warning at 3 minutes before it's due to be dropped and then once it has dropped it takes 5 minutes to land.
