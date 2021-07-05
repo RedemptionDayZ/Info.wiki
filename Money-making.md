@@ -79,13 +79,13 @@ Weed farming is a mostly risk free approach and if set up correctly can be just 
 - A base with some floor space available (technically optional but without it people could steal your farm)
 - Weed seeds (more down below)
 - Greenhouse (more down below)
-- Planter Boxs (more down below)
+- Planter Boxes (more down below)
 
 ### Seeds
 
 You can find these in towns, villages, farms and hunting locations or buy them off of players.
 
-There are 8 different variant of weed, all are grown in the same way but are sold for different prices ( shown later )
+There are 8 different variants of weed, all are grown in the same way but are sold for different prices ( shown later )
 
 Here is a list with them ordered from common to rarest
 
@@ -112,7 +112,6 @@ Each pack of seeds contains 9 seeds. Where they spawn can be found [here](https:
 - Place down your greenhouse (can be packed back up with a screwdriver)
 - Optional: place garden lime in each tile of the greenhouse dirt
 - Unpack your seeds (hold in hand and unpack)
-- Add Fertiliser (Garden Lime)
 - Plant a seed in each tile
 - Water plant (hold water container in your hand and look at tile)
 - Wait 1 hour for your plant to grow
