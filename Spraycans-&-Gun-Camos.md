@@ -8,12 +8,7 @@ If you want a custom camo added you can create a donation ticket on Discord to f
 
 ## Warning of use
 
-Due to the way recipes are set up within DayZ sometimes it allows you to paint/remove paint on an item that isn't applicable.
-
-To avoid this issue, read the recipe text that appears. If you are painting a Bullpup and it says "Paint M4A1" - don't paint it. Similarly with stripping paint, if its says "Strip X" and X is not the name of the gun - don't strip it.
-
-It is also advisable to remove all attachments, mags and the chambered bullet before doing any action on it. However, if you forget you can often remedy the issues by relogging.
-
+You must remove the attachments/magazines from the gun before you paint it as it will cause them to become invisible until you relog if you do not, this should also include removing the bullet in the chamber. If you forget to do this then it can be fixed with a simple relog.
 
 ## Stripping Paint
 
@@ -35,7 +30,7 @@ Along with the guns there are select attachments that can also be painted. These
 
 ## Guns
 
-_Updated 30/06/2021_
+_Updated 05/07/2021_
 
 | Gun Name | Camos Applicable |
 |:---:|:---:|
@@ -65,7 +60,7 @@ _Updated 30/06/2021_
 | SR-25 | Tan, Black |
 | SRSA2 | Impact, Autumn |
 | VSD | Autumn |
-| Tar21 / Tar21S | Elysium |
+| Tar21 / Tar21S | Elysium, Black, Tan |
 | VSV | Gold |
 
 ## Attachments
@@ -91,6 +86,9 @@ _Updated 30/06/2021_
 | 30Rnd AK74 Mag | Green |
 | 30Rnd AKM Palm Mag | Green |
 | 75Rnd AKM Drum Mag | Green |
+| Hunting Optic 4-12 | ERDL |
+| Hybrid Suppressor | Black, Green, Autumn |
+| M110 CSASS Magazine | ERDL |
 
 ## List of Spraycans
 
@@ -119,5 +117,11 @@ _Updated 30/06/2021_
 - Frostbite
 - Snow
 - Woodland
+- Impact
+- ERDL
+- Pink
+- Hex
+- ERDL
+- Paddyflage
 
 
