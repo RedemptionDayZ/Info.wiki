@@ -20,6 +20,7 @@ By far the quickest and easiest way of gaining quick cash with the drawback of h
 The best loot spawns within Tier 4 Military loot areas. You can find these all far inland:
 - Tisy Military
 - Lopatino Military
+- Tri Kesta Military
 
 ### Items to look out for
 
