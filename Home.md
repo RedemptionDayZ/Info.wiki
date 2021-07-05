@@ -21,6 +21,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Care Package](https://github.com/RedemptionUK/RedemptionWiki/wiki/Care-Package)
 - [King of The Hill](https://github.com/RedemptionUK/RedemptionWiki/wiki/King-of-the-Hill)
 - [Airdrops](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops)
+- [Heli Crash Sites](https://github.com/RedemptionUK/RedemptionWiki/wiki/Helicrash-Sites)
 
 ### Other
 - [Spraycans & Gun Camo](https://github.com/RedemptionUK/RedemptionWiki/wiki/Spraycans-&-Gun-Camos)
