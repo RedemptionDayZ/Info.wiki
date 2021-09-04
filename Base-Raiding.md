@@ -2,14 +2,14 @@ This section will talk about the mechanics behind raiding. To see the rules plea
 
 ## Raid Tools
 
-| Tool | Spawn Location |
-|:---:|:---:|
-| Redemption Hatchet | `Industrial` `Village` `Farm` |
-| Redemption Fireaxe | `Industrial` `Fire Station` `Farm` |
-| Redemption Sledge Hammer | `Industrial` `Village` `Farm` |
-| Redemption Hacksaw | `Industrial` `Farm` |
-| Redemption Lock Pick | `TBC` |
-| Mokia | `Redemption Teddy Bear` |
+|           Tool           |           Spawn Location           |
+| :----------------------: | :--------------------------------: |
+|    Redemption Hatchet    |   `Industrial` `Village` `Farm`    |
+|    Redemption Fireaxe    | `Industrial` `Fire Station` `Farm` |
+| Redemption Sledge Hammer |   `Industrial` `Village` `Farm`    |
+|    Redemption Hacksaw    |        `Industrial` `Farm`         |
+|   Redemption Lock Pick   |               `TBC`                |
+|          Mokia           |      `Redemption Teddy Bear`       |
 
 Also all raiding tools can be found in the [Care Package](https://github.com/RedemptionUK/RedemptionWiki/wiki/Care-Package) Drop except for the Mokia, that has a chance to be found inside a Redemption Teddy Bear. These are found all over the map.
 
@@ -17,12 +17,12 @@ To see where you can find these items refer to [Loot spawns](https://github.com/
 
 ## Raiding Tiers
 
-| Tool | Tier 1 | Tier 2 | Tier 3 |
-|:---:|:---:|:---:|:---:|
-| Raiding Hatchet | 40 Mins | No | No |
-| Raiding Fireaxe | 40 Mins | 50 Mins | No |
-| Raiding Sledgehammer | 40 Mins | 50 Mins | No |
-| Mokia | TBC | TBC | TBC |
+|         Tool         | Tier 1  | Tier 2  | Tier 3  |
+| :------------------: | :-----: | :-----: | :-----: |
+|   Raiding Hatchet    | 20 Mins |   No    |   No    |
+|   Raiding Fireaxe    | 20 Mins | 25 Mins |   No    |
+| Raiding Sledgehammer | 20 Mins | 25 Mins | 30 Mins |
+|        Mokia         |   TBC   |   TBC   |   TBC   |
 
 ### Car Raiding
 Although cars are find only, you are still able to buy keys from the vehicle trader and assign keys to them. However this does not make them 100% safe. You are able to raid a car with the **Redemption Lock Pick** There is an _x_ amount of chance of success and takes _x_ mins.
