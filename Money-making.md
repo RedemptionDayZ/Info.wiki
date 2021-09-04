@@ -198,7 +198,7 @@ _prices last updated 28/06/2021_
 ## ATM Robbery
 Perhaps one of the best ways to make money is by robbing ATMs across the map. These are marked on your map, which can be viewed by pressing the `m` key.
 
-These ATMs can be robbed every 2 hours, walk up to the ATM and press `f` key, you do **NOT** have to fold the `f` key. Once the robbery is in process you will need to stay within 5 meters of the ATM and stay within that 5 meters for the duration of the robbery which takes 15 minutes. If you manage to sucessfully rob the ATM the money will automatically go into your inventory if you have space.
+These ATMs can be robbed every 2 hours, walk up to the ATM and press `f` key, you do **NOT** have to fold the `f` key. Once the robbery is in process you will need to stay within 15 meters of the ATM and stay within that 15 meters for the duration of the robbery which takes 15 minutes. If you manage to sucessfully rob the ATM the money will automatically go into your inventory if you have space.
 
 ATM robberies can yield **75,000** to **200,000** which also makes them a PvP hotspot so be prepared to fight your way out. 
 
