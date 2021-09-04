@@ -7,6 +7,7 @@ This page will aim to help explain these features.
 With this mod comes the ability to see party members, and map markers on the compass, group banking, active event markers, split your squad into groups, in group rankings and UI customisation.
 
 Also you can press `b` to be able to toggle the GPS  (however it is strongly recommended you turn this off as it has a huge performance hit)
+`This show now be disabled`
 
 - [Advanced Group](#advanced-group)
   * [Main Map](#main-map)
@@ -180,7 +181,7 @@ You will get a notification at the top of your screen when withdrawing or deposi
 
 The group account UI looks exactly the same.  However you will need to use money to open a group account, it will cost (Money here) to open a clan/group account.
 
-However for each member you add, your maximum limit will increase by 100,000. So 1 member is 100,000, 2 members is 200,000, etc.
+However for each member you add, your maximum limit will increase by 25,000. So 1 member is 25,000, 2 members is 50,000, etc.
 
 ## Groups
 
@@ -213,8 +214,9 @@ To add more players to your clan you need to search for their name in game and c
 Once the player has accepted their invitation to the group they will automatically be able to see the group, players, etc. 
 
 <img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/GroupOverview.png" alt="Group Overview" style="zoom: 67%;" />
+_(Picture now outdated - Just a visual guide)_
 
-You will notice that at base group rank you can only invite 4 people - You need to buy upgrades for this, the clan leader can click the `Upgrade` option,
+At Base group rank you can only invite 8 people, and have 4 in each squad - You need to buy upgrades for this, the clan leader can click the `Upgrade` option,
 
 You can kick members from your clan. 
 Promote players through the group ranks and also demote. 
@@ -229,16 +231,15 @@ Each group is limited to 1 base pole, if you wish to move base you need to remov
 There is also a group marker limit.
 
 ### Group Levels
-
 | **Level** |  **Cost** | **Clan Size** | **Sub Group Size** | **Number of Squads** | **Group Marker Limit** |
 | :-------: | --------: | :-----------: | :----------------: | :------------------: | :--------------------: |
-|     0     |         0 |       4       |         4          |          1           |           10           |
-|     1     |   250,000 |       5       |         5          |          1           |           15           |
-|     2     |   500,000 |       6       |         6          |          1           |           15           |
-|     3     | 1,000,000 |       7       |         7          |          2           |           15           |
-|     4     | 2,000,000 |       8       |         8          |          3           |           20           |
-|     5     | 3,000,000 |      15       |         9          |          4           |           25           |
-|     6     | 5,000,000 |      20       |         10         |          4           |           30           |
+|     0     |         0 |       8       |         4          |          3           |           10           |
+|     1     |   250,000 |      10       |         5          |          4           |           15           |
+|     2     |   500,000 |      12       |         6          |          4           |           15           |
+|     3     | 1,000,000 |      14       |         7          |          4           |           15           |
+|     4     | 2,000,000 |      16       |         8          |          5           |           20           |
+|     5     | 3,000,000 |      18       |         9          |          5           |           25           |
+|     6     | 5,000,000 |      20       |         10         |          6           |           30           |
 
 ### Group Ranks
 
@@ -247,7 +248,7 @@ Only Admin and up can level up the clan.
 
 These Include permissions like adding people to the group, being able to promote players up to certain ranks, using the group bank,
 
--   `Temp` - Can not view or withdraw money from the group bank. Also can not add or view group markers
+-   `Temp` - Can not view or withdraw money from the group bank. Also can not add or view group markers - Is also removed after logging
 -   `Trial` - Can not view or withdraw money from the group bank. Also can not add or view group markers
 -   `Member` - Can access the group bank and also add and view group markers
 -   `Admin` - Same as member but can also add members to group and promote people upto Member. Can also demote and remove players. 
