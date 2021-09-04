@@ -23,6 +23,12 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Airdrops](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops)
 - [Heli Crash Sites](https://github.com/RedemptionUK/RedemptionWiki/wiki/Helicrash-Sites)
 
+### Advanced Groups
+- [Advanced Groups](https://github.com/RedemptionUK/RedemptionWiki/wiki/Advanced-Groups)
+
+### Heavy Plate Carriers
+- [Heavy Plate Carriers](https://github.com/RedemptionUK/RedemptionWiki/wiki/Heave-Plate-Carriers)
+
 ### Other
 - [Spraycans & Gun Camo](https://github.com/RedemptionUK/RedemptionWiki/wiki/Spraycans-&-Gun-Camos)
 - [Claymores](https://github.com/RedemptionUK/RedemptionWiki/wiki/Claymores)
