@@ -12,7 +12,7 @@ Place the **land claim kit** in a location that outsiders cannot access easily a
 Now that you have placed it you can disable/enable construction anytime by walking up to it and pressing your action key `F` when the prompt appears.
 
 Land claiming covers a 30 metre radius around the centre of the flagpole.
-We have no also added the ability to build another flag pole kit, which will stop other players building within 100M of your base, and it will add a base marker automatically for you in the map.
+We have now also added the ability to build another flag pole kit, which will stop other players building within 100M of your base, and it will add a base marker automatically for you in the map.
 
 ## Tools
 
