@@ -1,3 +1,5 @@
+# THIS PAGE IS NO LONGER IN USE OR ACCURATE
+
 Survivor missions are events that occur every 2 hours on the server. They involve a few tasks with a reward at the end for completing it. They can only be completed once every 2 hours so chances are you will meet someone else trying to do the same thing so be prepared.
 
 ## Basics
