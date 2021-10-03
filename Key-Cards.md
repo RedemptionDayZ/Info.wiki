@@ -1,6 +1,7 @@
 # Key Cards
 
 - [Key Cards](#key-cards)
+    * [Loot](#loot)
     * [Tier 1](#tier-1)
         + [Locations](#locations)
         + [Key Card / Door](#key-card---door)
@@ -10,8 +11,6 @@
     * [Tier 3](#tier-3)
         + [Locations](#locations-2)
         + [Key Card / Door](#key-card---door-2)
-
-
 
 Keycards can be found around the map and inside Redemption Teddies
 Each card is colour coded and also had a number related to which tier of door it can open.
@@ -23,13 +22,21 @@ Inside these keycarded doors is a loot crate, inside the crate there will be loo
 -   F11 
 -   Wait for your team to find another keycard to let you back out.
 
-Sound:
-<audio src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/VaultAlarmMP3.mp3" controls preload></audio>
+Sound:  
+Will try and embed this at some point.  
+[Alarm Sound](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/VaultAlarmMP3.mp3?raw=true)
 
 This is the sound of a vault door opening.
 This sound can be heard in a 1KM radius of the door.
 
 So if you hear this sound you might want to try and locate the source as you are able to steal the loot and spoil the party.
+
+## Loot
+Loot on each tier is randomised.  
+This means that T1 loot has it's own pool of loot, Tier 2 also has it's own and again T3.  
+You will get a variety of guns and other items/equipment.  
+
+As you would expect the loot gets better as you go up each tier.  
 
 ## Tier 1
 
@@ -46,6 +53,7 @@ So if you hear this sound you might want to try and locate the source as you are
 Key Card: 
 
 <img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/KeyCardT1.png" alt="KeyCardT1" style="zoom:80%;" />
+
 
 Vault Door:
 
@@ -65,6 +73,7 @@ Key Card:
 
 <img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/KeyCardT2.png" alt="KeyCardT2" style="zoom:80%;" />
 
+
 Vault Door:
 
 <img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/VaultDoorT2.png" alt="VaultDoorT2"  />
@@ -80,6 +89,7 @@ Vault Door:
 Key Card:
 
 <img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/KeyCardT3.png" alt="KeyCardT3" style="zoom:80%;" />
+
 
 Vault Door:
 
