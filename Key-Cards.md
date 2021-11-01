@@ -16,6 +16,8 @@ Keycards can be found around the map and inside Redemption Teddies
 Each card is colour coded and also had a number related to which tier of door it can open.
 Pictures of the keycard and which type of door it opens can be found below in each section.
 
+<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/KeyCardRoomsMap.png" alt="KeyCardT1" style="zoom:50%;" />
+
 Inside these keycarded doors is a loot crate, inside the crate there will be loot defined by the tier.
 
 **Warning** When you loot you have a limited amount of time to get the loot and get out. If you get stuck inside the door you have two options.
