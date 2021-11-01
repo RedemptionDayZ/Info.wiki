@@ -201,7 +201,8 @@ _prices last updated 28/06/2021_
 | ![](https://i.imgur.com/7X3T4fx.png) | Night | 400,000 |
 
 ## ATM Robbery
-Perhaps one of the best ways to make money is by robbing ATMs across the map. These are marked on your map, which can be viewed by pressing the `m` key.
+Perhaps one of the best ways to make money is by robbing ATMs across the map. ATMs are no longer marked on your map and they are spawn dynamically. 
+You will need to go to the locations and check to see if they are active or not. 
 
 These ATMs can be robbed every 2 hours, walk up to the ATM and press `f` key, you do **NOT** have to fold the `f` key. Once the robbery is in process you will need to stay within 15 meters of the ATM and stay within that 15 meters for the duration of the robbery which takes 15 minutes. If you manage to sucessfully rob the ATM the money will automatically go into your inventory if you have space.
 
