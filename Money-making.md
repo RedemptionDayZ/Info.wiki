@@ -19,8 +19,9 @@ By far the quickest and easiest way of gaining quick cash with the drawback of h
 
 The best loot spawns within Tier 4 Military loot areas. You can find these all far inland:
 - Tisy Military
-- Lopatino Military
-- Tri Kesta Military
+- Black Market
+
+Be warned - Tisy is a Toxic Zone and you will need full NBC Gear, Gas mask and Filters.
 
 ### Items to look out for
 
@@ -126,18 +127,18 @@ Weed can only be sold as either bags or bricks:
 - Bag: combine two buds to get a bag
 - Brick: combine 16 bags and duct tape to get a brick
 
-_prices last updated 28/06/2021_
+_prices last updated 1/11/2021_
 
-| Strain | Bag Price | Brick Price |
-|:---:|---:|---:|
-| Skunk | 1,100 | 20,000 |
-| Blue God | 1,600 | 30,000 |
-| Purple Kush | 2,250 | 40,000 |
-| Stardawg | 3,000 | 50,000 |
-| Future | 3,000 | 50,000 |
-| S1 | 3,000 | 50,000 |
-| Nomad | 3,000 | 50,000 |
-| Black Frost | 3,000 | 50,000 |
+| Strain | Bag Price | Brick Price | Grow Time |
+|:---:|---:|---:|:---:|
+| Skunk | 1,100 | 30,000 | 15 Minutes |
+| Blue God | 1,600 | 40,000 | 15 Minutes |
+| Purple Kush | 2,250 | 40,000 | 15 Minutes |
+| Stardawg | 3,000 | 400,000 | 15 Minutes |
+| Future | 3,000 | 45,000 | 20 Minutes |
+| S1 | 3,000 | 45,000 | 20 Minutes |
+| Nomad | 3,000 | 50,000 | 25 Minutes |
+| Black Frost | 3,000 | 50,000 | 25 Minutes |
 
 These prices are set out so that you get a slight profit if you sell a brick rather than a bag
 
@@ -169,9 +170,11 @@ It is worth noting:
 Teddy bears spawn around the map randomanly in all zones except Military. 
 Each teddy bear can sold at SZ, but it's always better to check what's inside. These teddy bears have a chance to hide a gem or a Mokia inside of them.
 
+It is worth noting that these can sell for more at Black Market
+
 _prices last updated 28/06/2021_
 
-| Pelt | Sell Price |
+| Pelt | SZ Sell Price |
 |:---:|---:|
 | Beige Teddy Bear | 5,000 |
 | Black Teddy Bear | 7,500 |
@@ -185,9 +188,11 @@ Initially Gems were put into the Redemption DayZ for an event. After numerous re
 
 Gems can be found all over the map they are incredible hard to find. They also have a chance of spawning inside of a Teddy Bear. These can be sold both Pulk and Novy Safezone Traders under the "Currency & Documents" trader.
 
+It is worth noting that these can sell for more at Black Market
+
 _prices last updated 28/06/2021_
 
-| | Gem | Sell Price |
+| | Gem | SZ Sell Price |
 |---|:---:|---:|
 | ![](https://i.imgur.com/4KxG3A9.png) | Han | 100,000 |
 | ![](https://i.imgur.com/LUaornG.png) | Pine | 200,000 |
