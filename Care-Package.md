@@ -7,6 +7,8 @@ You will get another warning at 3 minutes before it's due to be dropped and then
 You wil be able to see where it drops due to the road flare on the ground at the spawn location. Also you can see and hear this drop.
 If you look into the sky you will see our crate dropping with a parachute and you will also hear the sounds, especially once it gets closer to the ground.
 
+You will see these locations on the map once it has been announced. 
+
 ## Possible Locations
 
 | Location Name | X, Z |
