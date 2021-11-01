@@ -9,6 +9,8 @@ Event occurs roughly once every 100 minutes so there will be around 2 per restar
 
 ## Possible Locations
 
+This also will display the location on the map, not as a flag but as a radius ring that shows the capping radius.
+
 You can paste the X,Z coordinate straight into [iZurvive map](https://dayz.ginfo.gg/)
 
 | Location Name       |     X, Z     |
