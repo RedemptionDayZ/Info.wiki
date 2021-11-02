@@ -28,3 +28,7 @@ You will see these locations on the map once it has been announced.
 _Insert Picture of Care Package In the Sky_
 
 _Insert Picture of Care package on the ground_
+
+## Loot  
+Although the details of the loot will remain hidden, as it's best if you go see for yourself.  
+You can expect a range of guns and other items ranging from mid to high tier. You will always find something of value though.
