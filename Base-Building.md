@@ -4,7 +4,7 @@ On Redemption we use [Base Building Plus](https://steamcommunity.com/sharedfiles
 
 On this page I will not tell you how to use BBP instead I will refer you to the modder's own wiki [here](https://github.com/FelixForesight2020/BaseBuildingPlus/wiki) as it is fully detailed and gives you everything you need to know! Everything on there applies to Redemption (cement mixer locations and recipes etc. are all default) with one exception, we do not use blueprints or the workbench. Simply buy the kits needed from the various traders and gather the items required to build that kit.
 
-We have also added 2 cements mixers to SZ, one in Novy SZ and one in Pulk SZ
+We have also added 2 cements mixers to Safe Zones, one in Novy SZ and one in Pulk SZ
 
 ## Claiming Land
 
