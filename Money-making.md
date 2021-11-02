@@ -214,3 +214,6 @@ ATM robberies can yield **75,000** to **150,000** which also makes them a PvP ho
 If a player dies or moves outside of the 15 meter radius during the ATM event no one else can rob that ATM for 2 hours, however you are free to move on to another ATM on the map.
 
 It is also worth nothing that there has to be a minimum of 20 players online for ATMs to be able to be robbed.
+
+### ATM Locations:
+<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/ATMLocations.png" alt="ATM Locations" style=zoom80%/>
