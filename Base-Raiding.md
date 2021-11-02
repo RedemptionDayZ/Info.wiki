@@ -8,7 +8,7 @@ This section will talk about the mechanics behind raiding. To see the rules plea
 |    Redemption Fireaxe    | `Industrial` `Fire Station` `Farm` |
 | Redemption Sledge Hammer |   `Industrial` `Village` `Farm`    |
 |    Redemption Hacksaw    |        `Industrial` `Farm`         |
-|   Redemption Lock Pick   |               `TBC`                |
+|   Redemption Lock Pick   |           `Classified`             |
 |          Mokia           |      `Redemption Teddy Bear`       |
 
 Also all raiding tools can be found in the [Care Package](https://github.com/RedemptionUK/RedemptionWiki/wiki/Care-Package) Drop except for the Mokia, that has a chance to be found inside a Redemption Teddy Bear. These are found all over the map.
