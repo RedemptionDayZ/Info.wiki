@@ -43,6 +43,7 @@ They can spawn a variety of different items. Ones to look out for are:
 - M240
 - AA12
 - Base Building items (Cement, Lockers etc)
+- Suppressors
 
 ## Player Called Airdrops (flare)
 
@@ -63,3 +64,6 @@ Player airdrops only spawn **one** weapon. This weapon will be pulled randomly f
 - M24A2 (.408)
 - M134 (minigun .308)
 - ACR17s (.308 fast fire rate)
+- M200 (.408)
+- M300 (.408)
+- AX50 (.50cal)
