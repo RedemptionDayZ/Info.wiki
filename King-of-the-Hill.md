@@ -31,4 +31,4 @@ You can paste the X,Z coordinate straight into [iZurvive map](https://dayz.ginfo
 
 ## Possible Rewards
 
-You'll have to go and find out for yourself.
+You'll have to go and find out for yourself. However you can expect that with the higher risk comes a higher reward. Each one is definitely worth a visit. 
