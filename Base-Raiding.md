@@ -22,10 +22,10 @@ To see where you can find these items refer to [Loot spawns](https://github.com/
 |   Raiding Hatchet    | 20 Mins |   No    |   No    |
 |   Raiding Fireaxe    | 20 Mins | 25 Mins |   No    |
 | Raiding Sledgehammer | 20 Mins | 25 Mins | 30 Mins |
-|        Mokia         |   TBC   |   TBC   |   TBC   |
+|        Mokia         | 10 Mins | 10 Mins | 10 Mins |
 
 ### Car Raiding
-Although cars are find only, you are still able to buy keys from the vehicle trader and assign keys to them. However this does not make them 100% safe. You are able to raid a car with the **Redemption Lock Pick** There is an _x_ amount of chance of success and takes _x_ mins.
+Although cars are find only, you are still able to buy keys from the vehicle trader and assign keys to them. However this does not make them 100% safe. You are able to raid a car with the **Redemption Lock Pick** There is an 60% amount of chance of success and takes 20 mins.
 
 ### Codelock Raiding
 
