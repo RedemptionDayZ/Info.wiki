@@ -3,12 +3,14 @@
 </p>
 
 Welcome to the Redemption wiki! If you haven't already then I recommend you join our [Discord](https://discord.gg/reddayz).
+Whilst you are here, please make sure you read and understand the rules and come say.
 
 You can also visit our [website](https://redemptiondayz.com/).
 
 You can follow our [Twitter](https://twitter.com/redemption_dayz)
 
 This wiki was created to help new and experienced DayZ players understand the economy and other changes made to this server. Sometimes when joining a server there are a lot of tiny adjustments that you would never know existed. This aims to rectify that!
+
 ## Contents
 
 ### Bases
