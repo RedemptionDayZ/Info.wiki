@@ -5,7 +5,7 @@ This is a PvP orientated feature that has a very high risk but high reward in it
 3.  When you are in the capture area you have to hold it for 10 minutes
 4.  After 10 minutes a reward chest will spawn with the loot
 
-Event occurs roughly once every 100 minutes so there will be around 2 per restart. It's important to remember that the next King Of The Hill timer will start only when the other one has finished.
+King of the hill appears roughly at 2 per restart. It's important to remember that the next King Of The Hill timer will start only when the other one has finished so if one takes longer to cap the second and sometimes third (on longer restarts) will not spawn.
 
 ## Possible Locations
 
