@@ -194,14 +194,13 @@ Gems can be found all over the map they are incredible hard to find. They also h
 It is worth noting that these can sell for more at Black Market
 
 _prices last updated 28/06/2021_
-
 | | Gem | SZ Sell Price |
 |---|:---:|---:|
-| ![](https://i.imgur.com/4KxG3A9.png) | Han | 100,000 |
-| ![](https://i.imgur.com/LUaornG.png) | Pine | 200,000 |
-| ![](https://i.imgur.com/8Bbtr10.png) | Persian | 250,000 |
-| ![](https://i.imgur.com/lK6MxvT.png) | Bloody | 300,000 |
-| ![](https://i.imgur.com/7X3T4fx.png) | Night | 400,000 |
+| <img src="https://i.imgur.com/4KxG3A9.png" alt="Han Gem" style="zoom:20%;" /> | Han | 100,000 |
+| <img src="https://i.imgur.com/LUaornG.png" alt="Pine Gem" style="zoom:20%;" /> | Pine | 200,000 |
+| <img src="https://i.imgur.com/8Bbtr10.png" alt="Persian Gem" style="zoom:20%;" /> | Persian | 250,000 |
+| <img src="https://i.imgur.com/lK6MxvT.png" alt="Blood Gem" style="zoom:20%;" />| Blood | 300,000 |
+| <img src="https://i.imgur.com/7X3T4fx.png" alt="Night Gem" style="zoom:20%;" /> | Night | 400,000 |
 
 ## ATM Robbery
 Perhaps one of the best ways to make money is by robbing ATMs across the map. ATMs are no longer marked on your map and they are spawn dynamically. 
@@ -216,4 +215,4 @@ If a player dies or moves outside of the 15 meter radius during the ATM event no
 It is also worth nothing that there has to be a minimum of 20 players online for ATMs to be able to be robbed.
 
 ### ATM Locations:
-<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/ATMLocations.png" alt="ATM Locations" style=zoom80%/>
+<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/ATMLocations.png" alt="ATM Locations" style="zoom:80%;" />
