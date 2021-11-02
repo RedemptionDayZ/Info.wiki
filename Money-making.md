@@ -20,7 +20,7 @@ By far the quickest and easiest way of gaining quick cash with the drawback of h
 
 ### Locations
 
-The best loot spawns within Tier 4 Military loot areas. You can find these all far inland:
+The best loot spawns within Tier 4 Military loot areas. You can find these all far inland:  
 - Tisy Military
 - Black Market
 
@@ -30,7 +30,7 @@ Be warned - Tisy is a Toxic Zone and you will need full NBC Gear, Gas mask and F
 
 From best to 'worst' of the items I would pick up when doing a Tisy run.
 
-Prices Updated: 02/11/2021
+_Prices Updated: 02/11/2021_
 | Item | SZ Sell Price | BM Sell Price
 |:-----:|------------:|------------:|
 | PKM | 30,000 | 40,000 |
