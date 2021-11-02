@@ -8,8 +8,8 @@ We have also added 2 cements mixers to SZ, one in Novy SZ and one in Pulk SZ
 
 ## Claiming Land
 
-Before you can place your first base item, you must claim the land first. This can be done through the **land claim kit** bought at BM or Builder Trader 5,000, alternatively you can purchase this in Pulk or Novy Safezones for 10,000.
-Place the **land claim kit** in a location that outsiders cannot access easily as you can enable construction using it.
+Before you can place your first base item, you must claim the land first. This can be done through the **land claim kit** bought at all traders for 1,000, You will also need a **Territory Flag Kit** which can be purchased for 5,000
+Place the **land claim kit** in a location that outsiders cannot access easily as you can enable construction using it, the same for the **Territory Flag Kit**
 
 Now that you have placed it you can disable/enable construction anytime by walking up to it and pressing your action key `F` when the prompt appears.
 
@@ -20,7 +20,7 @@ We have now also added the ability to build another flag pole kit, which will st
 
 All tools that are necessary can be bought from either Black Market, Builder Traders and Safe Zone Traders:
 
-_prices updated 28/06/2021_
+_prices updated 02/11/2021_
 | Tool | Use | Price | SZ Price |
 |:---:|:---:|---:|---:|
 | Splitting Axe | Getting logs by chopping down trees | 2,500 | 2,500 |
@@ -31,7 +31,7 @@ _prices updated 28/06/2021_
 | Box of Nails | An ingredient in most building recipes | 1,000 | 2,000 |
 | Plank | An ingredient used in most building recipes | 5,000 | 10,000 |
 | Wooden Log | An ingredient used in most building recipes | 6,000 | 12,000 |
-| Metal Sheet | An ingredient used for T2 and some T3 recipes | 5,000 | 10,000 |
+| Sheet Metal | An ingredient used for T2 and some T3 recipes | 5,000 | 10,000 |
 | Mortar Mix | An ingredient used for T3 recipes and concrete bricks | 5,000 | 10,000 |
 | Concrete Mix | An ingredient used for making concrete bricks | Find Only, King of the Hill Reward, Airdrop | - |
 
@@ -59,33 +59,33 @@ _prices updated 28/06/2021_
 
 | Kit | Price | SZ Price |
 |:---:|---:|---:|
-| Foundation | 15,000 | 30,000 |
-| Wall | 15,000 | 30,000 |
-| Half Wall | 13,500 | 27,000 |
-| Door | 15,000 | 30,000 |
-| Gate | 15,000 | 30,000 |
-| Window | 15,000 | 30,000 |
-| Roof | 14,000 | 28,000 |
-| Floor | 14,000 | 28,000 |
-| Roof Hatch | 15,000 | 30,000 |
-| Floor Hatch | 15,000 | 30,000 |
-| Stair | 15,000 | 30,000 |
+| Foundation | 10,000 | 30,000 |
+| Wall | 10,000 | 30,000 |
+| Half Wall | 9,500 | 27,000 |
+| Door | 10,000 | 30,000 |
+| Gate | 10,000 | 30,000 |
+| Window | 10,000 | 30,000 |
+| Roof | 9,000 | 28,000 |
+| Floor | 9,000 | 28,000 |
+| Roof Hatch | 10,000 | 30,000 |
+| Floor Hatch | 10,000 | 30,000 |
+| Stair | 10,000 | 30,000 |
 
 ### Tier 3 (Concrete)
 
 | Kit | Price | SZ Price |
 |:---:|---:|---:|
-| Foundation | 30,000 | 60,000 |
-| Wall | 30,000 | 60,000 |
-| Half Wall | 15,000 | 30,000 |
-| Door | 30,000 | 60,000 |
-| Gate | 30,000 | 60,000 |
-| Window | 30,000 | 60,000 |
-| Roof | 20,000 | 40,000 |
-| Floor | 20,000 | 40,000 |
-| Roof Hatch | 30,000 | 60,000 |
-| Floor Hatch | 30,000 | 60,000 |
-| Stair | 30,000 | 60,000 |
+| Foundation | 20,000 | 60,000 |
+| Wall | 20,000 | 60,000 |
+| Half Wall | 10,000 | 30,000 |
+| Door | 20,000 | 60,000 |
+| Gate | 20,000 | 60,000 |
+| Window | 20,000 | 60,000 |
+| Roof | 15,000 | 40,000 |
+| Floor | 15,000 | 40,000 |
+| Roof Hatch | 20,000 | 60,000 |
+| Floor Hatch | 20,000 | 60,000 |
+| Stair | 20,000 | 60,000 |
 
 ## Codelock / Protection
 
