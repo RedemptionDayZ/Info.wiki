@@ -3,6 +3,9 @@ This page will attempt to help you understand how best to start making money. Th
 It is also important to understand that a player ATM holds a maximum of 500,000
 If you have a full ATM it's wise to think about finding a safe place to bury it. However other players can find these hidden stashes and dig them up.
 
+As this is a PvP server also, each player carries a Dog Tag on them which is worth 10,000 at SZ Trader or more at BM.
+You get that plus any gear from killing a player so this is usually most peoples primary income.
+
 - [Military Loot Runs](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#military-loot-runs)
 - [Weed Farming](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#weed-farming)
 - [Survivor Missions](https://github.com/RedemptionUK/RedemptionWiki/wiki/Survivor-Missions)
@@ -27,25 +30,25 @@ Be warned - Tisy is a Toxic Zone and you will need full NBC Gear, Gas mask and F
 
 From best to 'worst' of the items I would pick up when doing a Tisy run.
 
-Prices Updated: 28/06/2021
-| Item | Sell Price |
-|:-----:|------------:|
-| PKM | 30,000 |
-| Suspicious Blue Candy | 50,000 |
-| MG-42 | 30,000 |
-| M60E4 | 30,000 |
-| M240 | 20,000 |
-| MK48 | 20,000 |
-| M249 | 15,000 |
-| AWM_S | 10,000 |
-| VSV-338 | 10,000 |
-| Bullpup | 9,500 |
-| AWM | 6,500 |
-| MSR | 6,500 |
-| Legion Suppressor | 4,750 |
-| Hybrid Suppressor | 4,750 |
-| Standardised Suppressor | 3,500 |
-| Normalised Suppressor | 3,500 |
+Prices Updated: 02/11/2021
+| Item | SZ Sell Price | BM Sell Price
+|:-----:|------------:|------------:|
+| PKM | 30,000 | 40,000 |
+| Suspicious Blue Candy | - | 50,000 |
+| MG-42 | 30,000 | 40,000 |
+| M60E4 | 20,000 | 30,000 |
+| M240 | 20,000 | 28,125 |
+| MK48 | 20,000 | - |
+| M249 | 15,000 | 18,750 |
+| AWM_S | 10,000 | 14,500 |
+| VSV-338 | 10,000 | 14,500 |
+| Bullpup | 8,000 | 9,500 |
+| AWM | 6,500 | - |
+| MSR | 6,500 | - |
+| Legion Suppressor | 4,750 | - |
+| Hybrid Suppressor | 4,750 | - |
+| Standardised Suppressor | 3,500 | - |
+| Normalised Suppressor | 3,500 | - |
 
 ### Miscellaneous Tips
 - The MVS rucksack has 120 slots and can attach a rifle to it too. By far best bag for loot runs
@@ -131,12 +134,12 @@ _prices last updated 1/11/2021_
 
 | Strain | Bag Price | Brick Price | Grow Time |
 |:---:|---:|---:|:---:|
-| Skunk | 1,100 | 30,000 | 15 Minutes |
-| Blue God | 1,600 | 40,000 | 15 Minutes |
-| Purple Kush | 2,250 | 40,000 | 15 Minutes |
-| Stardawg | 3,000 | 400,000 | 15 Minutes |
-| Future | 3,000 | 45,000 | 20 Minutes |
-| S1 | 3,000 | 45,000 | 20 Minutes |
+| Skunk | 1,800 | 30,000 | 15 Minutes |
+| Blue God | 2,400 | 40,000 | 15 Minutes |
+| Purple Kush | 2,400 | 40,000 | 15 Minutes |
+| Stardawg | 2,400 | 40,000 | 15 Minutes |
+| Future | 2,700 | 45,000 | 20 Minutes |
+| S1 | 2,700 | 45,000 | 20 Minutes |
 | Nomad | 3,000 | 50,000 | 25 Minutes |
 | Black Frost | 3,000 | 50,000 | 25 Minutes |
 
@@ -206,7 +209,7 @@ You will need to go to the locations and check to see if they are active or not.
 
 These ATMs can be robbed every 2 hours, walk up to the ATM and press `f` key, you do **NOT** have to fold the `f` key. Once the robbery is in process you will need to stay within 15 meters of the ATM and stay within that 15 meters for the duration of the robbery which takes 15 minutes. If you manage to sucessfully rob the ATM the money will automatically go into your inventory if you have space.
 
-ATM robberies can yield **75,000** to **200,000** which also makes them a PvP hotspot so be prepared to fight your way out. 
+ATM robberies can yield **75,000** to **150,000** which also makes them a PvP hotspot so be prepared to fight your way out. 
 
 If a player dies or moves outside of the 15 meter radius during the ATM event no one else can rob that ATM for 2 hours, however you are free to move on to another ATM on the map.
 
