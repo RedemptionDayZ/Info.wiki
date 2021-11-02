@@ -10,7 +10,7 @@ Raiding tools can also be found in various dynamic events.
 | Redemption Firefighter Axe      | `Farm` `Industrial` `Fire Station`                           | Raiding                                     |
 | Redemption SledgeHammer         | `Farm` `Village` `Industrial` `Town`                         | Raiding                                     |
 | Redemption Hacksaw              | `Farm` `Industrial` `Industrial` `Town`                      | Raiding                                     |
-| Redemption Lockpick             | `Redemption Teddy Bear`                                      | Raiding Cars                                |
+| Redemption Lockpick             | `Classified`                                                 | Raiding Cars                                |
 | Mokia                           | `Redemption Teddy Bear`                                      | Raiding                                     |
 | Gems                            | `Teddy` `Tier 1` `Tier 2` `Tier 3` `Tier 4`                  | Money Making                                |
 | Teddy                           | `Tier 1` `Tier 2` `Tier 3` `Tier 4`                          | Money Making, gems and Mokias               |
