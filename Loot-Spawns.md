@@ -1,5 +1,8 @@
 This page will just detail where to find select important items.
 
+**Note**  
+Raiding tools can also be found in various dynamic events.
+
 | Item                            | Locations                                                    | Reason                                      |
 | ------------------------------- | ------------------------------------------------------------ | ------------------------------------------- |
 | Duct Tape                       | `Industrial` `Farm` `Town` `Village`                         | For making bottle suppressors & Weed Bricks |
@@ -7,7 +10,7 @@ This page will just detail where to find select important items.
 | Redemption Firefighter Axe      | `Farm` `Industrial` `Fire Station`                           | Raiding                                     |
 | Redemption SledgeHammer         | `Farm` `Village` `Industrial` `Town`                         | Raiding                                     |
 | Redemption Hacksaw              | `Farm` `Industrial` `Industrial` `Town`                      | Raiding                                     |
-| Redemption Lockpick             | `TBC`                                                        | Raiding Cars                                |
+| Redemption Lockpick             | `Redemption Teddy Bear`                                      | Raiding Cars                                |
 | Mokia                           | `Redemption Teddy Bear`                                      | Raiding                                     |
 | Gems                            | `Teddy` `Tier 1` `Tier 2` `Tier 3` `Tier 4`                  | Money Making                                |
 | Teddy                           | `Tier 1` `Tier 2` `Tier 3` `Tier 4`                          | Money Making, gems and Mokias               |
