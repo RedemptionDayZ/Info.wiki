@@ -72,6 +72,12 @@ Some items to look out for that are valuable for either player trading or raidin
 | Redemption Hacksaw | Raid Tool |
 | Redemption Lock Pick | Raid Tool |
 | Mokia | Raid Tool |
+| Burlap Sack | Raid Tool Ingredient | 
+| Sulfur / Charcoal Powder | Raid Tool Ingredient | 
+| Explosive | Raid Tool Ingredient | 
+| C4 Stick(s) | Raid Tool Ingredient | 
+| Electronic Repair Kit | Raid Tool Ingredient | 
+| Detonator | Raid Tool Ingredient | 
 | Weed Seeds | Weed Farming |
 
 ## Weed Farming
