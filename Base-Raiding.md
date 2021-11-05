@@ -11,7 +11,7 @@ This section will talk about the mechanics behind raiding. To see the rules plea
 |   Redemption Lock Pick   |           `Classified`             |
 |          Mokia           |      `Redemption Teddy Bear`       |
 |     Breaching Charge     |            `Craftable`             |
-|           C4             |            `Craftable`             |
+|  Heavy Breaching Charge  |            `Craftable`             |
 
 Also all raiding tools can be found in the [Care Package](https://github.com/RedemptionUK/RedemptionWiki/wiki/Care-Package) Drop except for the Mokia, that has a chance to be found inside a Redemption Teddy Bear. These are found all over the map.
 
