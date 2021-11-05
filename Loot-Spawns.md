@@ -11,12 +11,12 @@ Raiding tools can also be found in various dynamic events.
 | Redemption SledgeHammer         | `Farm` `Village` `Industrial` `Town`                                               | Raiding                                           |
 | Redemption Hacksaw              | `Farm` `Industrial` `Industrial` `Town`                                            | Raiding                                           |
 | Redemption Lockpick             | `Classified`                                                                       | Raiding Cars                                      |
-| Burlap Sack                     | `Industrial` `Farm` `Keycards` `KOTH`                                              | Making Breaching Charges                          |
-| Charcoal Powder                 | `Tier 1` `Tier 2` `Town` `Village` `Industrial` `Farm` `Keycards` `KOTH`           | Making Breaching Charges                          |
-| Sulfer Powder                   | `Tier 1` `Tier 2` `Town` `Village` `Industrial` `Farm` `Keycards` `KOTH`           | Making Breaching Charges                          |
-| Gunpowder                       | `Tier 2` `Tier 3` `Town` `Village` `Industrial` `Farm` `Keycards` `KOTH`           | Making Breaching Charges                          |
-| C4 Stick(s)                     | `Tier 3` `Tier 4` `Military` `Keycards` `KOTH`                                     | Raiding                                           |
-| Detonator                       | `Tier 3` `Tier 4` `Military` `Keycards` `KOTH`                                     | Raiding                                           |
+| Burlap Sack                     | `Industrial` `Farm`                                                                | Making Breaching Charges                          |
+| Charcoal Powder                 | `Tier 1` `Tier 2` `Town` `Village` `Industrial` `Farm`                             | Making Breaching Charges                          |
+| Sulfer Powder                   | `Tier 1` `Tier 2` `Town` `Village` `Industrial` `Farm`                             | Making Breaching Charges                          |
+| Gunpowder                       | `Tier 2` `Tier 3` `Town` `Village` `Industrial` `Farm`                             | Making Breaching Charges                          |
+| C4 Stick(s)                     | `Tier 3` `Tier 4` `Military`                                                       | Raiding                                           |
+| Detonator                       | `Tier 3` `Tier 4` `Military`                                                       | Raiding                                           |
 | Gems                            | `Teddy` `Tier 1` `Tier 2` `Tier 3` `Tier 4`                                        | Money Making                                      |
 | Teddy                           | `Tier 1` `Tier 2` `Tier 3` `Tier 4`                                                | Money Making, gems and Mokias                     |
 | Weed Seed Packs (all varieties) | `Town` `Village` `Farm` `Hunting`                                                  | Weed Farming                                      |
