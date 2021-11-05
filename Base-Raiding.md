@@ -31,8 +31,9 @@ To see where you can find these items refer to [Loot spawns](https://github.com/
 ### Breaching Charge Crafting
 - Charcoal Powder + Sulfur Powder = Gunpowder. 
 - 5x Gunpowder + Burlap Sack = Explosive
-- Explosive + Radio = Breaking Charge
+- Explosive + Radio = Breaking Charge  
 
+### Heavy Breaching Charge Crafting
 - 2x Single C4 Stick + Duct Tape = C4 Sticks
 - Detonator + C4 = C4 With No Wiring
 - C4 With No Wiring + Electronic Repair Kit = Heavy Breaching Charge
