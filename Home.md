@@ -3,7 +3,7 @@
 </p>
 
 Welcome to the Redemption wiki! If you haven't already then I recommend you join our [Discord](https://discord.gg/reddayz).  
-Whilst you are here, please make sure you read and understand the rules and come say.
+Whilst you are here, please make sure you read and understand the rules and come say hi.
 
 You can also visit our [website](https://redemptiondayz.com/).
 
