@@ -3,20 +3,20 @@
 Here you will find all the rules and an explanation or example for each rule so there can be no confusion.  
 
 - [Rules](#rules)
-  * [GENERAL INFO/RULES](#general-info-rules)
-  * [DISCORD RULES](#discord-rules)
-  * [SERVER RULES](#server-rules)
-  * [BASE BUILDING RULES](#base-building-rules)
-  * [RAIDING RULES](#raiding-rules)
-  * [PUNISHMENTS](#punishments)
-  * [STAFF PLAYING RULES](#staff-playing-rules)
-  * [FINAL RULE NOTICE](#final-rule-notice)
+  * [General Info/Rules](#general-info-rules)
+  * [Discord Rules](#discord-rules)
+  * [Server Rules](#server-rules)
+  * [Base Building Rules](#base-building-rules)
+  * [Raiding Rules](#raiding-rules)
+  * [Punishments](#punishments)
+  * [Staff Playing Rules](#staff-playing-rules)
+  * [Final Rule Notice](#final-rule-notice)
 
 
 
 If you have any queries or are still unsure about a particular rule, please make a support ticket on the Discord and ask the staff for more detail.
 
-## GENERAL INFO/RULES  
+## General Info/Rules  
 
 Being a part of our community should be treated as a privilege, we will look after you all if you help look after us and each other. It is impossible for us to write down every rule here so please use common sense in all situations and if you are unsure of anything please approach a member of staff. 
 
@@ -26,7 +26,7 @@ Ignorance is not an excuse, if a Staff Member suspects that you are knowingly br
 
 As stated all of the rules below are common sense, we shouldn't have to write these down but if you're not willing to follow them you will be punished.  
 
-## DISCORD RULES  
+## Discord Rules  
 
 **• ENGLISH ONLY IN DISCORD (find-friends is the only exception)**
 
@@ -96,7 +96,7 @@ As stated all of the rules below are common sense, we shouldn't have to write th
 
 
 
-## SERVER RULES
+## Server Rules
 
 **• All discord rules also apply to our DayZ Servers where applicable.**
 
@@ -176,7 +176,7 @@ As stated all of the rules below are common sense, we shouldn't have to write th
 
 
 
-## BASE BUILDING RULES
+## Base Building Rules
 
 **• All bases must have a support frame/structure**
 
@@ -290,7 +290,7 @@ As stated all of the rules below are common sense, we shouldn't have to write th
 
 *If your base becomes open due to illegal parts on the base this is your responsibility, i.e backwards doors being deleted, illegal extensions blocking doors or windows*<br><br>
 
-## RAIDING RULES
+## Raiding Rules
 
 **• Raiding needs to be done in a realistic way**
 
@@ -344,7 +344,7 @@ As stated all of the rules below are common sense, we shouldn't have to write th
 
 *Raid times - Subject to changes*<br><br>
 
-## PUNISHMENTS
+## Punishments
 
 All rule breaking will be dealt with on a case to case basis and using our strike system, which is as follows:  
 
@@ -373,7 +373,7 @@ A note will be placed on the offending person/s account, you can’t hide from t
 If you have been banned in any of the above ways you have to go through our ban appeal process on our website.  
 
 
-## STAFF PLAYING RULES  
+## Staff Playing Rules  
 
 If staff with to play they must follow these simple rules:
 
@@ -422,7 +422,7 @@ I trust my staff and no decision is made regarding them lightly, nobody wants to
 Any Abuse WHATSOEVER is an instant dismissal from the team/discord/server. ZERO TOLERANCE.  
 
 
-## FINAL RULE NOTICE  
+## Final Rule Notice  
 
 As stated above the staff team reserves the right to take action of anything they see fit that is not listed in the rules above with reason and proof
 
