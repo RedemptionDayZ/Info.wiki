@@ -12,6 +12,8 @@ You can follow our [Twitter](https://twitter.com/redemption_dayz)
 This wiki was created to help new and experienced DayZ players understand the economy and other changes made to this server. Sometimes when joining a server there are a lot of tiny adjustments that you would never know existed. This aims to rectify that!
 
 ## Contents
+### Rules
+- [Rules](https://github.com/RedemptionUK/RedemptionWiki/wiki/Rules)
 
 ### Bases
 - [Base Building](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Building)
