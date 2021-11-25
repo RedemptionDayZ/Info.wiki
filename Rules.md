@@ -110,7 +110,7 @@ As stated all of the rules below are common sense, we shouldn't have to write th
 
 • NO PvP within the 600m radius of the safezones
 
-*Not shooting, killing, damaging players within 600M of Pulk SZ or Novy SZ*
+*Not shooting, killing, damaging players within 600M of the safe zones*
 
 • NO griefing/stream sniping 
 
