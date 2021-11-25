@@ -14,7 +14,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 ## Contents
 
 ### Rules
--[Rules](https://github.com/RedemptionUK/RedemptionWiki/wiki/Rules)
+- [Rules](https://github.com/RedemptionUK/RedemptionWiki/wiki/Rules)
 
 ### Bases
 - [Base Building](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Building)
