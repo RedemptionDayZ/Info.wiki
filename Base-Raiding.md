@@ -23,7 +23,6 @@ To see where you can find these items refer to [Loot spawns](https://github.com/
 |   Raiding Hatchet      | 20 Mins  |   No     |   No     |
 |   Raiding Fireaxe      | 20 Mins  | 25 Mins  |   No     |
 | Raiding Sledgehammer   | 20 Mins  | 25 Mins  | 30 Mins  |
-|        Mokia           | 7.5 Mins | 7.5 Mins | 7.5 Mins |
 |   Breaching Charge     | ? | ? | ? |
 | Heavy Breaching Charge | ? | ? | ? |
 
