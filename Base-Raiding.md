@@ -36,7 +36,7 @@ To see where you can find these items refer to [Loot spawns](https://github.com/
 - Detonator + C4 = C4 With No Wiring
 - C4 With No Wiring + Electronic Repair Kit = Heavy Breaching Charge
 
-### Car Raiding
+### Vehicle Raiding
 Although cars are find only, you are still able to buy keys from the vehicle trader and assign keys to them. However this does not make them 100% safe. You are able to raid a car with the **Redemption Lock Pick** There is a 60% of chance of success and takes 20 mins.
 
 ### Codelock Raiding
