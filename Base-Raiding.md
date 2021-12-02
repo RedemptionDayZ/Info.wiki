@@ -9,7 +9,6 @@ This section will talk about the mechanics behind raiding. To see the rules plea
 | Redemption Sledge Hammer |   `Industrial` `Village` `Farm`    |
 |    Redemption Hacksaw    |        `Industrial` `Farm`         |
 |   Redemption Lock Pick   |           `Classified`             |
-|          Mokia           |      `Redemption Teddy Bear`       |
 |     Breaching Charge     |            `Craftable`             |
 |  Heavy Breaching Charge  |            `Craftable`             |
 
