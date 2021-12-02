@@ -12,7 +12,7 @@ This section will talk about the mechanics behind raiding. To see the rules plea
 |     Breaching Charge     |            `Craftable`             |
 |  Heavy Breaching Charge  |            `Craftable`             |
 
-Also all raiding tools can be found in the [Care Package](https://github.com/RedemptionUK/RedemptionWiki/wiki/Care-Package) Drop except for the Mokia, that has a chance to be found inside a Redemption Teddy Bear. These are found all over the map.
+Also all raiding tools can be found in the [Care Package](https://github.com/RedemptionUK/RedemptionWiki/wiki/Care-Package) drop and various other events that spawn on the map. C4 parts can be found rarely across the map and are also found in random events and keycards. The higher the tier keycard, the better/more of something you *may* get.
 
 To see where you can find these items refer to [Loot spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns).
 
