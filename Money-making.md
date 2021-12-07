@@ -16,8 +16,10 @@ You get that plus any gear from killing a player so this is usually most peoples
 - [ATM Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#ATM-Robbery)
 
 ## Dog Tags
-Dog tags are a great source of income if you like to PvP. The longer a player has been alive the more the dog tag is worth.
-_Prices Updated: 02/11/2021_
+Dog tags are a great source of income if you like to PvP. The longer a player has been alive the more the dog tag is worth.  
+
+_Prices Updated: 07/12/2021_  
+
 | Dog Tag Type | Player Alive Time |SZ Sell Price | BM Sell Price |
 |:------------:|:-----------------:|-------------:|--------------:|
 |   Survivor   |     **Spawn**     |     2,000    |     4,000     |
