@@ -6,6 +6,7 @@ If you have a full ATM it's wise to think about finding a safe place to bury it.
 As this is a PvP server also, each player carries a Dog Tag on them which is worth 10,000 at SZ Trader or more at BM.
 You get that plus any gear from killing a player so this is usually most peoples primary income.
 
+- [Dog Tags](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#dog-tags)
 - [Military Loot Runs](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#military-loot-runs)
 - [Weed Farming](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#weed-farming)
 - [Survivor Missions](https://github.com/RedemptionUK/RedemptionWiki/wiki/Survivor-Missions)
@@ -13,6 +14,16 @@ You get that plus any gear from killing a player so this is usually most peoples
 - [Teddy Bears](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#Teddy-Bears)
 - [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#Gems)
 - [ATM Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#ATM-Robbery)
+
+## Dog Tags
+Dog tags are a great source of income if you like to PvP. The longer a player has been alive the more the dog tag is worth.
+_Prices Updated: 02/11/2021_
+| Dog Tag Type | Player Alive Time |SZ Sell Price | BM Sell Price |
+|:------------:|:-----------------:|-------------:|--------------:|
+|   Survivor   |     **Spawn**     |     2,000    |     4,000     |
+|    Silver    |      30 Mins      |    10,000    |    12,000     |
+|   Granite    |      4 Hours      |    20,000    |    23,000     |
+|    Cobalt    |      8 Hours      |    50,000    |    55,000     |
 
 ## Military Loot runs
 
