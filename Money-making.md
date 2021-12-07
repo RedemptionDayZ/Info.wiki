@@ -24,7 +24,7 @@ The best loot spawns within Tier 4 Military loot areas. You can find these all f
 - Tisy Military
 - Black Market
 
-Be warned - Tisy is a Toxic Zone and you will need full NBC Gear, Gas mask and Filters.
+Be warned - Tisy can be a Toxic Zone and you will need full NBC Gear, Gas mask and Filters due to Toxic Zones.
 
 ### Items to look out for
 
