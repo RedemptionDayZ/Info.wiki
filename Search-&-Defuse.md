@@ -32,7 +32,7 @@ You will also have a constant beeping sound letting you know your are still defu
 
 [Bomb Beep](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/C4_Beep.mp3?raw=true)
 
-Once the bomb timer reaches 0 they will explode destroying all loot after **30 minutes**.
+The bomb will countdown from **30 minutes** to 0 the bomb will explode destroying any loot.
 
 ***
 
@@ -74,7 +74,7 @@ Jam countdown:
 
 Once you have finished unjamming the countdown will resume where it was previously.  
 
-To unjam the Defuser you will need to go back to the breifcase and you will be prompted to press `f` to unjam the Defuser.
+To unjam the Defuser you will need to go back to the breifcase and you will be prompted to press and hold `left mouse button` to unjam the Defuser.
 Unjamming takes **10 seconds**.  
 
 Unjam prompt:
