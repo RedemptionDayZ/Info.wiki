@@ -74,7 +74,7 @@ Jam countdown:
 
 Once you have finished unjamming the countdown will resume where it was previously.  
 
-To unjam the Defuser you will need to go back to the breifcase and you will be prompted to press and hold `left mouse button` to unjam the Defuser.
+To unjam the Defuser you will need to go back to the briefcase and you will be prompted to press and hold `left mouse button` to unjam the Defuser.
 Unjamming takes **10 seconds**.  
 
 Unjam prompt:
