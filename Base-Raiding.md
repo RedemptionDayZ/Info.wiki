@@ -17,7 +17,7 @@ Also all raiding tools can be found in the [Care Package](https://github.com/Red
 To see where you can find these items refer to [Loot spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns).
 
 ## Raiding Tiers
-
+*Timings outdated to be updated soon*
 |         Tool         | Tier 1   | Tier 2   | Tier 3   |
 | :--------------------: | :------: | :------: | :------: |
 |   Raiding Hatchet      | 20 Mins  |   No     |   No     |
