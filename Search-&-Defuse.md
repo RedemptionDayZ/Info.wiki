@@ -32,7 +32,7 @@ You will also have a constant beeping sound letting you know your are still defu
 
 [Bomb Beep](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/C4_Beep.mp3?raw=true)
 
-Once bombs spawn they will explode destroying all loot after **30 minutes**.
+Once the bomb timer reaches 0 they will explode destroying all loot after **30 minutes**.
 
 ***
 
