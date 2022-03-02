@@ -65,6 +65,7 @@ Once you have successfully defused the bomb you will recieve a notifcation sayin
 #### Defuser Jam
 
 When and if the Defuser jams you will then have **60 seconds** to unjam it.  
+You will hear an audio cue and the timer will change and the colour will become **red**.  
 
 Jam countdown:
 <img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Jammed.png" alt="Jammed" style="zoom:40%;" />
