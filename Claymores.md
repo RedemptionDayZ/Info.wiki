@@ -1,7 +1,5 @@
 Here on Redemption we have a pretty unique mod that adds in Claymores! These have a wide range of abilities that can be used in creative ways to kill your enemies.
 
-You can currently only find them in [Airdrops](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops)
-
 You can find a video demonstration [here](https://www.youtube.com/watch?v=HGrtud694p4)
 
 There are two items added with this, Claymore and the Claymore Remote Detonator:
@@ -22,4 +20,4 @@ To actually blow up the claymores, hold the detonator in your hands and read the
 
 ## Some extra tricks
 
-A very cool aspect of this is that these claymores stay linked whilst in an inventory of any kind. This means you can have a claymore in your backpack and detonate it, or put it in someone else's backpack...the possibilities here are pretty extensive and I'll let you figure out some of the more crafty ways you could kill a player with this...
+A very cool aspect of this is that these claymores stay linked whilst in an inventory of any kind. This means you can have a claymore in your backpack and detonate it, or put it in someone else's backpack... The possibilities here are pretty extensive and I'll let you figure out some of the more crafty ways you could kill a player with this...
