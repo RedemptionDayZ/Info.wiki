@@ -15,7 +15,7 @@ Now that you have placed it you can disable/enable construction anytime by walki
 
 Land claiming covers a 30 metre radius around the centre of the flagpole. 
 
-_Please note:_ The **Territory Flag Kit** assigns to the group you're in when setting it down, and if you wish to change groups, you'll need to dismantle the old **Territory Flag Kit** before changing groups, and placing a new one. Failing to do this will result in you not being able to build in that area after leaving the group.
+_Please note: The Territory Flag Kit assigns to the group you're in when setting it down, and if you wish to change groups, you'll need to dismantle the old Territory Flag Kit before changing groups, and placing a new one. Failing to do this will result in you not being able to build in that area after leaving the group._
 
 ## Tools
 
