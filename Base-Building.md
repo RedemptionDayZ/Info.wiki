@@ -23,7 +23,7 @@ _Please note: The Territory Flag Kit assigns to the group you're in when setting
 All tools that are necessary can be bought from either Black Market, Builder Traders or Safe Zone Traders:
 
 | Tool | Use |
-|:---:|:---:|---:|---:|
+|:---:|:---:|
 | Splitting Axe | Getting logs by chopping down trees | 
 | Handsaw | Creating planks by sawing logs or by sawing plank piles | 
 | Hammer | Used to build walls where applicable with BBP | 
