@@ -42,5 +42,3 @@ Cars can be found and fixed up and can also be bought at the Black Market and Sa
 ### Codelock Raiding
 
 Codelocks can be attached to tents, lockers and storage they can be raided using the **Raiding Hacksaw** and takes **15 mins** to open **tents**.
-
-Please refer to the [Base Building](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Building#codelock--protection) section for what codelocks can attach to what.
