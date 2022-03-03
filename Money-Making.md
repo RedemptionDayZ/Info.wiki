@@ -24,7 +24,7 @@ There are 4 tiers of dogtag you'll find on a dead player. The types vary dependi
 
 | Dog Tag Type | Player Alive Time |
 |:------------:|:-----------------:|
-|   Survivor   |     **Spawn**     |
+|   Survivor   |     Spawn     |
 |    Silver    |      30 Mins      |
 |   Granite    |      4 Hours      |
 |    Cobalt    |      8 Hours      |
