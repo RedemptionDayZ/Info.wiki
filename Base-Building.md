@@ -21,7 +21,7 @@ _Please note: The Territory Flag Kit assigns to the group you're in when setting
 
 All tools that are necessary can be bought from either Black Market, Builder Traders or Safe Zone Traders:
 
-_prices updated 03/03/2022_
+_Prices updated 03/03/2022_
 | Tool | Use | Builder Items/Black Market Price | SZ Price |
 |:---:|:---:|---:|---:|
 | Splitting Axe | Getting logs by chopping down trees | 2,500 | 2,500 |
