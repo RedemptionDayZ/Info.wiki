@@ -16,8 +16,8 @@ Hold the Claymore in your hands and press the place button, move the hologram to
 
 For this you need one or more claymores and the remote detonator. Drop the desired claymores on the floor (not place) and hold the detonator in your hands, you will see the option to link an explosive. You can chain link multiple claymores to one detonator.
 
-To actually blow up the claymores, hold the detonator in your hands and read the text in the bottom left. It will have multiple options for you to scroll through including blowing up the individual linked claymores, blowing them all up or unlinking them all.
+To blow up the claymores, hold the detonator in your hands and read the text in the bottom left. It will have multiple options for you to scroll through including blowing up the individual linked claymores, blowing them all up or unlinking them all.
 
-## Some extra tricks
+## Some Extra Tricks
 
 A very cool aspect of this is that these claymores stay linked whilst in an inventory of any kind. This means you can have a claymore in your backpack and detonate it, or put it in someone else's backpack... The possibilities here are pretty extensive and I'll let you figure out some of the more crafty ways you could kill a player with this...
