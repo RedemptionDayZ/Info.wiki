@@ -30,7 +30,7 @@ Along with the guns there are select attachments that can also be painted. These
 
 ## Guns
 
-_Updated 05/07/2021_
+_Updated 03/03/2022_
 
 | Gun Name | Camos Applicable |
 |:---:|:---:|
@@ -44,7 +44,7 @@ _Updated 05/07/2021_
 | DDM4V5 | Toxic, Pink, Flag, BGU, Hex |
 | Deagle | Gold |
 | DSA-58 | Cartel |
-| LAR | Hornet, Relish, Toxic, BGU, Impact |
+| LAR | Hornet, Relish, Toxic, BGU, Impact, Wallad |
 | HK417 | BGU, Autumn |
 | HK-417 | Autumn |
 | HoneyBadger (5.56 & .300BO) | Black, Green, Tan, Green Camo, Tan Camo |
@@ -62,12 +62,14 @@ _Updated 05/07/2021_
 | VSD | Autumn |
 | Tar21 / Tar21S | Elysium, Black, Tan |
 | VSV | Gold |
+| AX-50 | Gold Match |
+| M107 | Graffiti |
 
 ## Attachments
 
 | Attachment Name | Camos Applicable |
 |---|---|
-| LAR Polymer Buttstock | Hornet, Toxic |
+| LAR Polymer Buttstock | Hornet, Toxic, Wallad |
 | M4 Telescopic Buttstock | Green |
 | M4 MP Buttstock | Green |
 | M4 CQB Buttstock | Green |
@@ -89,39 +91,43 @@ _Updated 05/07/2021_
 | Hunting Optic 4-12 | ERDL |
 | Hybrid Suppressor | Black, Green, Autumn |
 | M110 CSASS Magazine | ERDL |
+| M107 Suppressor | Graffiti |
 
 ## List of Spraycans
 
-- Paint Remover
-- Black
-- Green
-- Hornet
-- Relish
-- Autumn
-- Gold
-- BGU
-- White
-- Royal
-- Noble
-- Toxic
-- Flag
-- Meme
-- Elysium
-- Cartel
-- Tan
-- Tan Camo
-- Digital Tan
-- Green Camo
-- UCP
-- Blood Moon
-- Frostbite
-- Snow
-- Woodland
-- Impact
-- ERDL
-- Pink
-- Hex
-- ERDL
-- Paddyflage
+* Paint Remover
+* Black
+* Green
+* Hornet
+* Relish
+* Autumn
+* Gold
+* BGU
+* White
+* Royal
+* Noble
+* Toxic
+* Flag
+* Meme
+* Elysium
+* Cartel
+* Tan
+* Tan Camo
+* Digital Tan
+* Green Camo
+* UCP
+* Blood Moon
+* Frostbite
+* Snow
+* Woodland
+* Impact
+* ERDL
+* Pink
+* Hex
+* ERDL
+* Paddyflage
+* Gold Match
+* Wallad
+* Graffiti
 
 
