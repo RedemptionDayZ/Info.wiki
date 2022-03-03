@@ -1,13 +1,14 @@
-This is a contested PvP area due to the rarity of this drop. 
+This is a contested PvP area due to the rarity and length of time this event is active.
+
 It drops every 3 hours so once per restart and is a sort of mega drop. Although the contents will remain a secret, it is most certainly worth paying attention to this event, it can contain some serious loot and gear.
 
-It works much the same way as an Airdrop. There will be a notifcation 20 minutes before it drops telling you the drop location. 
+It works much the same way as an airdrop. There will be a notifcation 15 minutes before it drops telling you the drop location. 
 You will get another warning at 3 minutes before it's due to be dropped and then once it has dropped it takes 5 minutes to land.
 
-You wil be able to see where it drops due to the road flare on the ground at the spawn location. Also you can see and hear this drop.
+You will be able to see where it drops, due to the road flare on the ground at the spawn location. Also you can see and hear this drop.
 If you look into the sky you will see our crate dropping with a parachute and you will also hear the sounds, especially once it gets closer to the ground.
 
-You will see these locations on the map once it has been announced. 
+You will see these locations marked on the map once it has been announced. 
 
 ## Possible Locations
 
@@ -30,5 +31,6 @@ _Insert Picture of Care Package In the Sky_
 _Insert Picture of Care package on the ground_
 
 ## Loot  
-Although the details of the loot will remain hidden, as it's best if you go see for yourself.  
+Although the details of the loot will remain hidden, it's best if you go see for yourself.  
+
 You can expect a range of guns and other items ranging from mid to high tier. You will always find something of value though.
