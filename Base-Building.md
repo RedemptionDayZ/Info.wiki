@@ -8,7 +8,8 @@ We also have 2 cements mixers in Safe Zones, one in Novy SZ and one in Pulk SZ. 
 
 ## Claiming Land
 
-Before you can place your first base item, you must claim the land first. This can be done through the **land claim kit** bought at all traders for 1,000, You will also need a **Territory Flag Kit** which can be purchased for 5,000.
+Before you can place your first base item, you must claim the land first. This can be done through the **land claim kit** bought at all traders. You will also need a **Territory Flag Kit** which can be purchased from the traders also.
+
 Place the **land claim kit** in a location that outsiders cannot access easily, as you can enable construction using it, the same for the **Territory Flag Kit**.
 
 Now that you have placed it you can disable/enable construction anytime by walking up to it and pressing your action key `F` when the prompt appears.
@@ -21,21 +22,20 @@ _Please note: The Territory Flag Kit assigns to the group you're in when setting
 
 All tools that are necessary can be bought from either Black Market, Builder Traders or Safe Zone Traders:
 
-_Prices updated 03/03/2022_
-| Tool | Use | Builder Items/Black Market Price | SZ Price |
+| Tool | Use |
 |:---:|:---:|---:|---:|
-| Splitting Axe | Getting logs by chopping down trees | 2,500 | 2,500 |
-| Handsaw | Creating planks by sawing logs or by sawing plank piles | 1,000 | 1,000 |
-| Hammer | Used to build walls where applicable with BBP | 1,000 | 1,000 |
-| Hatchet | Used to chop down trees and build walls where applicable with BBP | 1,000 | 1,000 |
-| Pliers | Used to remove barbed wire | 500 | 500 |
-| Shovel | Used to build BBP tier 3 concrete walls, well kits and garden patches | 1,000 | 1,000 |
-| Box of Nails | An ingredient in most building recipes | 1,000 | 2,000 |
-| Plank | An ingredient used in most building recipes | 5,000 | 10,000 |
-| Wooden Log | An ingredient used in most building recipes | 6,000 | 12,000 |
-| Sheet Metal | An ingredient used for T2 and some T3 recipes | 5,000 | 10,000 |
-| Mortar Mix | An ingredient used for T3 recipes and concrete bricks | 5,000 | 10,000 |
-| Concrete Mix | An ingredient used for making concrete bricks | Find only (Industrial tier) or building Airdrops | - |
+| Splitting Axe | Getting logs by chopping down trees | 
+| Handsaw | Creating planks by sawing logs or by sawing plank piles | 
+| Hammer | Used to build walls where applicable with BBP | 
+| Hatchet | Used to chop down trees and build walls where applicable with BBP |
+| Pliers | Used to remove barbed wire |
+| Shovel | Used to build BBP tier 3 concrete walls, well kits and garden patches |
+| Box of Nails | An ingredient in most building recipes |
+| Plank | An ingredient used in most building recipes |
+| Wooden Log | An ingredient used in most building recipes | 
+| Sheet Metal | An ingredient used for T2 and some T3 recipes | 
+| Mortar Mix | An ingredient used for T3 recipes and concrete bricks | 
+| Concrete Mix | An ingredient used for making concrete bricks | 
 
 ## Building Kits
 
