@@ -1,9 +1,11 @@
 This page will attempt to help you understand how best to start making money. This includes looting (what items to look out for), weed farming and other profitable endeavours.
 
-It is also important to understand that a player ATM holds a maximum of 500,000
-If you have a full ATM it's wise to think about finding a safe place to bury it. However other players can find these hidden stashes and dig them up.
+It is also important to understand that a player ATM holds a maximum of 500,000.
 
-As this is a PvP server also, each player carries a Dog Tag on them which is worth 10,000 at SZ Trader or more at BM.
+If you have a full ATM it's wise to think about finding a safe place to bury it or store it, like your base. However other players can find hidden stashes and dig them up.
+
+As this is a PvP server also, each player carries a Dog Tag on them which is worth money at the SZ Trader or even more at Black Market.
+
 You get that plus any gear from killing a player so this is usually most peoples primary income.
 
 - [Dog Tags](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#dog-tags)
@@ -18,73 +20,62 @@ You get that plus any gear from killing a player so this is usually most peoples
 ## Dog Tags
 Dog tags are a great source of income if you like to PvP. The longer a player has been alive the more the dog tag is worth.  
 
-_Prices Updated: 07/12/2021_  
+There are 4 tiers of dogtag you'll find on a dead player. The types vary depending on the time that player has been alive:
 
-| Dog Tag Type | Player Alive Time |SZ Sell Price | BM Sell Price |
-|:------------:|:-----------------:|-------------:|--------------:|
-|   Survivor   |     **Spawn**     |     2,000    |     4,000     |
-|    Silver    |      30 Mins      |    10,000    |    12,000     |
-|   Granite    |      4 Hours      |    20,000    |    23,000     |
-|    Cobalt    |      8 Hours      |    50,000    |    55,000     |
+| Dog Tag Type | Player Alive Time |
+|:------------:|:-----------------:|
+|   Survivor   |     **Spawn**     |
+|    Silver    |      30 Mins      |
+|   Granite    |      4 Hours      |
+|    Cobalt    |      8 Hours      |
 
 ## Military Loot runs
 
-By far the quickest and easiest way of gaining quick cash with the drawback of having to travel to high risk areas on the map! For best results having a car is definitely recommended as it allows you to travel from trader to a location quickly whilst also having a large inventory to store all the items you find. However not particularly possible for your first loot run.
+By far the quickest and easiest way of gaining quick cash, with the drawback of having to travel to high risk areas on the map! For best results, having a car is definitely recommended as it allows you to travel from trader to a location quickly, whilst also having a large inventory to store all the items you find. However not particularly possible for your first loot run. Grab a large backpack or 2 and set off towards one of the military locations marked on the map.
 
 ### Locations
 
 The best loot spawns within Tier 4 Military loot areas. You can find these all far inland:  
-- Tisy Military
-- Black Market
-
-Be warned - Tisy can be a Toxic Zone and you will need full NBC Gear, Gas mask and Filters due to Toxic Zones.
+* Tisy Military
+* Black Market
+* Tri Kresta
 
 ### Items to look out for
 
-From best to 'worst' of the items I would pick up when doing a Tisy run.
-
-_Prices Updated: 02/11/2021_
-| Item | SZ Sell Price | BM Sell Price
-|:-----:|------------:|------------:|
-| PKM | 30,000 | 40,000 |
-| Suspicious Blue Candy | - | 50,000 |
-| MG-42 | 30,000 | 40,000 |
-| M60E4 | 20,000 | 30,000 |
-| M240 | 20,000 | 28,125 |
-| MK48 | 20,000 | - |
-| M249 | 15,000 | 18,750 |
-| AWM_S | 10,000 | 14,500 |
-| VSV-338 | 10,000 | 14,500 |
-| Bullpup | 8,000 | 9,500 |
-| AWM | 6,500 | - |
-| MSR | 6,500 | - |
-| Legion Suppressor | 4,750 | - |
-| Hybrid Suppressor | 4,750 | - |
-| Standardised Suppressor | 3,500 | - |
-| Normalised Suppressor | 3,500 | - |
+Keep your eyes peeled in Tier 4 Military loot areas for high value items, such as:
+* PKM
+* Suspicious Blue Candy
+* MG-42
+* M60E4
+* M240
+* MK48
+* M249
+* AWM_S
+* VSV-338
+* Bullpup
+* AWM
+* MSR
+* Legion Suppressor
+* Hybrid Suppressor
+* Standardised Suppressor
+* Normalized Suppressor
 
 ### Miscellaneous Tips
-- The MVS rucksack has 120 slots and can attach a rifle to it too. By far best bag for loot runs
-- Bullpup is smaller than AWM / MSR, save inventory space and sell for more
-- Suppressors sell for a decent amount considering their size
-- Consider taking optics and other attachments to fill up your inventory
-- If you get particularly unlucky or are looting lower tier areas then switch out weapons if the new one fits some of these:
-    - Higher calibre
-    - Suppressed
-    - Same price etc. but smaller
-- You can also put attachments on the guns in your inventory to save space
+* The rifle bag has 140 slots and can attach a rifle on the side
+* The MVS rucksack has 120 slots and can attach a rifle on the side
+* Bullpup is smaller than AWM / MSR, save inventory space and sell for more
+* Suppressors sell for a decent amount considering their size
+* Consider taking optics and other attachments to fill up your inventory
+* You can also put attachments on the guns in your inventory to save space
 
-
-Some items to look out for that are valuable for either player trading or raiding etc.
-
-| Item | Reason to pick up |
-|:---:|:---:|
+Some items to look out for that are valuable for either player trading or raiding etc:
+| Item | Use |
+|:----:|:---:|
 | Redemption Hatchet | Raid Tool |
 | Redemption Fireaxe | Raid Tool |
 | Redemption Sledge Hammer | Raid Tool |
 | Redemption Hacksaw | Raid Tool |
 | Redemption Lock Pick | Raid Tool |
-| Mokia | Raid Tool |
 | Burlap Sack | Raid Tool Ingredient | 
 | Sulfur / Charcoal Powder | Raid Tool Ingredient | 
 | Explosive | Raid Tool Ingredient | 
@@ -99,27 +90,26 @@ Weed farming is a mostly risk free approach and if set up correctly can be just 
 
 ### Prerequisites
 
-- A base with some floor space available (technically optional but without it people could steal your farm)
-- Weed seeds (more down below)
-- Greenhouse (more down below)
-- Planter Boxes (more down below)
+1. A base with some floor space available (technically optional but without it people could steal your farm)
+2. Weed seeds (more down below)
+3. Greenhouse (more down below)
+4. Planter Boxes (more down below)
 
 ### Seeds
 
 You can find these in towns, villages, farms and hunting locations or buy them off of players.
 
-There are 8 different variants of weed, all are grown in the same way but are sold for different prices ( shown later )
+There are 8 different variants of weed, all are grown in the same way but are sold for different prices.
 
-Here is a list with them ordered from common to rarest
-
-- Skunk
-- Blue God
-- Purple Kush
-- Stardawg
-- Future
-- S1
-- Nomad
-- Black Frost
+Here is a list with them ordered from common to rarest:
+* Skunk
+* Blue God
+* Purple Kush
+* Stardawg
+* Future
+* S1
+* Nomad
+* Black Frost
 
 Each pack of seeds contains 9 seeds. Where they spawn can be found [here](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns).
 
