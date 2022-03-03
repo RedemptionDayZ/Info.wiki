@@ -4,7 +4,7 @@ On Redemption we use [Base Building Plus](https://steamcommunity.com/sharedfiles
 
 Please refer to the modders wiki [here](https://github.com/FelixForesight2020/BaseBuildingPlus/wiki) as it is fully detailed and gives you everything you need to know! Everything on there applies to Redemption (cement mixer locations and recipes etc. are all default).
 
-We also have 2 cements mixers in Safe Zones, one in Novy SZ and one in Pulk SZ. Use these as you would any other, as detailed in the BBP wiki [here](https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Cement-Mixer-Locations-with-Pictures)
+We also have 2 cements mixers in Safe Zones, one in Novy SZ and one in Pulk SZ. Use these as you would any other, as detailed in the BBP wiki [here](https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Cement-Mixer-Locations-with-Pictures).
 
 ## Claiming Land
 
