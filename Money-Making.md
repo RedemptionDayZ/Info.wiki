@@ -68,6 +68,7 @@ Keep your eyes peeled in Tier 4 Military loot areas for high value items, such a
 * Consider taking optics and other attachments to fill up your inventory
 * You can also put attachments on the guns in your inventory to save space
 
+
 > Some items to look out for that are valuable for either player trading or raiding etc:
 > | Item | Use |
 > |:----:|:---:|
@@ -83,6 +84,7 @@ Keep your eyes peeled in Tier 4 Military loot areas for high value items, such a
 > | Electronic Repair Kit | Raid Tool Ingredient | 
 > | Detonator | Raid Tool Ingredient | 
 > | Weed Seeds | Weed Farming |
+
 
 ## Weed Farming
 
@@ -186,6 +188,15 @@ It is worth noting that these can sell for more at Black Market.
 
 > To get current prices for teddy bears, please use the [#trader-prices bot on our Discord](https://discord.com/channels/715233593475072080/834473150368186369)
 
+| Teddy Bears Available |
+|:---:|
+| Beige | 
+| Brown |
+| Pink | 
+| White | 
+| ERDL | 
+| Redemption | 
+
 ## Gems
 
 Gems can be found all over the map and they are incredible hard to find. They also have a chance of spawning inside of a Teddy Bear. These can be sold both Pulk and Novy Safezone Traders under the "Currency & Documents" trader.
@@ -194,8 +205,8 @@ Gems can be found all over the map and they are incredible hard to find. They al
 
 It is worth noting that these can sell for more at Black Market.
 
-| | Gem Type (in order of rarity/sell price) | 
-|---|:---:|---:|
+| Picture of Gem | Gem Type (in order of rarity/sell price) | 
+|:---:|:---:|
 | <img src="https://i.imgur.com/4KxG3A9.png" alt="Han Gem" style="zoom:20%;" /> | Han | 
 | <img src="https://i.imgur.com/LUaornG.png" alt="Pine Gem" style="zoom:20%;" /> | Pine | 
 | <img src="https://i.imgur.com/8Bbtr10.png" alt="Persian Gem" style="zoom:20%;" /> | Persian | 
