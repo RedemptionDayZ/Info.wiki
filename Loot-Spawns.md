@@ -13,13 +13,13 @@ Raiding tools can also be found in various dynamic events such as airdrops and c
 | Redemption Lockpick             | `Classified`                                                                       | Raiding Cars                                                           |
 | Burlap Sack                     | `Industrial` `Farm`                                                                | Making Breaching Charges                                               |
 | Charcoal Powder                 | `Tier 1` `Tier 2` `Town` `Village` `Industrial` `Farm`                             | Making Breaching Charges                                               |
-| Sulfer Powder                   | `Tier 1` `Tier 2` `Town` `Village` `Industrial` `Farm`                             | Making Breaching Charges                                               |
+| Sulphur Powder                   | `Tier 1` `Tier 2` `Town` `Village` `Industrial` `Farm`                             | Making Breaching Charges                                               |
 | Gunpowder                       | `Tier 2` `Tier 3` `Town` `Village` `Industrial` `Farm`                             | Making Breaching Charges                                               |
 | C4 Stick(s)                     |  `Tier 4` `Military`                                                               | Making Heavy Breaching Charges                                         |
 | Electronic Repair Kit           | `Industrial`                                                                       | Making Heavy Breaching Charges                                         |
 | Detonator                       | `Tier 4` `Military`                                                                | Making Heavy Breaching Charges                                                                 |
 | Gems                            | `Teddy` `Tier 1` `Tier 2` `Tier 3` `Tier 4`                                        | Money making                                                           |
-| Teddy                           | `Tier 1` `Tier 2` `Tier 3` `Tier 4`                                                | Money making, gems and keycards                                         |
+| Teddy Bear                      | `Tier 1` `Tier 2` `Tier 3` `Tier 4`                                                | Money making, gems and keycards                                         |
 | Weed Seed Packs (all varieties) | `Town` `Village` `Farm` `Hunting`                                                  | Weed Farming                                                           |
 | Suspicious Blue Candy           | `Industrial` `Farm` `Town` `Village` `Hunting` `Tier 1` `Tier 2` `Tier 3` `Tier 4` | Money making (sellable at BM)                                                           |
 | Spark Plug                      | `Industrial` `Town` `Village`                                                      | Car part                                                               |
