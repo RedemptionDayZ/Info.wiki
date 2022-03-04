@@ -33,10 +33,10 @@ X,Z can be put directly into [iZurvive map](https://dayz.ginfo.gg/)
 | Zelenogorsk | 1875, 5210 |
 
 They can spawn a variety of different items. Ones to look out for are:
-* **Player Airdrop Flare** (more info below)
+* **Player Airdrop Flare** ([more info](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops#player-called-airdrops-flare))
 * Desh MSAAA (.338 Semi Automatic Suppressed Sniper Rifle)
 * Kivaari (.338 Semi Automatic Sniper Rifle)
-* Claymore [more info](https://github.com/RedemptionUK/RedemptionWiki/wiki/Claymores)
+* Claymore ([more info](https://github.com/RedemptionUK/RedemptionWiki/wiki/Claymores))
 * Claymore Remote Detonator
 * PKM
 * MK48
