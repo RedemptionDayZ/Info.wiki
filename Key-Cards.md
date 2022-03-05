@@ -4,16 +4,16 @@
     * [Loot](#loot)
     * [Tier 1](#tier-1)
         + [Locations](#locations)
-        + [Key Card / Door](#key-card---door)
+        + [Key Card / Door](#Key-Cards#tier-1)
     * [Tier 2](#tier-2)
         + [Locations](#locations-1)
-        + [Key Card / Door](#key-card---door-1)
+        + [Key Card / Door](#Key-Cards#tier-2)
     * [Tier 3](#tier-3)
         + [Locations](#locations-2)
-        + [Key Card / Door](#key-card---door-2)
+        + [Key Card / Door](#Key-Cards#tier-3)
     * [Tier 4](#tier-4)
         + [Location Info](#location-info)
-        + [Key Card / Door](#key-card---door-4)
+        + [Key Card / Door](#Key-Cards#tier-4)
 
 Keycards can be found around the map and inside Redemption Teddies
 Each card is colour coded and also had a number related to which tier of door it can open.
