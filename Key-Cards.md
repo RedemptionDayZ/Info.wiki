@@ -4,16 +4,16 @@
     * [Loot](#loot)
     * [Tier 1](#tier-1)
         + [Locations](#locations)
-        + [Key Card / Door](#Key-Cards#tier-1)
+        + [Key Card & Door](#key-card--door)
     * [Tier 2](#tier-2)
         + [Locations](#locations-1)
-        + [Key Card / Door](#Key-Cards#tier-2)
+        + [Key Card & Door](#key-card--door-1)
     * [Tier 3](#tier-3)
         + [Locations](#locations-2)
-        + [Key Card / Door](#Key-Cards#tier-3)
+        + [Key Card & Door](#key-card--door-2)
     * [Tier 4](#tier-4)
         + [Location Info](#location-info)
-        + [Key Card / Door](#Key-Cards#tier-4)
+        + [Key Card & Door](#key-card--door-3)
 
 Keycards can be found around the map and inside Redemption Teddies.
 
@@ -68,7 +68,7 @@ Vault Door:
 * Grishino
 * Vybor
 
-### Key Card / Door
+### Key Card & Door
 
 Key Card:
 
@@ -85,7 +85,7 @@ Vault Door:
 
 * Tisy Military
 
-### Key Card / Door
+### Key Card & Door
 
 Key Card:
 
@@ -102,7 +102,7 @@ Vault Door:
 
 The locations of these won't be added to the map but there are plenty around for you to find. You'll find them in high traffic, PvP zones because of how frequent the key cards drop.
 
-### Key Card / Door
+### Key Card & Door
 
 Key Card:
 
