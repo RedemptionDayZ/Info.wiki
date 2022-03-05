@@ -12,7 +12,7 @@
         + [Locations](#locations-2)
         + [Key Card / Door](#key-card---door-2)
     * [Tier 4](#tier-4)
-        + [Location Info](#locations-3)
+        + [Location Info](#location-info)
         + [Key Card / Door](#key-card---door-3)
 
 Keycards can be found around the map and inside Redemption Teddies
@@ -102,7 +102,7 @@ Vault Door:
 
 ## Tier 4
 
-### Locations
+### Location Info
 
 The locations of these won't be added to the map but there are plenty around for you to find. You'll find them in high traffic, PvP zones because of how frequent the key cards drop.
 
