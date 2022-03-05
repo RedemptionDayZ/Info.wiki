@@ -4,6 +4,8 @@ For more details on what protection different armour gives you on Redemption, [p
 
 The method to craft a Heavy Plate Carrier is the same across all colours and formats. In order to craft a Heavy Plate Carrier, you first need to create or find a Ballistic Plate Set.
 
+### Finding Ballistic Plates
+
 * Singular Ballistic Plates can be found in Tier 3 loot areas - [more info here](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns#loot-tier-map).
 * Ballistic Plate Sets can be found in Tier 4 loot areas - [more info here](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns#loot-tier-map).
 
