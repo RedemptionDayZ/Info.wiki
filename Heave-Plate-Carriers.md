@@ -6,8 +6,8 @@ The method to craft a Heavy Plate Carrier is the same across all colours and for
 
 ### Finding Ballistic Plates
 
-* Singular Ballistic Plates can be found in Tier 3 loot areas - [more info here](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns#loot-tier-map).
-* Ballistic Plate Sets can be found in Tier 4 loot areas - [more info here](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns#loot-tier-map).
+* Singular Ballistic Plates `Tier 3 loot areas` - [more info here](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns#loot-tier-map).
+* Ballistic Plate Sets `Tier 4 loot areas` - [more info here](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns#loot-tier-map).
 
 ### Crafting Ballistic Plate Set
 
