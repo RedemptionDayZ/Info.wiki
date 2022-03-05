@@ -106,7 +106,7 @@ The locations of these won't be added to the map but there are plenty around for
 
 Key Card:
 
-<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/KeyCardT4.png" alt="KeyCard T4" style="zoom:80%;" />
+<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/T4KeyCard.png" alt="KeyCard T4" style="zoom:80%;" />
 
 
 Vault:
