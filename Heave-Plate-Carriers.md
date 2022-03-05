@@ -2,10 +2,18 @@ On Redemption, heavy plate carriers are your best protection against bullets but
 
 ## Crafting a Heavy Plate Carrier
 
-The method to craft a Heavy Plate Carrier is the same across all colours and formats. In order to craft a Heavy Plate Carrier, you first need to create a Ballistic Plate Set.
+The method to craft a Heavy Plate Carrier is the same across all colours and formats. In order to craft a Heavy Plate Carrier, you first need to create or find (in Tier 4 loot areas - [more info here](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns#loot-tier-map)) a Ballistic Plate Set.
+
+Singular Ballistic Plates can be found in Tier 3 loot areas - [more info here](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns#loot-tier-map).
 
 ### Crafting Ballistic Plate Set
 
-> Ballistic Plate + Ballistic Plate
+* Ballistic Plate + Ballistic Plate
+
+<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/plate-crafting.png" alt="Ballistic Plate Crafting" style="zoom:75%;" />
+
+### Crafting Heavy Plate Carrier
+
+Once you have a Ballistic Plate Set, combine it with either a MVS Plate Carrier, or a Plate Carrier **(be sure to remove pouches before doing this action, otherwise you'll lose the pouches and their content)** to generate an MVS Heavy or Heavy Plate Carrier, respectively.
 
 <img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/plate-crafting.png" alt="Ballistic Plate Crafting" style="zoom:75%;" />
