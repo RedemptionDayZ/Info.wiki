@@ -15,17 +15,17 @@
         + [Location Info](#location-info)
         + [Key Card & Door](#key-card--door-3)
 
-Keycards can be found around the map and inside Redemption Teddies.
+Key Cards can be found around the map and inside Redemption Teddies.
 
-Each card is colour coded and also had a number related to which tier of door it can open. Pictures of the keycard and which type of door it opens can be found below in each section.
+Each card is colour coded and also had a number related to which tier of door it can open. Pictures of the Key Cards and which type of door it opens can be found below in each section.
 
 <img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/KeyCardRoomsMap.png" alt="KeyCardT1" style="zoom:50%;" />
 
-Inside these keycarded doors is a loot crate, inside the crate there will be loot defined by the tier.
+Inside these vault doors is a loot crate, inside the crate there will be loot defined by the tier.
 
 > **Warning** When you loot you have a limited amount of time to get the loot and get out. If you get stuck inside the door you have two options.
 > * F11 
-> * Wait for your team to find another keycard to let you back out.
+> * Wait for your team to find another Key Card to let you back out.
 
 Sound:  
 When a vault door is opened, the following sound will play for an approx. 1km radius when it opens, and again when it closes.
@@ -37,7 +37,7 @@ So if you hear this sound you might want to try and locate the source, as you wi
 
 Each tier has it's own pool of loot, respective to that tier. For example, the T3 vault offers much rarer, and powerful gear as compared to the T1 vault.
 
-For the T4 vault, the loot is a gamble. When activating a T4 keycard on the vault, you can get a mix of T1, T2 and T3 loot.
+For the T4 vault, the loot is a gamble. When activating a T4 Key Card on the vault, you can get a mix of T1, T2 and T3 loot.
 
 ## Tier 1
 
@@ -46,7 +46,7 @@ For the T4 vault, the loot is a gamble. When activating a T4 keycard on the vaul
 * Zelenogorsk 
 * Gorka
 * Mogilevka
-* Stary Sobar
+* Stary Sobor
 * Severograd
 
 ### Key Card & Door
@@ -64,7 +64,7 @@ Vault Door:
 
 ### Locations
 
-* Lopitino
+* Lopatino
 * Grishino
 * Vybor
 
@@ -77,7 +77,7 @@ Key Card:
 
 Vault Door:
 
-<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/VaultDoorT2.png" alt="VaultDoorT2"  />
+<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/T2VaultDoor.jpg" alt="VaultDoorT2"  />
 
 ## Tier 3
 
@@ -100,7 +100,7 @@ Vault Door:
 
 ### Location Info
 
-The locations of these won't be added to the map but there are plenty around for you to find. You'll find them in high traffic, PvP zones because of how frequent the key cards drop.
+The locations of these won't be added to the map but there are plenty around for you to find. You'll find them in high traffic, PvP zones because of how frequent the Key Cards drop.
 
 ### Key Card & Door
 
