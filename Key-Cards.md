@@ -11,6 +11,9 @@
     * [Tier 3](#tier-3)
         + [Locations](#locations-2)
         + [Key Card / Door](#key-card---door-2)
+    * [Tier 4](#tier-4)
+        + [Location Info](#locations-3)
+        + [Key Card / Door](#key-card---door-3)
 
 Keycards can be found around the map and inside Redemption Teddies
 Each card is colour coded and also had a number related to which tier of door it can open.
@@ -44,11 +47,11 @@ As you would expect the loot gets better as you go up each tier.
 
 ### Locations
 
--   Zelenogorsk 
--   Gorka
--   Mogilevka
--   Stary Sobar
--   Severograd
+* Zelenogorsk 
+* Gorka
+* Mogilevka
+* Stary Sobar
+* Severograd
 
 ### Key Card / Door
 
@@ -65,9 +68,9 @@ Vault Door:
 
 ### Locations
 
--   Lopitino
--   Grishino
--   Vybor
+* Lopitino
+* Grishino
+* Vybor
 
 ### Key Card / Door
 
@@ -84,7 +87,7 @@ Vault Door:
 
 ### Locations
 
--   Tisy
+* Tisy Military
 
 ### Key Card / Door
 
@@ -96,3 +99,20 @@ Key Card:
 Vault Door:
 
 <img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/VaultDoorT3.png" alt="VaultDoorT3" style="zoom: 67%;" />
+
+## Tier 4
+
+### Location Info
+
+The locations of these won't be added to the map but there are plenty around for you to find. You'll find them in high traffic, PvP zones because of how frequent the key cards drop.
+
+### Key Card / Door
+
+Key Card:
+
+<img src="" alt="" style="zoom:80%;" />
+
+
+Vault:
+
+<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/VaultT4.png" alt="Vault T4" style="zoom: 67%;" />
