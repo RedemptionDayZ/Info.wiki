@@ -102,7 +102,7 @@ Vault Door:
 
 ## Tier 4
 
-### Location Info
+### Locations
 
 The locations of these won't be added to the map but there are plenty around for you to find. You'll find them in high traffic, PvP zones because of how frequent the key cards drop.
 
