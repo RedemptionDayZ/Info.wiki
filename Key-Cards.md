@@ -77,7 +77,7 @@ Key Card:
 
 Vault Door:
 
-<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/T2VaultDoor.jpg" alt="VaultDoorT2"  />
+<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/T2VaultDoor.jpg" alt="VaultDoorT2" style="zoom:60%;" />
 
 ## Tier 3
 
@@ -94,7 +94,7 @@ Key Card:
 
 Vault Door:
 
-<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/VaultDoorT3.png" alt="VaultDoorT3" style="zoom: 67%;" />
+<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/VaultDoorT3.png" alt="VaultDoorT3" style="zoom: 45%;" />
 
 ## Tier 4
 
