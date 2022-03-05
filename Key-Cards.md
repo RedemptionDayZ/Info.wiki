@@ -15,33 +15,29 @@
         + [Location Info](#location-info)
         + [Key Card / Door](#Key-Cards#tier-4)
 
-Keycards can be found around the map and inside Redemption Teddies
-Each card is colour coded and also had a number related to which tier of door it can open.
-Pictures of the keycard and which type of door it opens can be found below in each section.
+Keycards can be found around the map and inside Redemption Teddies.
+
+Each card is colour coded and also had a number related to which tier of door it can open. Pictures of the keycard and which type of door it opens can be found below in each section.
 
 <img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/KeyCardRoomsMap.png" alt="KeyCardT1" style="zoom:50%;" />
 
 Inside these keycarded doors is a loot crate, inside the crate there will be loot defined by the tier.
 
-**Warning** When you loot you have a limited amount of time to get the loot and get out. If you get stuck inside the door you have two options.
--   F11 
--   Wait for your team to find another keycard to let you back out.
+> **Warning** When you loot you have a limited amount of time to get the loot and get out. If you get stuck inside the door you have two options.
+> * F11 
+> * Wait for your team to find another keycard to let you back out.
 
 Sound:  
-Will try and embed this at some point.  
+When a vault door is opened, the following sound will play for an approx. 1km radius when it opens, and again when it closes.
 [Alarm Sound](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/VaultAlarmMP3.mp3?raw=true)
 
-This is the sound of a vault door opening.
-This sound can be heard in a 1KM radius of the door.
-
-So if you hear this sound you might want to try and locate the source as you are able to steal the loot and spoil the party.
+So if you hear this sound you might want to try and locate the source, as you will be able to steal the loot and spoil the party.
 
 ## Loot
-Loot on each tier is randomised.  
-This means that T1 loot has it's own pool of loot, Tier 2 also has it's own and again T3.  
-You will get a variety of guns and other items/equipment.  
 
-As you would expect the loot gets better as you go up each tier.  
+Each tier has it's own pool of loot, respective to that tier. For example, the T3 vault offers much rarer, and powerful gear as compared to the T1 vault.
+
+For the T4 vault, the loot is a gamble. When activating a T4 keycard on the vault, you can get a mix of T1, T2 and T3 loot.
 
 ## Tier 1
 
@@ -53,7 +49,7 @@ As you would expect the loot gets better as you go up each tier.
 * Stary Sobar
 * Severograd
 
-### Key Card / Door
+### Key Card & Door
 
 Key Card: 
 
