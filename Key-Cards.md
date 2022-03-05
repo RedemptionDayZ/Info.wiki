@@ -53,7 +53,7 @@ For the T4 vault, the loot is a gamble. When activating a T4 keycard on the vaul
 
 Key Card: 
 
-<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/KeyCardT1.png" alt="KeyCardT1" style="zoom:80%;" />
+<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/T1KeyCard.png" alt="KeyCardT1" style="zoom:80%;" />
 
 
 Vault Door:
@@ -72,7 +72,7 @@ Vault Door:
 
 Key Card:
 
-<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/KeyCardT2.png" alt="KeyCardT2" style="zoom:80%;" />
+<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/T2KeyCard.png" alt="KeyCardT2" style="zoom:80%;" />
 
 
 Vault Door:
@@ -89,7 +89,7 @@ Vault Door:
 
 Key Card:
 
-<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/KeyCardT3.png" alt="KeyCardT3" style="zoom:80%;" />
+<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/T3KeyCard.png" alt="KeyCardT3" style="zoom:80%;" />
 
 
 Vault Door:
