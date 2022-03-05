@@ -4,5 +4,6 @@ On Redemption, heavy plate carriers are your best protection against bullets but
 
 The method to craft a Heavy Plate Carrier is the same across all colours and formats. In order to craft a Heavy Plate Carrier, you first need to create a Ballistic Plate Set.
 
+| Crafting Recipe |
 | :------------------: |
 |   Ballistic Plate + Ballistic Plate = Ballistic Plate Set  |
