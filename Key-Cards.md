@@ -13,7 +13,7 @@
         + [Key Card / Door](#key-card---door-2)
     * [Tier 4](#tier-4)
         + [Location Info](#location-info)
-        + [Key Card / Door](#key-card---door-3)
+        + [Key Card / Door](#key-card---door-4)
 
 Keycards can be found around the map and inside Redemption Teddies
 Each card is colour coded and also had a number related to which tier of door it can open.
