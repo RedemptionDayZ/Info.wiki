@@ -12,6 +12,8 @@ Singular Ballistic Plates can be found in Tier 3 loot areas - [more info here](h
 
 ### Crafting Heavy Plate Carrier
 
-Once you have a Ballistic Plate Set, combine it with either a MVS Plate Carrier, or a Plate Carrier **(be sure to remove pouches before doing this action, otherwise you'll lose the pouches and their content)** to generate an MVS Heavy or Heavy Plate Carrier, respectively.
+Once you have a Ballistic Plate Set, combine it with either a MVS Plate Carrier, or a Plate Carrier to generate an MVS Heavy or Heavy Plate Carrier, respectively.
+
+> **(WARNING: Be sure to remove pouches before doing this action, otherwise you'll lose the pouches and their content)** 
 
 <img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/plate-crafting.png" alt="Ballistic Plate Crafting" style="zoom:75%;" />
