@@ -1,9 +1,14 @@
-This page will just detail where to find select important items.
+Redemption has a tiered loot system, much like vanilla DayZ. The map below details the tiered zones.
 
-**Note**  
+## Loot Tier Map
+
+<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/TierSystem.png" alt="Loot Tier Map" style="zoom:75%;" />
+
+
+## Helpful Loot
 Raiding tools can also be found in various dynamic events such as airdrops and care packages.
 
-| Item                            | Locations                                                                          | Reason                                                                 |
+| Item                            | Locations                                                                          | Use                                                                 |
 | ------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
 | Duct Tape                       | `Industrial` `Farm` `Town` `Village`                                               | For making bottle suppressors, weed bricks and heavy breaching charges (combining C4 sticks) |
 | Redemption Hatchet              | `Farm` `Village` `Industrial` `Town`                                               | Raiding T1 doors/gates                                                               |
@@ -29,4 +34,3 @@ Raiding tools can also be found in various dynamic events such as airdrops and c
 | Doors / Hood / Trunk            | `Industrial` `Town` `Village` `Buyable at trader`                                  | Car part                                                               |
 | Concrete Bricks and Mix                 | `Industrial`                                                                       | Base Building                                                          |
 
-## Loot Tier Map
