@@ -28,3 +28,5 @@ Raiding tools can also be found in various dynamic events such as airdrops and c
 | Wheels                          | `Farm` `Town` `Village`                                                            | Car Part                                                               |
 | Doors / Hood / Trunk            | `Industrial` `Town` `Village` `Buyable at trader`                                  | Car part                                                               |
 | Concrete Bricks and Mix                 | `Industrial`                                                                       | Base Building                                                          |
+
+## Loot Tier Map
