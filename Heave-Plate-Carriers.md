@@ -2,9 +2,10 @@ On Redemption, heavy plate carriers are your best protection against bullets but
 
 For more details on what protection different armour gives you on Redemption, [please visit here.](https://github.com/RedemptionUK/RedemptionWiki/wiki/Character-Status#factoring-armour)
 
-The method to craft a Heavy Plate Carrier is the same across all colours and formats. In order to craft a Heavy Plate Carrier, you first need to create or find (in Tier 4 loot areas - [more info here](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns#loot-tier-map)) a Ballistic Plate Set.
+The method to craft a Heavy Plate Carrier is the same across all colours and formats. In order to craft a Heavy Plate Carrier, you first need to create or find a Ballistic Plate Set.
 
-Singular Ballistic Plates can be found in Tier 3 loot areas - [more info here](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns#loot-tier-map).
+* Singular Ballistic Plates can be found in Tier 3 loot areas - [more info here](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns#loot-tier-map).
+* Ballistic Plate Sets can be found in Tier 4 loot areas - [more info here](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns#loot-tier-map).
 
 ### Crafting Ballistic Plate Set
 
