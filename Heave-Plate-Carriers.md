@@ -7,3 +7,5 @@ The method to craft a Heavy Plate Carrier is the same across all colours and for
 | Ballistic Plate Set Crafting Recipe |
 | :------------------: |
 |   Ballistic Plate + Ballistic Plate  |
+
+<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/plate-crafting.png" alt="Ballistic Plate Crafting" style="zoom:75%;" />
