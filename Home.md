@@ -31,6 +31,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [King of The Hill](https://github.com/RedemptionUK/RedemptionWiki/wiki/King-of-the-Hill)
 - [Airdrops](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops)
 - [Heli Crash Sites](https://github.com/RedemptionUK/RedemptionWiki/wiki/Helicrash-Sites)
+- [Loot Chests](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Chests)
 
 ### Advanced Groups
 - [Advanced Groups](https://github.com/RedemptionUK/RedemptionWiki/wiki/Advanced-Groups)
