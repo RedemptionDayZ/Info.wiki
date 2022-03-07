@@ -8,15 +8,15 @@ We also have 2 cements mixers in Safe Zones, one in Novy SZ and one in Pulk SZ. 
 
 ## Claiming Land
 
-Before you can place your first base item, you must claim the land first. This can be done through the **land claim kit** bought at all traders. You will also need a **Territory Flag Kit** which can be purchased from the traders also.
+Before you can place your first base item, you must claim the land first. This can be done through the **Land Claim Kit** bought at all traders. You will also need a **Flag Pole Kit** which can be purchased from the traders also.
 
-Place the **land claim kit** in a location that outsiders cannot access easily, as you can enable construction using it, the same for the **Territory Flag Kit**.
+Place the **Land Claim Kit** in a location that outsiders cannot access easily, as you can enable construction using it, the same for the **Flag Pole Kit**.
 
 Now that you have placed it you can disable/enable construction anytime by walking up to it and pressing your action key `F` when the prompt appears.
 
 Land claiming covers a 30 metre radius around the centre of the flagpole. 
 
-_Please note: The Territory Flag Kit assigns to the group you're in when setting it down, and if you wish to change groups, you'll need to dismantle the old Territory Flag Kit before changing groups, and placing a new one. Failing to do this will result in you not being able to build in that area after leaving the group._
+_Please note: The Flag Pole Kit assigns to the group you're in when setting it down, and if you wish to change groups, you'll need to dismantle the old Flag Pole Kit before changing groups, and placing a new one. Failing to do this will result in you not being able to build in that area after leaving the group._
 
 ## Tools
 
