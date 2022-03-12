@@ -2,7 +2,7 @@ Whilst you're looting, keep your eyes peeled for a Redemption loot crate.
 
 These loot crates can have a wealth of loot, depending where it is located.
 
-### Types of Crate
+## Types of Crate
 
 01 - Industrial Crate, spawns in all industrial sites along the coast.
    - Spawns a mixture of tools & basebuilding supplies
