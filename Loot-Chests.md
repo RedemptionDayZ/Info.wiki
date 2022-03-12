@@ -1,6 +1,6 @@
 Whilst you're looting, keep your eyes peeled for a Redemption loot crate.
 
-These loot crates can have a wealth of loot, depending where it is located.
+These loot crates can have a wealth of loot, depending where it is located. Crates will respawn after every server restart, if it's already looted, you were too late this time!
 
 ## Types of Crate
 
@@ -34,3 +34,9 @@ These loot crates can have a wealth of loot, depending where it is located.
 
 10 - High Tier Crate, spawns randomly across the map 
     - spawns multiple high tier weapons, lmgs, optics, suppressors, raiding & gems
+
+## Keys
+
+![](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Key1.png)
+
+Keys can be found in pink teddy bears. **Find the key, find the crate, loot.**
