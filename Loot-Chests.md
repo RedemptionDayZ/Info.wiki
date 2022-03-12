@@ -39,7 +39,7 @@ These loot crates can have a wealth of loot, depending where it is located. Crat
 
 ![](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Key1.png)
 
-![](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Key2png)
+![](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Key2.png)
 
 ![](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/KeyTeddy.png)
 
