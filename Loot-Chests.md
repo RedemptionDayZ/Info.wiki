@@ -37,10 +37,11 @@ These loot crates can have a wealth of loot, depending where it is located. Crat
 
 ## Keys
 
+Keys can be found in pink teddy bears. **Find the key, find the crate, loot.**
+
 ![](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Key1.png)
 
 ![](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Key2.png)
 
 ![](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/KeyTeddy.png)
 
-Keys can be found in pink teddy bears. **Find the key, find the crate, loot.**
