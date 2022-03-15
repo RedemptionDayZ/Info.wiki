@@ -4,7 +4,9 @@ These loot crates can have a wealth of loot, depending where it is located. Crat
 
 | Item | Location | Contents | Image of loot crate |
 | :-: | :-: | :-: | :-: |
-| 01 - Industrial Crate | `Coastal Industrial` | Mixture of tools & basebuilding supplies | ![Industrial Loot Crate](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/industrial-lootc.png)|
+| 01 - Industrial Crate | `Coastal Industrial` | Mixture of tools & basebuilding supplies
+
+_Can be opened with a lockpick, sledgehammer or crowbar_ | ![Industrial Loot Crate](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/industrial-lootc.png)|
                                                          
 
 ## Types of Crate
