@@ -22,8 +22,8 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
 
 ### Dynamic Events
-- [Loot Chests](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Chests)
 - [Search & Defuse](https://github.com/RedemptionUK/RedemptionWiki/wiki/Search-&-Defuse)
+- [Loot Chests](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Chests)
 - [Key Cards](https://github.com/RedemptionUK/RedemptionWiki/wiki/Key-Cards)
 - [Care Package](https://github.com/RedemptionUK/RedemptionWiki/wiki/Care-Package)
 - [King of The Hill](https://github.com/RedemptionUK/RedemptionWiki/wiki/King-of-the-Hill)
