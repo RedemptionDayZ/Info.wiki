@@ -4,7 +4,7 @@ These loot crates can have a wealth of loot, depending where it is located. Crat
 
 | Item                            | Location                                                                          | Image of loot crate           |
 | ------------------------------- | --------------------------------------------------------------------------------- | ------------------------------ |
-| Duct Tape                       | `Industrial` `Farm` `Town` `Village`                                               | ![Industrial Loot Crate](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/industrial-lc.png)|
+| Duct Tape                       | `Industrial` `Farm` `Town` `Village`                                               | ![Industrial Loot Crate](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/industrial-lootc.png)|
                                                          
 
 ## Types of Crate
