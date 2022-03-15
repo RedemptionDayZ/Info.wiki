@@ -11,7 +11,7 @@ These loot crates can have a wealth of loot, depending where it is located. Crat
 | Military Crate<br><br>_Can be brown, green, grey, olive or tan in colour_ | Tier 1, 2 and 3 Military Areas | Weapons, optics and suppressors | ![Military Loot Crate](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/mili123-lootc.png) |
 | NWAF Large Crate | North West Airfield | Higher tier weapons, optics, suppressors, raiding & gems | ![NWAF Loot Crate](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/nwaf-lootc.png) |
 | Tisy, VMC, NEAF or Stary Large Crate<br><br>_Can be brown, green, olive or tan in colour_ | Tisy Military, VMC Military, North East Airfield and Stary Sobor | Higher tier weapons, optics, suppressors, raiding & gems | ![Tisy, VMC, NEAF or Stary Loot Crate](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/tisynevmc-lootc.png) |
-| High Tier Crate (Camo Pattern) | Random | High tier weapons, LMGs, optics, suppressors, raiding & gems | ![High Tier Loot Crate](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/hightier-lootc.png) |
+| High Tier Crate <br>(Camo Pattern) | Random | High tier weapons, LMGs, optics, suppressors, raiding & gems | ![High Tier Loot Crate](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/hightier-lootc.png) |
    
 ## Keys
 
