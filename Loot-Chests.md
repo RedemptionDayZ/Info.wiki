@@ -3,7 +3,7 @@ Whilst you're looting, keep your eyes peeled for a Redemption loot crate.
 These loot crates can have a wealth of loot, depending where it is located. Crates will respawn after every server restart, if it's already looted, you were too late this time!
 
 | Item | Location | Contents | Image of loot crate |
-| - | - | - | - |
+| :-: | - | - | - |
 | Duct Tape | `Coastal Industrial` | Mixture of tools & basebuilding supplies | ![Industrial Loot Crate](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/industrial-lootc.png)|
                                                          
 
