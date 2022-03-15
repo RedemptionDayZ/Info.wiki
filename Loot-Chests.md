@@ -2,6 +2,11 @@ Whilst you're looting, keep your eyes peeled for a Redemption loot crate.
 
 These loot crates can have a wealth of loot, depending where it is located. Crates will respawn after every server restart, if it's already looted, you were too late this time!
 
+| Item                            | Location                                                                          | Image of loot crate           |
+| ------------------------------- | --------------------------------------------------------------------------------- | ------------------------------ |
+| Duct Tape                       | `Industrial` `Farm` `Town` `Village`                                               | |
+                                                         
+
 ## Types of Crate
 
 01 - Industrial Crate, spawns in all industrial sites along the coast.
