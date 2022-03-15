@@ -2,10 +2,10 @@ Whilst you're looting, keep your eyes peeled for a Redemption loot crate.
 
 These loot crates can have a wealth of loot, depending where it is located. Crates will respawn after every server restart, if it's already looted, you were too late this time!
 
-| Item | Location | Contents | Image of loot crate |
+| Item | Potential Spawn Location | Contents | Image of loot crate |
 | :-: | :-: | :-: | :-: |
-| 01 - Industrial Crate | `Coastal Industrial` | Mixture of tools & basebuilding supplies<br><br>_Can be opened with a lockpick, sledgehammer or crowbar_  | ![Industrial Loot Crate](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/industrial-lootc.png)|
-| 01 - Industrial Crate | `Coastal Industrial` | Mixture of tools & basebuilding supplies<br><br>_Can be opened with a lockpick, sledgehammer or crowbar_  | ![Industrial Loot Crate](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/industrial-lootc.png)|
+| 01 - Industrial Crate | Coastal Industrial | Mixture of tools & basebuilding supplies<br><br>_Can be opened with a lockpick, sledgehammer or crowbar_  | ![Industrial Loot Crate](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/industrial-lootc.png)|
+| 02 - Police Crate | All types of Police station | Police weapons & tools | <img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/industrial-lootc.png" width="300" height="218" alt="Industrial Loot Crate">|
                                                          
 
 ## Types of Crate
