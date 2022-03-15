@@ -1,5 +1,7 @@
 This section will talk about the mechanics behind raiding. To see the rules please see [#server-rules](https://discord.com/channels/715233593475072080/715274744097800244/802608750149238814) in Discord.
 
+> Raiding can only be carried out between Friday 00:00 - Sunday 23:59 GMT. Tools will not work outside of this time, but this restriction also applies to non-tool raids, such as player boosts, vehicle boosts or heli raids.
+
 ## Raid Tools
 
 |           Tool           |           Spawn Location           |
