@@ -91,15 +91,17 @@ If you are unable to unjam the defuser and the timer runs out everyone with in a
 The bomb can spawn anywhere in these locations, it's also possible for a bomb to spawn inside of a building so be prepared to look for the bomb, as it may not be immediately obvious where the bomb is located.  
 
 Here is a list of possible locations:
-- VMC
-- NWAF
-- Stary Sobor
-- Grishino
-- Mogilevka
-- Gorka
+- NWAF (HQ Compound)
+- NWAF (Construction)
+- NEAF
 - Lopatino
-- Pustoshka
-- Kabanino  
+- Grishino
+- VMC
+- Kabanino
+- Stary Sobor
+- Gorka
+- Zeleno
+- Mogilevka
 
 ***
 
