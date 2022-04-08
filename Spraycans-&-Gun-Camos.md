@@ -41,7 +41,7 @@ _Updated 03/03/2022_
 | AUG | CPT |
 | AWM / AWM_s | Autumn |
 | Bullpup | Autumn, Relish |
-| DDM4V5 | Toxic, Pink, Flag, BGU, Hex |
+| DDM4V5 | Toxic, Pink, Flag, BGU, Hex, Howl |
 | Deagle | Gold |
 | DSA-58 | Cartel |
 | LAR | Hornet, Relish, Toxic, BGU, Impact, Wallad |
@@ -63,14 +63,14 @@ _Updated 03/03/2022_
 | Tar21 / Tar21S | Elysium, Black, Tan |
 | VSV | Gold |
 | AX-50 | Gold Match |
-| M107 | Graffiti |
+| M107 | White, Tan, Graffiti |
 
 ## Attachments
 
 | Attachment Name | Camos Applicable |
 |---|---|
 | LAR Polymer Buttstock | Hornet, Toxic, Wallad |
-| M4 Telescopic Buttstock | Green |
+| M4 Telescopic Buttstock | Green, Howl |
 | M4 MP Buttstock | Green |
 | M4 CQB Buttstock | Green |
 | M4 Polymer Handguard | Green |
@@ -91,7 +91,7 @@ _Updated 03/03/2022_
 | Hunting Optic 4-12 | ERDL |
 | Hybrid Suppressor | Black, Green, Autumn |
 | M110 CSASS Magazine | ERDL |
-| M107 Suppressor | Graffiti |
+| M107 Suppressor | White, Tan, Graffiti |
 
 ## List of Spraycans
 
@@ -129,5 +129,6 @@ _Updated 03/03/2022_
 * Gold Match
 * Wallad
 * Graffiti
+* Howl
 
 
