@@ -14,11 +14,11 @@ You can pack **Sleeping Bags** by simply looking at it and pressing `F` to Pack.
 
 On Redemption, we have unique settings that in our eyes balance this mod.
 
-Once you place a Sleeping Bag, you have to wait 10 minutes to respawn there.
+Once you place a **Sleeping Bag**, you have to wait 10 minutes to respawn there.
 If you die within 500 meters of your Bag, you will have to wait 25 minutes to respawn there.
 
-To spawn at a Sleeping Bag, simply scroll to the bottom of the Spawn Select Menu and press `Spawn Here` on your Bag.
+To spawn at a **Sleeping Bag**, simply scroll to the bottom of the **Spawn Select Menu** and press `Spawn Here` on your Bag.
 
 <img src="https://imgur.com/pC1T1Jj.png" alt="Pack Sleeping Bag" style="zoom:45%;" />
 
-> **WARNING: Sleeping Bags have a 7 day lifetime. If they despawn we are not obligated to compensate you for any lost items within your Bag.** 
+> **WARNING: **Sleeping Bags** have a 7 day lifetime. If they despawn we are not obligated to compensate you for any lost items within your Bag.** 
