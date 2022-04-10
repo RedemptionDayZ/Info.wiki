@@ -1,6 +1,6 @@
 Initially Gems were put into Redemption for an community event. After a few requests they were then put into world spawns as items varying in price and rarity. 
 
-Gems can be found either inside a Redemption Teddy Bear or through our [Dynamic Events](https://github.com/RedemptionUK/RedemptionWiki/wiki#dynamic-events)
+Gems can be found either inside a Redemption Teddy Bear or through our [Dynamic Events](https://github.com/RedemptionUK/RedemptionWiki/wiki#dynamic-events).
 They can be sold at either PULK, NOVY or the Black Market Trader.
 > Note: It is more profitable to sell Gems at the Black Market.
 
