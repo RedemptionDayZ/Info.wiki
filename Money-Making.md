@@ -16,6 +16,7 @@ You get that plus any gear from killing a player so this is usually most peoples
 * [Teddy Bears](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#Teddy-Bears)
 * [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#Gems)
 * [ATM Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#ATM-Robbery)
+* [Bank Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/Bank-Robbery)
 
 ## Dog Tags
 Dog tags are a great source of income if you like to PvP. The longer a player has been alive the more the dog tag is worth.  
