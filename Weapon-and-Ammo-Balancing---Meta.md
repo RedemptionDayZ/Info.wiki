@@ -1,3 +1,5 @@
+> This page is old and not updated. Almost all the values within this will now be wrong
+
 This page is about custom bullet damages, armour and the guns that most players use.
 
 ## Armour
