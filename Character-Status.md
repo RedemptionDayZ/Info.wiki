@@ -1,3 +1,5 @@
+> This page has not been updated for a few versions where a lot has changed in terms of armour etc. the mechanics might not have changed much but the values will. 
+
 ## Health
 
 Every DayZ character has a global health stat of 100HP, once you hit 0HP your character dies. Your global health is reduced when a body part (or multiple) take damage.
