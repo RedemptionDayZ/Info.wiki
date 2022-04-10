@@ -27,7 +27,7 @@
 > Game Description: "A single use emergency trauma dressing that stops all bleeding." 
 
 <p float="left">
-  <img src="https://user-images.githubusercontent.com/61466338/162597573-2dd347ac-7c11-48a3-ba80-52cf6874a17d.png" width="350" height="200"/>
+  <img src="https://user-images.githubusercontent.com/61466338/162597573-2dd347ac-7c11-48a3-ba80-52cf6874a17d.png" width="350" height="225"/>
   <img src="https://user-images.githubusercontent.com/61466338/162599122-cda47530-f0e2-49e2-b590-4d5a17e865bd.png"  width= "450" height="250"/> 
 </p>
 
