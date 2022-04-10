@@ -8,6 +8,18 @@
 - [Medkit](#medkit)
 - [First Aid Case](#first-aid-case)
 
+# Overview / Quick Ref
+| Item             | Healing Ability                  | Conditions                                               | Uses | Time to apply (s) | Acquisition     |
+|------------------|----------------------------------|----------------------------------------------------------|:----:|:-----------------:|-----------------|
+| [Trauma Dressing](#trauma-dressing)  | Stops all bleeding sources       | None                                                     |   1  |         2         | SZ              |
+| [Naproxen Tablets](#naproxen-tablets) | Roughly doubles player HP regen  | Does not heal if player over 75 HP (lasts 5 mins)        |   5  |        1.5        | SZ              |
+| [Adrenaline Stim](#adrenaline-stim)  | Gives roughly 6x player HP regen | Player cannot go uncon with effect active (lasts 2 mins) |   1  |        1.5        | Medical T3      |
+| [IFAK](#ifak)             | Gives 10 HP                      | Does not heal player over 50 HP                          |   2  |         10        | SZ              |
+| [AI-2](#ai-2)            | Gives 30 HP                      | Does not heal player over 40 HP                          |   1  |         15        | BM              |
+| [Medkit](#medkit)           | Gives 50 HP                      | Does not heal player over 75 HP                          |   1  |         25        | Medical T3      |
+| [First Aid Case](#first-aid-case)   | Gives 75 HP                      | None                                                     |   1  |         45        | Med Loot Crates |
+
+
 # Trauma Dressing
 
 > Game Description: "A single use emergency trauma dressing that stops all bleeding." 
