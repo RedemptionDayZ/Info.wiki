@@ -18,6 +18,9 @@
 - [Medkit](#medkit)
     * [Details](#details-5)
     * [Acquisition](#acquisition-5)
+- [First Aid Case](#first-aid-case)
+    * [Details](#details-6)
+    * [Acquisition](#acquisition-6)
 
 # Trauma Dressing
 
@@ -130,3 +133,20 @@ Can be bought in Black Market trader for 15,000 Rubles or found within medical l
 ## Acquisition
 
 Can be found within medical locations in [Tiers 3](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns#loot-tier-map).
+
+# First Aid Case
+
+> Game Description: "The First Aid Case holds all the essentials needed to heal a player. Takes 45 seconds to apply and gives the player 75 HP."
+
+![medcase](https://user-images.githubusercontent.com/61466338/162601862-c1b58f56-39b3-4379-9b04-ee7fdc9b14ad.png)
+
+## Details
+
+- Single use
+- 45 seconds to apply
+- Gives 75 HP
+
+## Acquisition
+
+This rare health item can be found only within medical [loot crates](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Chests)
+
