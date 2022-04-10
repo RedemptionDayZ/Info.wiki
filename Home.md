@@ -26,6 +26,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 
 ### Dynamic Events
 - [Search & Defuse](https://github.com/RedemptionUK/RedemptionWiki/wiki/Search-&-Defuse)
+- [Bank Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/Bank-Robbery)
 - [Loot Chests](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Chests)
 - [Key Cards](https://github.com/RedemptionUK/RedemptionWiki/wiki/Key-Cards)
 - [Care Package](https://github.com/RedemptionUK/RedemptionWiki/wiki/Care-Package)
