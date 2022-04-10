@@ -1,26 +1,12 @@
 # Contents
 
 - [Trauma Dressing](#trauma-dressing)
-    * [Details](#details)
-    * [Acquisition](#acquisition)
 - [Naproxen Tablets](#naproxen-tablets)
-    * [Details](#details-1)
-    * [Acquisition](#acquisition-1)
 - [Adrenaline Stim](#adrenaline-stim)
-    * [Details](#details-2)
-    * [Acquisition](#acquisition-2)
 - [IFAK](#ifak)
-    * [Details](#details-3)
-    * [Acquisition](#acquisition-3)
 - [AI-2](#ai-2)
-    * [Details](#details-4)
-    * [Acquisition](#acquisition-4)
 - [Medkit](#medkit)
-    * [Details](#details-5)
-    * [Acquisition](#acquisition-5)
 - [First Aid Case](#first-aid-case)
-    * [Details](#details-6)
-    * [Acquisition](#acquisition-6)
 
 # Trauma Dressing
 
