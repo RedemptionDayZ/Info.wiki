@@ -200,19 +200,17 @@ It is worth noting that these can sell for more at Black Market.
 
 ## Gems
 
-Gems can be found all over the map and they are incredible hard to find. They also have a chance of spawning inside of a Teddy Bear. These can be sold both Pulk and Novy Safezone Traders under the "Currency & Documents" trader.
-
-> To get current prices for selling gems, please use the [#trader-prices bot on our Discord](https://discord.com/channels/715233593475072080/834473150368186369)
-
-It is worth noting that these can sell for more at Black Market.
+Gems can be found either inside a Redemption Teddy Bear or through our [Dynamic Events](https://github.com/RedemptionUK/RedemptionWiki/wiki#dynamic-events).
 
 | Picture of Gem | Gem Type (in order of rarity/sell price) | 
 |:---:|:---:|
-| <img src="https://i.imgur.com/4KxG3A9.png" alt="Han Gem" style="zoom:20%;" /> | Han | 
-| <img src="https://i.imgur.com/LUaornG.png" alt="Pine Gem" style="zoom:20%;" /> | Pine | 
-| <img src="https://i.imgur.com/8Bbtr10.png" alt="Persian Gem" style="zoom:20%;" /> | Persian | 
-| <img src="https://i.imgur.com/lK6MxvT.png" alt="Blood Gem" style="zoom:20%;" />| Blood | 
-| <img src="https://i.imgur.com/7X3T4fx.png" alt="Night Gem" style="zoom:20%;" /> | Night | 
+| <img src="https://imgur.com/uF2FF15.png" width="200x200" /> | Han | 
+| <img src="https://imgur.com/sRhjdvG.png" width="200x200" /> | Pine | 
+| <img src="https://imgur.com/z6xIuzr.png" width="200x200" /> | Persian | 
+| <img src="https://imgur.com/3VaqNlE.png" width="200x200" />| Blood | 
+| <img src="https://imgur.com/UeqlBVN.png" width="200x200" />| Night | 
+
+For full details on Gems please visit our [Gem](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems) section on the wiki!
 
 ## ATM Robbery
 Perhaps one of the best ways to make money is by robbing ATMs across the map. ATMs spawn dynamically. 
