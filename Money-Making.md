@@ -11,7 +11,6 @@ You get that plus any gear from killing a player so this is usually most peoples
 * [Dog Tags](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#dog-tags)
 * [Military Loot Runs](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#military-loot-runs)
 * [Weed Farming](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#weed-farming)
-* [Survivor Missions](https://github.com/RedemptionUK/RedemptionWiki/wiki/Survivor-Missions)
 * [Hunting](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#hunting)
 * [Teddy Bears](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#Teddy-Bears)
 * [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#Gems)
