@@ -41,5 +41,6 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Heavy Plate Carriers](https://github.com/RedemptionUK/RedemptionWiki/wiki/Heave-Plate-Carriers)
 
 ### Other
+- [Vehicles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Vehicles) 
 - [Spraycans & Gun Camo](https://github.com/RedemptionUK/RedemptionWiki/wiki/Spraycans-&-Gun-Camos)
 - [Claymores](https://github.com/RedemptionUK/RedemptionWiki/wiki/Claymores)
