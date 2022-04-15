@@ -213,15 +213,9 @@ For full details on Gems please visit our [Gem](https://github.com/RedemptionUK/
 
 ## ATM Robbery
 Perhaps one of the best ways to make money is by robbing ATMs across the map. ATMs spawn dynamically. 
-You will need to go to the locations and check to see if they are active or not. 
+You will need to go to the locations and check to see if they are active or not.
 
-These ATMs can be robbed every 2 hours, walk up to the ATM and press `f` key, you do **NOT** have to hold the `f` key. Once the robbery is in process you will need to stay within 15 meters of the ATM and stay within that 15 meters for the duration of the robbery which takes 15 minutes. If you manage to successfully rob the ATM the money will automatically go into your inventory if you have space.
+> We have moved this section to it's own page, please click [here](https://github.com/RedemptionUK/RedemptionWiki/wiki/ATM-Robbery).
 
-ATM robberies can yield **75,000** to **150,000** which also makes them a PvP hotspot so be prepared to fight your way out. 
-
-If a player dies or moves outside of the 15 meter radius during the ATM event, no one else can rob that ATM for 2 hours, however you are free to move on to another ATM on the map.
-
-It is also worth nothing that there has to be a minimum of 20 players online for ATMs to be able to be robbed.
-
-### ATM Locations:
-<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/ATMLocations.png" alt="ATM Locations" style="zoom:80%;" />
+### ATM Location Map:
+<img src="https://imgur.com/90wOzMe.png" alt="ATM Locations" style="zoom:80%;" />
