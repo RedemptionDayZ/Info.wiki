@@ -42,4 +42,6 @@ Here is a list of possible ATM spawn locations:
 
 Below is a picture of the towns pinned on the iZurvive map, this is as detailed as we are going to be with this. If you cannot find the ATM it is more than likely it hasn't spawned for that specific restart.
 
+### ATM Locations
+
 <img src="https://imgur.com/90wOzMe.png" width="1020x1020" />
