@@ -13,7 +13,7 @@ ATM rewards are from a minimum of 75K to a maximum of 150K (making this event a 
 
 ### Details
 - If a player dies or moves outside of the 15 meter radius during the ATM event, no one else can rob that ATM for 2 hours. However, you are free to move on to another ATM on the map.
-- ATMs have a 60% chance of spawning per restart. IF an ATM is not there, check back on the next server restart.
+- ATMs have a 60% chance of spawning per restart. If an ATM is not there, check back on the next server restart.
 - Dynamic ATMs can not be used to storage cash. You have to use the Safezone ATMs.
 - "ATM Baiting" is illegal and we will punish players if necessary
 - The 2 hour cooldown carries over per restart - No farming ATMs <3
