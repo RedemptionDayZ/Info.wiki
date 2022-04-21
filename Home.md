@@ -2,7 +2,7 @@
 <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Wiki/RedemptionLogoFull.png" height=300 align:center alt="Redemption">
 </p>
 
-Welcome to the Redemption wiki! If you haven't already then I recommend you join our [Discord](https://discord.gg/reddayz).  
+Welcome to the Redemption wiki! If you haven't already then we recommend you join our [Discord](https://discord.gg/reddayz).  
 Whilst you are here, please make sure you read and understand the rules and come say hi.
 
 You can also visit our [website](https://redemptiondayz.com/).
