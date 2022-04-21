@@ -8,6 +8,8 @@
 - [Medkit](#medkit)
 - [First Aid Case](#first-aid-case)
 
+![image](https://user-images.githubusercontent.com/61466338/164559801-44dfdf43-7af5-4806-bd9b-dbbe524e2ac8.png)
+
 # Overview / Quick Ref
 | Item             | Healing Ability                  | Conditions                                               | Uses | Time to apply (s) | Acquisition     |
 |------------------|----------------------------------|----------------------------------------------------------|:----:|:-----------------:|-----------------|
