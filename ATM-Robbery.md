@@ -20,7 +20,7 @@ ATM rewards are from a minimum of 75K to a maximum of 150K (making this event a 
 
 ### Locations
 Here is a list of possible ATM spawn locations:
-- VMC  `Camo`
+- VMC - `Camo`
 - Stary Sobor - `Market`
 - Grishino - `Factory`
 - NWAF - `HQ`
