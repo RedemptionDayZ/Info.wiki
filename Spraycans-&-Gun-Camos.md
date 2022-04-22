@@ -30,7 +30,7 @@ Along with the guns there are select attachments that can also be painted. These
 
 ## Guns
 
-_Updated 03/03/2022_
+_Updated 22/04/2022_
 
 | Gun Name | Camos Applicable |
 |:---:|:---:|
@@ -38,10 +38,9 @@ _Updated 03/03/2022_
 | AK101 | Green |
 | AKALFA | White, BGU, Royal, Noble |
 | AKM | Gold, BGU |
-| AUG | CPT |
 | AWM / AWM_s | Autumn |
 | Bullpup | Autumn, Relish |
-| DDM4V5 | Toxic, Pink, Flag, BGU, Hex, Howl |
+| DDM4V5 | Toxic, Pink, Flag, BGU, Hex, Howl, Cherry Blossom |
 | Deagle | Gold |
 | DSA-58 | Cartel |
 | LAR | Hornet, Relish, Toxic, BGU, Impact, Wallad |
@@ -49,7 +48,6 @@ _Updated 03/03/2022_
 | HK-417 | Autumn |
 | HoneyBadger (5.56 & .300BO) | Black, Green, Tan, Green Camo, Tan Camo |
 | M4-A1 | Green, Gold, BGU |
-| M14 | Inferno |
 | M24A2 | Relish |
 | M70S | BGU, Relish |
 | M110 | Black, Inferno, Gold, Hornet, BGU, Tan |
@@ -58,7 +56,7 @@ _Updated 03/03/2022_
 | MPT-76 | Black, Tan, Hornet, ERDL, Paddyflage |
 | MK16 | Black |
 | SR-25 | Tan, Black |
-| SRSA2 | Impact, Autumn |
+| SRSA2 | White, Impact, Autumn, Bloodmoon |
 | VSD | Autumn |
 | Tar21 / Tar21S | Elysium, Black, Tan |
 | VSV | Gold |
@@ -70,7 +68,7 @@ _Updated 03/03/2022_
 | Attachment Name | Camos Applicable |
 |---|---|
 | LAR Polymer Buttstock | Hornet, Toxic, Wallad |
-| M4 Telescopic Buttstock | Green, Howl |
+| M4 Telescopic Buttstock | Green, Howl, Cherry Blossom |
 | M4 MP Buttstock | Green |
 | M4 CQB Buttstock | Green |
 | M4 Polymer Handguard | Green |
@@ -88,7 +86,7 @@ _Updated 03/03/2022_
 | 30Rnd AK74 Mag | Green |
 | 30Rnd AKM Palm Mag | Green |
 | 75Rnd AKM Drum Mag | Green |
-| Hunting Optic 4-12 | ERDL |
+| Hunting Optic 4-12x | ERDL |
 | Hybrid Suppressor | Black, Green, Autumn |
 | M110 CSASS Magazine | ERDL |
 | M107 Suppressor | White, Tan, Graffiti |
@@ -130,5 +128,4 @@ _Updated 03/03/2022_
 * Wallad
 * Graffiti
 * Howl
-
-
+* Cherry Blossom
