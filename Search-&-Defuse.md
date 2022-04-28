@@ -100,8 +100,9 @@ Here is a list of possible locations:
 - Kabanino
 - Stary Sobor
 - Gorka
-- Zeleno
+- Zelenogorsk
 - Mogilevka
+- Opava Military
 
 ***
 
