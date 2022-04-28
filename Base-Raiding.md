@@ -1,20 +1,20 @@
-This section will talk about the mechanics behind raiding. To see the rules please see [#server-rules](https://discord.com/channels/715233593475072080/715274744097800244/802608750149238814) in Discord.
-
-> Raiding can only be carried out between Friday 00:00 - Sunday 23:59 GMT. Tools will not work outside of this time, but this restriction also applies to non-tool raids, such as player boosts, vehicle boosts or heli raids.
+This section will talk about the mechanics behind raiding. To see the rules of Raiding, please see **[#server-rules](https://discord.com/channels/715233593475072080/715274744097800244/802608750149238814)** in our Discord. **([discord.gg/reddayz](https://discord.com/invite/reddayz))**
 
 ## Raid Tools
 
 |           Tool           |           Spawn Location           |
 | :----------------------: | :--------------------------------: |
-|    Redemption Hatchet    |   `Industrial` `Village` `Farm`    |
-|    Redemption Fireaxe    | `Industrial` `Fire Station` `Farm` |
-| Redemption Sledge Hammer |   `Industrial` `Village` `Farm`    |
-|    Redemption Hacksaw    |        `Industrial` `Farm`         |
-|   Redemption Lock Pick   |           `Classified`             |
-|     Breaching Charge     |            `Craftable`             |
-|  Heavy Breaching Charge  |            `Craftable`             |
+|    [Redemption Hatchet](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding#raiding-hatchet)    |   `Industrial` `Village` `Farm`    |
+|    [Redemption Fireaxe](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding#redemption-fireaxe)    | `Industrial` `Fire Station` `Farm` |
+| [Redemption Sledgehammer](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding#redemption-sledgehammer) |   `Industrial` `Village` `Farm`    |
+|    [Redemption Hacksaw](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding#redemption-hacksaw)   |        `Industrial` `Farm`         |
+|  [Redemption Lockpick](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding#vehicle-raiding)   |           `Classified`             |
+|  [Breaching Charge](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding#breaching-charge)    |            `Craftable`             |
+|  [Heavy Breaching Charge](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding#heavy-breaching-charge) |            `Craftable`             |
 
-Also all raiding tools can be found in the [Care Package](https://github.com/RedemptionUK/RedemptionWiki/wiki/Care-Package) drop and various other events that spawn on the map. C4 parts can be found rarely across the map and are also found in random events and keycards. The higher the tier keycard, the better/more of something you *may* get.
+> You can click the name of each raiding tool to see what you're looking for.
+
+Some of our raiding tools can be found in the [Care Package](https://github.com/RedemptionUK/RedemptionWiki/wiki/Care-Package) drop and various other events that spawn on the map. C4 parts can be found rarely across the map and are also found in random events and keycards. The higher the tier keycard, the better/more of something you *may* get.
 
 To see where you can find these items refer to [Loot spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns).
 
@@ -22,25 +22,64 @@ To see where you can find these items refer to [Loot spawns](https://github.com/
 Timings accurate as of 03/03/2022
 |         Tool         | Tier 1   | Tier 2   | Tier 3   |
 | :--------------------: | :------: | :------: | :------: |
-|   Raiding Hatchet      | 10 Mins  |   No     |   No     |
-|   Raiding Fireaxe      | 10 Mins  | 15 Mins  |   No     |
-| Raiding Sledgehammer   | 10 Mins  | 15 Mins  | 20 Mins  |
-|   Breaching Charge     | 15 Mins  | 15 mins  |   No     |
-| Heavy Breaching Charge | 10 Mins  | 10 Mins  | 10 Mins  |
+| [Redemption Hatchet](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding#raiding-hatchet)     | 10 Mins  |   No     |   No     |
+| [Redemption Fireaxe](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding#redemption-fireaxe)     | 10 Mins  | 15 Mins  |   No     |
+| [Redemption Sledgehammer](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding#redemption-sledgehammer)   | 10 Mins  | 15 Mins  | 20 Mins  |
+| [Breaching Charge](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding#breaching-charge)     | 15 Mins  | 15 mins  |   No     |
+| [Heavy Breaching Charge](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding#heavy-breaching-charge) | 10 Mins  | 10 Mins  | 10 Mins  |
 
-### Breaching Charge Crafting
+### Breaching Charge
+
+<img src="https://imgur.com/7X4CbmY.png" width="300" />
+
+## **Crafting of Item**
 * Charcoal Powder + Sulfur Powder = Gunpowder. 
 * 5x Gunpowder + Burlap Sack = Explosive
 * Explosive + Radio = Breaching Charge  
 
-### Heavy Breaching Charge Crafting
+### Heavy Breaching Charge
+
+<img src="https://imgur.com/GY2a4yp.png" width="300" />
+
+## **Crafting of Item**
 * 2x Single C4 Stick + Duct Tape = C4 Sticks
 * Detonator + C4 = C4 With No Wiring
 * C4 With No Wiring + Electronic Repair Kit = Heavy Breaching Charge
 
 ### Vehicle Raiding
-Cars can be found and fixed up and can also be bought at the Black Market and Safe Zone traders. Helicopters are exclusively purchable at Black Market for a large sum of money. You are able to buy keys from the vehicle trader and assign keys to both cars and helicopters. However this does not make them 100% safe. You are able to raid a vehicle with the **Redemption Lock Pick**. There is a 60% of chance of success and takes 25 mins, you get 2 attempts per lockpick before it becomes ruined.
+#### This is only achievable with a **Redemption Lockpick**.
+<img src="https://imgur.com/I3iHwGI.png" width="300x300" />
+
+
+## Crafting of Item
+Cars can be found, fixed up and can also be bought at the Black Market or Safezone traders. Helicopters are purchasable at Black Market or Opava Military for a large sum of money. You are able to buy keys from the vehicle trader and assign them to both a car or a helicopter. However, this does not make them 100% safe. There is a **60%** of chance of success and takes **25 minutes**. You get **2** uses per lockpick before it becomes ruined.
 
 ### Codelock Raiding
 
-Codelocks can be attached to tents, lockers and storage they can be raided using the **Raiding Hacksaw** and takes **15 mins** to open **tents**.
+Codelocks can only be attached to tents (excluding locked doors) they can be raided using the **Redemption Hacksaw** and takes **15 mins** to raid.
+
+### Here is what the rest of our Custom Raiding Tools look like
+
+## Redemption Hatchet
+
+<img src="https://imgur.com/C5NhbrD.png" width="300" height="300" />
+
+* **This is used on Tier 1 Raiding.**
+
+## Redemption Hacksaw
+
+<img src="https://imgur.com/p1MB1OM.png" width="300" height="100"/>
+
+* **This is used on codelocked storage.**
+
+## Redemption Fireaxe
+
+<img src="https://imgur.com/rL6QPbR.png" width="300" height="300" />
+
+* **This is used for Tier 1 & 2 Raiding.**
+
+## Redemption Sledgehammer
+
+<img src="https://imgur.com/do74ymg.png" width="300" height="300" />
+
+* **This is used for Tier 1, 2 & 3 Raiding.**
