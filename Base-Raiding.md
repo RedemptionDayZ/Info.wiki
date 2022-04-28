@@ -4,7 +4,7 @@ This section will talk about the mechanics behind raiding. To see the rules of R
 
 |           Tool           |           Spawn Location           |
 | :----------------------: | :--------------------------------: |
-|    [Redemption Hatchet](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding#raiding-hatchet)    |   `Industrial` `Village` `Farm`    |
+|    [Redemption Hatchet](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding#redemption-hatchet)    |   `Industrial` `Village` `Farm`    |
 |    [Redemption Fireaxe](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding#redemption-fireaxe)    | `Industrial` `Fire Station` `Farm` |
 | [Redemption Sledgehammer](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding#redemption-sledgehammer) |   `Industrial` `Village` `Farm`    |
 |    [Redemption Hacksaw](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding#redemption-hacksaw)   |        `Industrial` `Farm`         |
