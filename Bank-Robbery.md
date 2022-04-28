@@ -4,7 +4,7 @@
 ### Quick Details:
 - The bank can be robbed every 90 minutes after the previous robbery.
 - 30 meter radius - beware of how far you are from the ATM.
-- If the robber is killed, the murderer can take over the robbery by pressing `F`
+- If the robber is killed, the murderer can take over the robbery by pressing and holding `F`
 
 Borek is located between Kabanino & Stary Sobor. You can see this pinned on your map in game.
 
