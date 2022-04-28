@@ -19,10 +19,10 @@ Some of our raiding tools can be found in the [Care Package](https://github.com/
 To see where you can find these items refer to [Loot spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns).
 
 ## Raiding Tiers
-Timings accurate as of 03/03/2022
+**Timings accurate as of 28/04/22**
 |         Tool         | Tier 1   | Tier 2   | Tier 3   |
 | :--------------------: | :------: | :------: | :------: |
-| [Redemption Hatchet](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding#raiding-hatchet)     | 10 Mins  |   No     |   No     |
+| [Redemption Hatchet](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding#redemption-hatchet)     | 10 Mins  |   No     |   No     |
 | [Redemption Fireaxe](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding#redemption-fireaxe)     | 10 Mins  | 15 Mins  |   No     |
 | [Redemption Sledgehammer](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding#redemption-sledgehammer)   | 10 Mins  | 15 Mins  | 20 Mins  |
 | [Breaching Charge](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding#breaching-charge)     | 15 Mins  | 15 mins  |   No     |
