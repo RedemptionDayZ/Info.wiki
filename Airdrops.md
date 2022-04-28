@@ -54,18 +54,21 @@ Every scheduled airdrop has a chance to spawn a `Player Airdrop Flare`. These lo
 * Use this time to prepare yourself as the drop spawns in lots of bears, wolves and zombies
 > Getting some high ground where they cannot hit you is recommended
 > It could be worth double carrying a rucksack here as Pelts can be worth a lot of money
-* Once everything is dead (hopefully not you) you can go and loot the drop.
+* Once everything is dead  you can go and loot the drop.
 
-Player airdrops only spawn **one** weapon. This weapon will be pulled randomly from the following list:
-* VSSK (12.7x55mm)
-* M107 (.50cal)
-* AS50 (.50cal)
-* SRSA2 (.408)
-* M24A2 (.408)
-* M134 (minigun .308)
-* ACR17s (.308 fast fire rate)
-* M200 (.408)
-* M300 (.408)
-* AX50 (.50cal)
-* GM6 Lynx (.50cal)
-* Desh MSAAA (.338)
+Player airdrops only spawn **1** weapon. This weapon will be pulled randomly from the following list:
+* ACR17s ( .308 )
+* M134 ( .308 )
+* Kivaari ( .338 )
+* Desh MSAAA ( .338 )
+* VSSK ( 12.7x55mm )
+* SRSA2 ( .408 )
+* M24A2 ( .408 )
+* M200 ( .408 )
+* M300 ( .408 )
+* M107 ( .50cal )
+* AS50 ( .50cal )
+* AX50 ( .50cal )
+* CDX50 ( .50cal )
+* GM6 Lynx ( .50cal )
+> None of the weapons above will spawn with attachments
