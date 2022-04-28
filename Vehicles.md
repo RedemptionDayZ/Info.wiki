@@ -1,7 +1,7 @@
 Here at Redemption, we have vanilla vehicles, some custom vehicles and helicopters.
 
-* Road vehicles can be purchased at Safezone Vehicle Trader (Pulk and Novy) and Black Market (for cheaper)
-* Helicopters are Black Market only
+* Road vehicles can be purchased at Safezone Vehicle Trader (Pulk and Novy) and Black Market (for a cheaper price)
+* Helicopters are sold either at the Black Market or the Opava Heli Trader (for a cheaper price)
 
 > To get current prices for all vehicles, please use the [#trader-prices bot on our Discord](https://discord.com/channels/715233593475072080/834473150368186369)
 
