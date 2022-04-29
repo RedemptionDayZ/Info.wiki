@@ -1,14 +1,20 @@
-This is a contested PvP area due to the rarity and length of time this event is active.
+Care Package, quite similar to the [Airdrop](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops), has set times and locations they will drop.
 
-It drops every 3 hours so once per restart and is a sort of mega drop. Although the contents will remain a secret, it is most certainly worth paying attention to this event, it can contain some serious loot and gear.
+It drops around every 1hr and 30 minutes. Although the contents will remain a secret, it is most certainly worth paying attention to this event, it can contain some serious loot / gear.
 
-It works much the same way as an airdrop. There will be a notifcation 15 minutes before it drops telling you the drop location. 
-You will get another warning at 3 minutes before it's due to be dropped and then once it has dropped it takes 5 minutes to land.
+There will be a notification **15 minutes** before it drops telling you the drop location.
 
-You will be able to see where it drops, due to the road flare on the ground at the spawn location. Also you can see and hear this drop.
-If you look into the sky you will see our crate dropping with a parachute and you will also hear the sounds, especially once it gets closer to the ground.
+<img src="https://imgur.com/04TjXNs.png" width="1920" />
 
-You will see these locations marked on the map once it has been announced. 
+You also get a warning **3 minutes** before the package is due to drop.
+
+Once it has been deployed it takes **5 minutes** to land. You will be able to see the Care Package in the sky.
+
+<img src="https://imgur.com/T4OGxSl.png" width="720" />
+
+Not only do you get a map marker as to where the package is due, you can get a more accurate see from the flare lying on the ground around the drop location, zombies will be around the same area.
+
+<img src="https://imgur.com/J9dFGJs.png" width="1020" />
 
 ## Possible Locations
 
@@ -26,10 +32,6 @@ You will see these locations marked on the map once it has been announced.
 | Altar | 8175, 9080 |
 | Gorka | 9580, 8805 |
 | Black Market | 5640, 9114 |
-
-_Insert Picture of Care Package In the Sky_
-
-_Insert Picture of Care Package on the ground_
 
 ## Loot  
 Although the details of the loot will remain hidden, it's best if you go see for yourself.  
