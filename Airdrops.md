@@ -1,6 +1,11 @@
 ## Scheduled Airdrops
-Airdrops occur once every 60 minutes (roughly 5 per restart) dropped randomly around one of these mapped locations:
+Airdrops occur once every 60 minutes (roughly 5 per restart) these are picked at complete random.
 
+The location will be announced that an aircraft has been dispatched to a picked location.
+
+<img src="https://imgur.com/fucm4RG.png" width="1920" />
+
+## Possible Locations
 X,Z can be put directly into [iZurvive map](https://dayz.ginfo.gg/)
 | Location Name | X,Z | 
 |---|:---:|
@@ -31,6 +36,8 @@ X,Z can be put directly into [iZurvive map](https://dayz.ginfo.gg/)
 | Vybor | 3786, 8895 |
 | Vyshnoe | 6534, 6070 |
 | Zelenogorsk | 1875, 5210 |
+
+<img src="https://imgur.com/Lmjd9iu.png" />
 
 They can spawn a variety of different items. Ones to look out for are:
 * **Player Airdrop Flare** ([more info](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops#player-called-airdrops-flare))
