@@ -12,7 +12,7 @@ Once it has been deployed it takes **5 minutes** to land. You will be able to se
 
 <img src="https://imgur.com/T4OGxSl.png" width="720" />
 
-Not only do you get a map marker as to where the package is due, you can get a more accurate see from the flare lying on the ground around the drop location, zombies will be around the same area.
+Not only do you get a map marker as to where the package is due, you can get a more accurate view from the flare lying on the ground around the drop location. Worth noting that zombies will be around the same area.
 
 <img src="https://imgur.com/J9dFGJs.png" width="1020" />
 
