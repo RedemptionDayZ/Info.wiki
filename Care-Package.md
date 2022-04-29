@@ -1,6 +1,6 @@
 Care Package, quite similar to the [Airdrop](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops), has set times and locations they will drop.
 
-It drops around every 1hr and 30 minutes. Although the contents will remain a secret, it is most certainly worth paying attention to this event, it can contain some serious loot / gear.
+It drops around every 1hr and 20 minutes. Although the contents will remain a secret, it is most certainly worth paying attention to this event, it can contain some serious loot / gear.
 
 There will be a notification **15 minutes** before it drops telling you the drop location.
 
