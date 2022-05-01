@@ -50,15 +50,12 @@ To see where you can find these items refer to [Loot spawns](https://github.com/
 #### This is only achievable with a **Redemption Lockpick**.
 <img src="https://imgur.com/I3iHwGI.png" width="300x300" />
 
-
-## Crafting of Item
 Cars can be found, fixed up and can also be bought at the Black Market or Safezone traders. Helicopters are purchasable at Black Market or Opava Military for a large sum of money. You are able to buy keys from the vehicle trader and assign them to both a car or a helicopter. However, this does not make them 100% safe. There is a **60%** of chance of success and takes **25 minutes**. You get **2** uses per lockpick before it becomes ruined.
 
 ### Codelock Raiding
 
 Codelocks can only be attached to tents (excluding locked doors) they can be raided using the **Redemption Hacksaw** and takes **15 mins** to raid.
 
-### Here is what the rest of our Custom Raiding Tools look like
 
 ## Redemption Hatchet
 
