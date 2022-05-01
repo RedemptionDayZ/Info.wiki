@@ -181,8 +181,8 @@ Pelts can be sold for full price regardless of condition (unless ruined)
 [Player Airdrops](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops#player-called-airdrops-flare) spawn wolves and bears and skinning them can be quite profitable
 
 ## Teddy Bears
-Teddy bears spawn around the map randomly in all zones except Military. 
-Each teddy bear can sold at SZ, but it's always better to check what's inside. These teddy bears have a chance to hide a gem or a Key Card inside of them.
+Teddy bears spawn around the map randomly in all zones.
+Each teddy bear can sold at a Safezone or Black Market but it's always better to check what's inside. These teddy bears have a chance to hide a Gem, Key Card or Loot Chest Key inside.
 
 It is worth noting that these can sell for more at Black Market.
 
