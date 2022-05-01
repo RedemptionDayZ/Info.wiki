@@ -1,5 +1,5 @@
 ## Scheduled Airdrops
-Airdrops occur once every 60 minutes (roughly 5 per restart) these are picked at complete random.
+Airdrops occur once every 45 minutes. Their contents are picked at complete random.
 
 The location will be announced that an aircraft has been dispatched to a picked location.
 
@@ -52,9 +52,9 @@ They can spawn a variety of different items. Ones to look out for are:
 * Base Building items (Cement, Lockers, nails etc.)
 * Suppressors
 
-## Player Called Airdrops (flare)
+## Player Called Airdrops **(Airdrop Flare)**
 
-Every scheduled airdrop has a chance to spawn a `Player Airdrop Flare`. These look like your average road flare but can be used to call in a special high tier airdrop to your location.
+Every scheduled airdrop has a chance to spawn a **Airdrop Flare**. These look like your average road flare but can be used to call in a special high tier airdrop to your location.
 
 * Hold in your hands and activate, drop will be dispatched to the location you pulled it at. Flare is now irrelevant and can be discarded
 * Drop will take a few mins to reach your location
