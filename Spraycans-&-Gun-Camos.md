@@ -54,6 +54,7 @@ _Updated 01/05/2022_
 | HK-417 | Autumn |
 | HoneyBadger (5.56 & .300BO) | Black, Green, Tan, Green Camo, Tan Camo |
 | M4-A1 | Green, Gold, BGU |
+| MK II | ERDL |
 | M24A2 | Relish |
 | M70S | BGU, Relish |
 | M110 | Black, Inferno, Gold, Hornet, BGU, Tan |
