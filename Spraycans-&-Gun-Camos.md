@@ -47,7 +47,6 @@ _Updated 04/05/2022_
 | Bullpup | Autumn, Relish |
 | DDM4V5 | Toxic, Pink, Flag, BGU, Hex, Howl, Cherry Blossom |
 | LAR | Hornet, Relish, Toxic, BGU, Impact, Wallad |
-| HK417 | BGU, Autumn |
 | HK-417 | Autumn |
 | HoneyBadger (5.56 & .300BO) | Green, Tan, Green Camo, Tan Camo |
 | M4-A1 | Green, BGU |
