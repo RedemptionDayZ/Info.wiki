@@ -46,7 +46,6 @@ _Updated 04/05/2022_
 | AWM / AWM_s | Autumn |
 | Bullpup | Autumn, Relish |
 | DDM4V5 | Toxic, Pink, Flag, BGU, Hex, Howl, Cherry Blossom |
-| DSA-58 | Cartel |
 | LAR | Hornet, Relish, Toxic, BGU, Impact, Wallad |
 | HK417 | BGU, Autumn |
 | HK-417 | Autumn |
