@@ -36,37 +36,33 @@ Along with the guns there are select attachments that can also be painted. These
 
 ## Guns
 
-_Updated 01/05/2022_
+_Updated 04/05/2022_
 
 | Gun Name | Camos Applicable |
 |:---:|:---:|
-| ACR | Black, Tan |
+| ACR | Tan |
 | AK101 | Green |
 | AKALFA | White, BGU, Royal, Noble |
-| AKM | Gold, BGU |
 | AWM / AWM_s | Autumn |
 | Bullpup | Autumn, Relish |
 | DDM4V5 | Toxic, Pink, Flag, BGU, Hex, Howl, Cherry Blossom |
-| Deagle | Gold |
 | DSA-58 | Cartel |
 | LAR | Hornet, Relish, Toxic, BGU, Impact, Wallad |
 | HK417 | BGU, Autumn |
 | HK-417 | Autumn |
-| HoneyBadger (5.56 & .300BO) | Black, Green, Tan, Green Camo, Tan Camo |
-| M4-A1 | Green, Gold, BGU |
+| HoneyBadger (5.56 & .300BO) | Green, Tan, Green Camo, Tan Camo |
+| M4-A1 | Green, BGU |
 | MK II | ERDL |
 | M24A2 | Relish |
 | M70S | BGU, Relish |
-| M110 | Black, Inferno, Gold, Hornet, BGU, Tan |
-| M110 CSASS | Black, Green, Tan, ERDL, Hornet, Fire, Paddyflage |
-| MBR | Black, Tan, Digi Tan, UCP, Woodland, Bloodmoon, Frostbite, Snow |
-| MPT-76 | Black, Tan, Hornet, ERDL, Paddyflage |
-| MK16 | Black |
-| SR-25 | Tan, Black |
-| SRSA2 | White, Impact, Autumn, Bloodmoon |
+| M110 | Inferno, Hornet, BGU, Tan |
+| M110 CSASS | Green, Tan, ERDL, Hornet, Fire, Paddyflage |
+| MBR | Tan, Digi Tan, UCP, Woodland, Bloodmoon, Frostbite, Snow |
+| MPT-76 | Tan, Hornet, ERDL, Paddyflage |
+| SR-25 | Tan |
+| SRSA2 | White, Impact, Autumn, Bloodmoon, Cherry Blossom |
 | VSD | Autumn |
-| Tar21 / Tar21S | Elysium, Black, Tan |
-| VSV | Gold |
+| Tar21 / Tar21S | Elysium, Tan |
 | AX-50 | Gold Match |
 | M107 | White, Tan, Graffiti |
 
@@ -85,14 +81,11 @@ _Updated 01/05/2022_
 | M4 Polymer Handguard | Green |
 | M4 Rail Handguard | Green |
 | M4 MP Handguard | Green |
-| CMAG 10Rnd | Green |
-| CMAG 20Rnd | Green |
 | CMAG 30Rnd | Green |
 | CMAG 40Rnd | Green |
 | AK Folding Buttstock | Green |
 | AK Plastic Buttstock | Green |
 | AK Rail Handguard | Green |
-| AKS74U Buttstock | Green |
 | 30Rnd AK101 Mag | Green |
 | 30Rnd AK74 Mag | Green |
 | 30Rnd AKM Palm Mag | Green |
@@ -106,7 +99,6 @@ _Updated 01/05/2022_
 * Hornet
 * Relish
 * Autumn
-* Gold
 * BGU
 * White
 * Royal
