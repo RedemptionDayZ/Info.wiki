@@ -94,6 +94,7 @@ _Updated 04/05/2022_
 * Paint Remover
 * Black
 * Green
+* Green Camo
 * Hornet
 * Relish
 * Autumn
@@ -103,13 +104,10 @@ _Updated 04/05/2022_
 * Noble
 * Toxic
 * Flag
-* Meme
 * Elysium
-* Cartel
 * Tan
 * Tan Camo
 * Digital Tan
-* Green Camo
 * UCP
 * Blood Moon
 * Frostbite
