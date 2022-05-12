@@ -41,7 +41,7 @@ X,Z can be put directly into [iZurvive map](https://dayz.ginfo.gg/)
 
 They can spawn a variety of different items. Ones to look out for are:
 * **Player Airdrop Flare** ([more info](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops#player-called-airdrops-flare))
-* Desh MSAAA (.338 Semi Automatic Suppressed Sniper Rifle)
+* KR76s (.338 Semi Automatic Suppressed Sniper Rifle)
 * Kivaari (.338 Semi Automatic Sniper Rifle)
 * Claymore ([more info](https://github.com/RedemptionUK/RedemptionWiki/wiki/Claymores))
 * Claymore Remote Detonator
@@ -67,7 +67,7 @@ Player airdrops only spawn **1** weapon. This weapon will be pulled randomly fro
 * ACR17s ( .308 )
 * M134 ( .308 )
 * Kivaari ( .338 )
-* Desh MSAAA ( .338 )
+* KR76s ( .338 )
 * VSSK ( 12.7x55mm )
 * SRSA2 ( .408 )
 * M24A2 ( .408 )
