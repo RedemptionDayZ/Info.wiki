@@ -2,6 +2,7 @@
 **Bank Robbery** is as simple as we've named it, you rob a bank. Our bank is at our custom town "Borek".
 
 ### Quick Details:
+- 25 Players need to be online for the bank to be robbed.
 - The bank can be robbed every 90 minutes after the previous robbery.
 - 30 meter radius - beware of how far you are from the ATM.
 - If the robber is killed, the murderer can take over the robbery by pressing and holding `F`
