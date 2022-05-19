@@ -12,6 +12,7 @@ ATMs can be robbed every 2 hours. Simply walk up to the ATM and press and Hold `
 ATM rewards are from a minimum of 75K to a maximum of 150K (making this event a PvP hotspot so be prepared to fight your way out).
 
 ### Details
+- 20 Players need to be online for an ATM to be robbed.
 - If a player dies or moves outside of the 15 meter radius during the ATM event, no one else can rob that ATM for 2 hours. However, you are free to move on to another ATM on the map.
 - The 2 hour cooldown carries over per restart - No farming ATMs <3
 - ATMs have a 60% chance of spawning per restart. If an ATM is not there, check back on the next server restart.
