@@ -1,22 +1,24 @@
 This is a page for the mechanics around base building. To see base building rules please refer to [#server-rules](https://discord.com/channels/715233593475072080/715274744097800244/802608733191405650) in the Discord.
 
-On Redemption we use [Base Building Plus](https://steamcommunity.com/sharedfiles/filedetails/?id=1710977250). We feel it offers better building mechanics and more customisation.
-
-Please refer to the modders wiki [here](https://github.com/FelixForesight2020/BaseBuildingPlus/wiki) as it is fully detailed and gives you everything you need to know! Everything on there applies to Redemption (cement mixer locations and recipes etc. are all default).
+On Redemption we use [BaseBuildingPlus](https://steamcommunity.com/sharedfiles/filedetails/?id=1710977250). We feel it offers better building mechanics and more customisation.
 
 We also have 2 cements mixers in Safe Zones, one in Novy SZ and one in Pulk SZ. Use these as you would any other, as detailed in the BBP wiki [here](https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Cement-Mixer-Locations-with-Pictures).
 
+> This is updated for Base Building Plus 2.0
+
 ## Claiming Land
 
-Before you can place your first base item, you must claim the land first. This can be done through the **Land Claim Kit** bought at all traders. You will also need a **Flag Pole Kit** which can be purchased from the traders also.
+Before you can place your first base item, you must claim the land first. This can be done through the **Territory Flag** bought at Safezones, Black Market or the Builder traders (price varies).
 
-Place the **Land Claim Kit** in a location that outsiders cannot access easily, as you can enable construction using it, the same for the **Flag Pole Kit**.
+Place the **Territory Flag** in a location that outsiders cannot access easily, as you can enable lower the flag and gain access.
 
-Now that you have placed it you can disable/enable construction anytime by walking up to it and pressing your action key `F` when the prompt appears.
+Land claiming covers a 30 metre radius around the centre of the flagpole.
 
-Land claiming covers a 30 metre radius around the centre of the flagpole. 
+To gain access to the land your Flag is on, you will need to Claim Ownership. You can do this by looking at the bottom of the stand where the pole comes out and pressing `F`. 
 
-_Please note: The Flag Pole Kit assigns to the group you're in when setting it down, and if you wish to change groups, you'll need to dismantle the old Flag Pole Kit before changing groups, and placing a new one. Failing to do this will result in you not being able to build in that area after leaving the group._
+With this comes adding other members if you play with friends. The Owner of the Flag will need to press F again to **Add Members**. once done, the new member will need to then also press F to **Accept Invite**. This has to be repeated per each player.
+
+_Please note: The Flag Pole assigns to the group you're in when setting it down, and if you wish to change groups, you'll need to dismantle the old Flag Pole before changing groups, and placing a new one. Failing to do this will result in you not being able to build in that area after leaving the group._
 
 ## Tools
 
@@ -39,13 +41,16 @@ All tools that are necessary can be bought from either Black Market, Builder Tra
 
 ## Building Kits
 
-To create building kits, please purchase or craft a workbench, and then craft the kits through the workbench. For more information on workbench and kits, please view the [BBP guide here](https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Workbench,-Kits-and-Building-Storage)
+To create building kits, please purchase a workbench and a BBP Blueprint Book. Now you can craft the kits through the workbench. For more information please check this Fandom Wiki created for [Building Recipes](https://basebuildingplus.fandom.com/wiki/Building_Recipes).
 
+## Cement
+
+You can use Cement Mixers to make Concrete Bricks. Please refer to this page on Locations for [Cement Mixers](https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Cement-Mixer-Locations-with-Pictures).
 ## Codelock / Protection
 
-We have the codelock mod to make locking down your base as easy as possible.
+We have the Codelock mod to make locking down your base as easy as possible.
 
-Codelocks are findable around the map and in airdrops, but can also be bought at Safe Zone traders and Builder Items.
+Codelocks are findable around the map and in airdrops, but can also be bought at Safezone, Black Market & Builder traders.
 
 Codelocks can be applied onto these items
 
