@@ -2,7 +2,7 @@
 
 Here on Redemption we have revived a legacy DayZ feature - spray painting.
 
-As our server has a large variety of custom guns and camos the weapon trader list becomes never ending. A solution to this was to remove the ability to buy/sell all the different camos and move it towards this new feature.
+As our server has a few weapons not found within trader we moved towards spray painting as the primary way to apply a gun skin. This is useful for event only weapons or just trader guns you found from a body or world spawns. There is still a trader where you can buy / sell all of these if you wish to use that instead.
 
 If you want a custom camo added you can create a [Donation Ticket](https://discord.com/channels/715233593475072080/717749720352686160/842322470760611860) on our Discord to further discuss. - **([discord.gg/reddayz](https://discord.com/invite/reddayz))**
 
