@@ -136,7 +136,7 @@ Each pack of seeds contains 9 seeds. Where they spawn can be found [here](https:
 
 ### Packing and selling
 
-Drugs can be sold at the Black Market and Cartel Traders for varying prices depending on the rarity of the strain and type (see seeds section).
+Drugs can be sold at the Black Market and Cartel Traders for varying prices depending on the rarity of the strain, type and trader (see seeds section).
 
 > To get current prices for selling weed, please use the [#trader-prices bot on our Discord](https://discord.com/channels/715233593475072080/834473150368186369)
 
