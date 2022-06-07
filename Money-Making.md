@@ -14,6 +14,7 @@ You get that plus any gear from killing a player so this is usually most peoples
 * [Hunting](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#hunting)
 * [Teddy Bears](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#Teddy-Bears)
 * [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#Gems)
+* [Gold Guns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-Making/_edit#gold-guns)
 * [ATM Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#ATM-Robbery)
 * [Bank Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/Bank-Robbery)
 
@@ -213,7 +214,8 @@ Gems can be found either inside a Redemption Teddy Bear or through our [Dynamic 
 
 For full details on Gems please visit our [Gem](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems) section on the wiki!
 
-### Gold Guns
+## Gold Guns
+
 
 Golden Guns are skinned varients of common guns found around the map that can be sold for a high price at the Cartel Trader. The weapons have a low chance to spawn in the gold varient so always be on the look out for them! 
 
