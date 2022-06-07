@@ -9,12 +9,15 @@ Here at Redemption, we have vanilla vehicles, some custom vehicles and helicopte
 
 | Name | Seats | Storage Slots | Preview |
 | :-: | :-: | :-: | :-: |
-| Littebird | 4 | 300 | ![Littlebird](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/littlebird.png)|
-| SWAT/Police | 5 | 1000 | ![SWAT/Police](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/swatpolice.png)|
-| UH1D | 6 | 1000 | ![UH1D](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/uh1d.png)|
-| UH-60 Black Hawk<br><br>_Available in black or camo_ | 10 | 1000 | ![UH-60 Black Hawk](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/blackhawk.png)|
-| AH-64 Apache<br><br>_Available in green, black or camo_ | 2 | 500 | ![AH-64 Apache](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/apache.png)|
-| CH-47 Chinook<br><br>_Available in green or camo_ | 10 | 1000 | ![CH-47 Chinook](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/chinook.png)|
+| R22 | 2 | 0<br><br>1 Flight Storage case can be added to add slots |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/R22.png" width="300x400" />|
+| KA26 | 8 | 800<br><br>1 Flight Storage case can be added to add additional slots |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/KA26.png" width="300x400" />|
+| Bo105m | 4 | 600<br><br>1 Flight Storage case can be added to add additional slots |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Bo105m.png" width="300x400" />|
+| Little Bird | 4 | 300<br><br>1 Flight Storage case can be added to add additional slots |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Little%20Bird.png" width="300x400" />|
+| Bell429 | 6 | 600<br><br>1 Flight Storage case can be added to add additional slots |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Bell429.png" width="300x400" />|
+| Mi2 | 5 | 600<br><br>1 Flight Storage case can be added to add additional slots |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Mi2.png" width="300x400" />|
+| Blackhawk | 12 | 600<br><br>2 Flight Storage case can be added to add additional slots |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Blackhawk.png" width="300x400" />|
+| Apache | 2 | 300<br><br>1 Flight Storage case can be added to add additional slots |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Apache.png" width="300x400" />|
+| CH53e | 26 | 600<br><br>2 Flight Storage case can be added to add additional slots |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/CH53e.png" width="300x400" />|
 
 ## Road Vehicles
 
