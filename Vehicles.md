@@ -27,3 +27,4 @@ Here at Redemption, we have vanilla vehicles, some custom vehicles and helicopte
 | Gunter 2<br><br>_Available in red, black & blue_ | 4 | 300 | ![Gunter 2](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/gunter.png)|
 | M3S Covered | 2 | 600<br><br>_4 barrels, 4 crates, 50 logs, 100 planks & 40 sheet metal_ | ![M3S Covered](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/m3s.png)|
 | BMW 525I E34<br><br>_Available in grey, black, red, purple & beater_ | 4 | 400<br><br>_Wooden crate & jerry can_ | ![BMW 525I E34](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/bmw.png)|
+| KAMAZ | 10<br><br>2 in the cap, 8 in the back | 1000 | ![KAMAZ](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Kamaz.png)|
