@@ -10,7 +10,7 @@ You get that plus any gear from killing a player so this is usually most peoples
 
 * [Dog Tags](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#dog-tags)
 * [Military Loot Runs](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#military-loot-runs)
-* [Weed Farming](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#weed-farming)
+* [Drug Farming](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#drug-farming)
 * [Hunting](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#hunting)
 * [Teddy Bears](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#Teddy-Bears)
 * [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#Gems)
@@ -83,17 +83,17 @@ Keep your eyes peeled in Tier 4 Military loot areas for high value items, such a
 > | C4 Stick(s) | Raid Tool Ingredient | 
 > | Electronic Repair Kit | Raid Tool Ingredient | 
 > | Detonator | Raid Tool Ingredient | 
-> | Weed Seeds | Weed Farming |
+> | Drug Seeds | Drug Farming |
 
 
-## Weed Farming
+## Drug Farming
 
-Weed farming is a mostly risk free approach and if set up correctly can be just as profitable however there are a lot more steps required before you can start.
+Drug farming is a mostly risk free approach and if set up correctly can be just as profitable however there are a lot more steps required before you can start.
 
 ### Prerequisites
 
 1. A base with some floor space available (technically optional but without it people could steal your farm)
-2. Weed seeds (more down below)
+2. Seeds (more down below)
 3. Greenhouse (more down below)
 4. Planter Boxes (more down below)
 
@@ -112,6 +112,7 @@ Here is a list with them ordered from common to rarest:
 * S1
 * Nomad
 * Black Frost
+* Coca (Cocaine)
 
 Each pack of seeds contains 9 seeds. Where they spawn can be found [here](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns).
 
@@ -135,13 +136,13 @@ Each pack of seeds contains 9 seeds. Where they spawn can be found [here](https:
 
 ### Packing and selling
 
-Weed can be sold at the Black Market for varying prices depending on the rarity of the strain (see seeds section).
+Drugs can be sold at the Black Market and Cartel Traders for varying prices depending on the rarity of the strain and type (see seeds section).
 
 > To get current prices for selling weed, please use the [#trader-prices bot on our Discord](https://discord.com/channels/715233593475072080/834473150368186369)
 
-Weed can only be sold as either bags or bricks:
+Drugs can only be sold as either bags or bricks:
 **Bag:** combine two buds to get a bag
-**Brick:** combine 16 bags and duct tape to get a brick
+**Brick:** combine 16 bags and duct tape to get a brick (35 bags for Cocaine)
 
 | Strain | Grow Time |
 |:---:|:---:|
@@ -153,6 +154,7 @@ Weed can only be sold as either bags or bricks:
 | S1 | 20 Minutes |
 | Nomad | 25 Minutes |
 | Black Frost | 25 Minutes |
+| Coca | 30 Minutes |
 
 Sell prices are set out so that you get a slight profit if you sell a brick rather than a bag.
 
