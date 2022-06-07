@@ -19,6 +19,10 @@ Here at Redemption, we have vanilla vehicles, some custom vehicles and helicopte
 | Apache | 2 | 300<br><br>1 Flight Storage case can be added to add additional slots |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Apache.png" width="300x400" />|
 | CH53e | 14 | 600<br><br>2 Flight Storage case can be added to add additional slots |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/CH53e.png" width="300x400" />|
 
+## Flight Cases
+| Name | Slots | Description | Preview |
+| :-: | :-: | :-: | :-: |
+| Flight Storage Case | 250 | Flight cases can be added to Helis to increase their storage capacity. We currently only have one that is obtainable found on Heli Crash sites (See [Heli Crashes](https://github.com/RedemptionUK/RedemptionWiki/wiki/Helicrash-Sites)) |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Flight%20Case.png" width="300x400" />|
 ## Road Vehicles
 
 | Name | Seats | Storage Slots _and Additional Storage_ | Preview |
