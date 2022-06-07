@@ -17,7 +17,7 @@ Here at Redemption, we have vanilla vehicles, some custom vehicles and helicopte
 | Mi2 | 5 | 600<br><br>1 Flight Storage case can be added to add additional slots |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Mi2.png" width="300x400" />|
 | Blackhawk | 12 | 600<br><br>2 Flight Storage case can be added to add additional slots |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Blackhawk.png" width="300x400" />|
 | Apache | 2 | 300<br><br>1 Flight Storage case can be added to add additional slots |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Apache.png" width="300x400" />|
-| CH53e | 26 | 600<br><br>2 Flight Storage case can be added to add additional slots |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/CH53e.png" width="300x400" />|
+| CH53e | 13 | 600<br><br>2 Flight Storage case can be added to add additional slots |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/CH53e.png" width="300x400" />|
 
 ## Road Vehicles
 
