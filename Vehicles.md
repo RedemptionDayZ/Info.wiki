@@ -27,11 +27,12 @@ Here at Redemption, we have vanilla vehicles, some custom vehicles and helicopte
 
 | Name | Seats | Storage Slots _and Additional Storage_ | Preview |
 | :-: | :-: | :-: | :-: |
-| Trolley Kart<br><br>_Available in standard & black_ | 1 | 35<br><br>_2 weapons, 2 small drysacks, magazine pouch and a teddy bear_ | ![Trolley Kart](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/trolley.png)|
-| Ada 4x4<br><br>_Available in green, white & blue_ | 4 | 300 | ![Ada 4x4](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/ada.png)|
-| Sarka 120<br><br>_Available in grey, red & yellow_ | 4 | 300 | ![Sarka 120](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/sarka.png)|
-| Olga 24<br><br>Available in white, wine & black | 4 | 400 | ![Olga 24](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/olga.png)|
-| Gunter 2<br><br>_Available in red, black & blue_ | 4 | 300 | ![Gunter 2](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/gunter.png)|
-| M3S Covered | 2 | 600<br><br>_4 barrels, 4 crates, 50 logs, 100 planks & 40 sheet metal_ | ![M3S Covered](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/m3s.png)|
-| BMW 525I E34<br><br>_Available in grey, black, red, purple & beater_ | 4 | 400<br><br>_Wooden crate & jerry can_ | ![BMW 525I E34](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/bmw.png)|
-| KAMAZ | 10<br><br>2 in the cap, 8 in the back | 1000 | ![KAMAZ](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Kamaz.png)|
+|Trolley Kart<br><br>_Available in standard & black_ | 1 | 35<br><br>_2 weapons, 2 small drysacks, magazine pouch and a teddy bear_ |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/trolley.png" width="300x400" />|
+| Ada 4x4<br><br>_Available in green, white & blue_ | 4 | 300 |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/ada.png" width="300x400" />|
+| Sarka 120<br><br>_Available in grey, red & yellow_ | 4 | 300 |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/sarka.png" width="300x400" />|
+| Olga 24<br><br>Available in white, wine & black | 4 | 400 |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/olga.png" width="300x400" />|
+| Gunter 2<br><br>_Available in red, black & blue_ | 4 | 300 |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/gunter.png" width="300x400" />|
+| M3S Covered | 2 | 600<br><br>_4 barrels, 4 crates, 50 logs, 100 planks & 40 sheet metal_ |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/m3s.png" width="300x400" />|
+| BMW 525I E34<br><br>_Available in grey, black, red, purple & beater_ | 4 | 400<br><br>_Wooden crate & jerry can_ |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/bmw.png" width="300x400" />|
+| KAMAZ | 10<br><br>2 in the cab, 8 in the back | 1000 |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Kamaz.png" width="300x400" />|
+| Land Rover Defender | 4 | 600<br><br>2 barrels, 1 sea chest, wood storage, Jerry Can and Weapon Slot |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Land%20Rover.png" width="300x400" />|
