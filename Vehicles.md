@@ -28,11 +28,13 @@ Here at Redemption, we have vanilla vehicles, some custom vehicles and helicopte
 | Name | Seats | Storage Slots _and Additional Storage_ | Preview |
 | :-: | :-: | :-: | :-: |
 |Trolley Kart<br><br>_Available in standard & black_ | 1 | 35<br><br>_2 weapons, 2 small drysacks, magazine pouch and a teddy bear_ |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/trolley.png" width="300x400" />|
+|Dune Buggy | 3 | 400<br><br>1 weapon, 1 Jerry Can |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Buggy.png" width="300x400" />|
 | Ada 4x4<br><br>_Available in green, white & blue_ | 4 | 300 |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/ada.png" width="300x400" />|
 | Sarka 120<br><br>_Available in grey, red & yellow_ | 4 | 300 |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/sarka.png" width="300x400" />|
 | Olga 24<br><br>Available in white, wine & black | 4 | 400 |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/olga.png" width="300x400" />|
 | Gunter 2<br><br>_Available in red, black & blue_ | 4 | 300 |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/gunter.png" width="300x400" />|
 | M3S Covered | 2 | 600<br><br>_4 barrels, 4 crates, 50 logs, 100 planks & 40 sheet metal_ |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/m3s.png" width="300x400" />|
 | BMW 525I E34<br><br>_Available in grey, black, red, purple & beater_ | 4 | 400<br><br>_Wooden crate & jerry can_ |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/bmw.png" width="300x400" />|
-| KAMAZ | 10<br><br>2 in the cab, 8 in the back | 1000 |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Kamaz.png" width="300x400" />|
+| GAZ Tigr | 4 | 1000<br><br>1 Weapon Slot, Woodaxe, Handsaw and 1 Jerry Can |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Gaz.png" width="300x400" />|
 | Land Rover Defender | 4 | 600<br><br>2 barrels, 1 sea chest, wood storage, Jerry Can and Weapon Slot |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Land%20Rover.png" width="300x400" />|
+| KAMAZ | 10<br><br>2 in the cab, 8 in the back | 1000 |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Kamaz.png" width="300x400" />|
