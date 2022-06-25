@@ -1,5 +1,6 @@
-**Bank Robbery** is a mod created exclusively for Redemption.
-**Bank Robbery** is as simple as we've named it, you rob a bank. Our bank is at our custom town "Borek".
+**Bank Robbery** is a mod created exclusively for LDOH. This mods permission was kindly given to use by the LDOH Owners.
+
+You'll be able to find our bank at our custom town "Borek".
 
 ### Quick Details:
 - 25 Players need to be online for the bank to be robbed.
