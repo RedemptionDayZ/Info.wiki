@@ -36,8 +36,6 @@ Along with the guns there are select attachments that can also be painted. These
 
 ## Guns
 
-_Updated 04/05/2022_
-
 | Gun Name | Camos Applicable |
 |:---:|:---:|
 | ACR | Tan |
@@ -46,9 +44,9 @@ _Updated 04/05/2022_
 | AWM / AWM_s | Autumn |
 | Bullpup | Autumn, Relish |
 | DDM4V5 | Toxic, Pink, Flag, BGU, Hex, Howl, Cherry Blossom |
-| LAR | Hornet, Relish, Toxic, BGU, Impact, Wallad |
+| LAR | Hornet, Relish, Toxic, BGU, Impact, Wallad, Neon |
 | HK-417 | Autumn |
-| HoneyBadger (5.56 & .300BO) | Green, Tan, Green Camo, Tan Camo |
+| HoneyBadger (5.56) | Green, Tan, Green Camo, Tan Camo |
 | M4-A1 | Green, BGU |
 | MK II | ERDL |
 | M24A2 | Relish |
@@ -60,17 +58,18 @@ _Updated 04/05/2022_
 | SR-25 | Tan |
 | SRSA2 | White, Impact, Autumn, Bloodmoon, Cherry Blossom |
 | VSD | Autumn |
-| Tar21 / Tar21S | Elysium, Tan |
-| AX-50 | Gold Match |
-| M107 | White, Tan, Graffiti |
+| Tar21 | Elysium, Tan |
+| AX-50 | Gold Match, Neon |
+| M107 | White, Tan, Graffiti, Lightning |
 
 ## Attachments
 
 | Attachment Name | Camos Applicable |
 |---|---|
-| LAR Polymer Buttstock | Hornet, Toxic, Wallad, Impact |
+| LAR Polymer Buttstock | Hornet, Toxic, Wallad, Impact, Neon |
 | M4 Telescopic Buttstock | Green, Howl, Cherry Blossom |
 | Hunting Optic 4-12x | ERDL, Autumn |
+| Standardized Suppressor | Cherry Blossom |
 | Hybrid Suppressor | Black, Green, Autumn |
 | M110 CSASS Magazine | ERDL |
 | M107 Suppressor | White, Tan, Graffiti |
@@ -124,3 +123,5 @@ _Updated 04/05/2022_
 * Graffiti
 * Howl
 * Cherry Blossom
+* Lightning
+* Neon
