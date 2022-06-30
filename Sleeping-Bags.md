@@ -4,10 +4,6 @@ You will find a packed **Sleeping Bag** which looks like this:
 
 <img src="https://imgur.com/LH1kpcp.png" alt="Packed Sleeping Bag" style="zoom:45%;" />
 
-Once placed, your **Sleeping Bag** will look like this:
-
-<img src="https://imgur.com/8bfmUoP.png" alt="Placed Sleeping Bag" style="zoom:45%;" />
-
 You can pack **Sleeping Bags** by simply looking at it and pressing `F` to Pack. This also works for enemy bags.
 
 <img src="https://imgur.com/0uHO9cq.png" alt="Pack Sleeping Bag" style="zoom:45%;" />
