@@ -30,7 +30,6 @@ Here is a list of possible ATM spawn locations:
 - Pustoshka - `Market`
 - Lopatino - `Mili`
 - Vybor
-- Kabanino - `Camo`
 - Vavilovo
 - Topolniki
 - Chernaya Polyana
