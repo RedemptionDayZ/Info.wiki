@@ -1,5 +1,7 @@
 Here on Redemption we have a pretty unique mod that adds in Claymores! These have a wide range of abilities that can be used in creative ways to kill your enemies.
 
+>This page has been archived for Redemption 2.0 and may no longer be relevant to the current iteration of the server
+
 You can find a video demonstration [here](https://www.youtube.com/watch?v=HGrtud694p4)
 
 There are two items added with this, Claymore and the Claymore Remote Detonator:
