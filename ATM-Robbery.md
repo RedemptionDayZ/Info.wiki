@@ -1,6 +1,8 @@
 ### **ATM Robbery**
 **ATM Robbery** is a mod by LBmaster - ATMs are all across the map and spawn dynamically per server restart. You will need to go to the locations and check to see if they are active or not.
 
+>This page has been archived for Redemption 2.0 and may no longer be relevant to the current iteration of the server
+
 ATMs look the same as the ones inside of our Pulk & Novy Safezones.
 Here is a picture below if you are a new player.
 
