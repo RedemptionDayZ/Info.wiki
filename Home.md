@@ -21,13 +21,6 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Base Building](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Building)
 - [Base Raiding](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding)
 
-### Sleeping Bags
-- [Sleeping Bags](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sleeping-Bags)
-
-### Looting
-- [Money Making](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making)
-- [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
-
 ### Dynamic Events
 - [Airdrops](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops)
 - [Key Cards](https://github.com/RedemptionUK/RedemptionWiki/wiki/Key-Cards)
@@ -40,3 +33,4 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Health Items](https://github.com/RedemptionUK/RedemptionWiki/wiki/Health-Items)
 - [Vehicles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Vehicles)
 - [Spraycans & Gun Camo](https://github.com/RedemptionUK/RedemptionWiki/wiki/Spraycans-&-Gun-Camos)
+- [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
