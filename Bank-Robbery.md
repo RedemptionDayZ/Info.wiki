@@ -1,5 +1,7 @@
 **Bank Robbery** is a mod created exclusively for LDOH. This mods permission was kindly given to use by the LDOH Owners.
 
+>This page has been archived for Redemption 2.0 and may no longer be relevant to the current iteration of the server
+
 You'll be able to find our bank at our custom town "Borek".
 
 ### Quick Details:
