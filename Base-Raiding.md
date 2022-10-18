@@ -3,10 +3,11 @@
 - [Plastic Explosive](https://dayz.fandom.com/wiki/Plastic_Explosive)
 - [Improvised Explosive](https://dayz.fandom.com/wiki/Improvised_Explosive)
 - [40mm Explosive Grenade](https://dayz.fandom.com/wiki/40mm_Explosive_Grenade)
+
 - [Hacksaw](https://dayz-archive.fandom.com/wiki/Hacksaw)
 - [Mokia](https://imgur.com/9R4uzKW)
 
-Raid Tools can be found or crafted through items found around Chernarus.
+Raid Tools can be found or crafted through items around Chernarus.
 
 ## Codelock Raiding
 
