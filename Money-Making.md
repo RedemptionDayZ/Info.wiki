@@ -1,5 +1,7 @@
 This page will attempt to help you understand how best to start making money. This includes looting (what items to look out for), weed farming and other profitable endeavours.
 
+>This page has been archived for Redemption 2.0 and may no longer be relevant to the current iteration of the server
+
 It is also important to understand that a player ATM holds a maximum of 500,000.
 
 If you have a full ATM it's wise to think about finding a safe place to bury it or store it, like your base. However other players can find hidden stashes and dig them up.
