@@ -1,5 +1,7 @@
 # Contents
 
+>This page is outdated for Redemption 2.0 - Please check back soon
+
 - [Trauma Dressing](#trauma-dressing)
 - [Naproxen Tablets](#naproxen-tablets)
 - [Adrenaline Stim](#adrenaline-stim)
