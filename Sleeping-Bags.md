@@ -1,5 +1,7 @@
 **Sleeping Bags** are a find only item. They can be found inside hunting cabins, stands, and inland towns.
 
+>This page has been archived for Redemption 2.0 and may no longer be relevant to the current iteration of the server
+
 You will find a packed **Sleeping Bag** which looks like this:
 
 <img src="https://imgur.com/LH1kpcp.png" alt="Packed Sleeping Bag" style="zoom:45%;" />
