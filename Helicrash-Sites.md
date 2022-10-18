@@ -12,7 +12,6 @@ You may potentially hear the helicopter malfunctioning, engine spluttering, then
 
 Rather than a list of locations, you need to know that these spawn quite central on the map. 
 
-So if you are on the hunt for these, you may want to open up the map with `m` and check around the middle of the map.
 
 ## Types of Crashes
 
@@ -27,8 +26,3 @@ The Soviet Mi-8:
 
 Although we will not be telling you exactly what you can find at the crash sites, you will want to make sure you check everywhere around and even inside of the crash, there is some rare and valuable items that can be found. 
 
-In Redemption, it's especially important to pay attention to the crash sites, because we have added the chance for a Redemption Crate to be amongst the cargo, inside is loot worth carrying.
-
-In the picture below, you will be able to see the Redemption Crate near the crash site:
-
-![Heli Crash with Loot Crate](https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Wiki/AirDropCrate.png)
