@@ -43,3 +43,18 @@ We have the well known Codelock mod to make locking down your base as easy as po
 Codelocks are findable at Industrial Areas, Sheds or Airdrops.
 
 They can be combined to fully built gates or a deployed tent.
+
+## Base Building Rules
+
+- All bases must have a support frame/structure
+  - Nothing can be floating
+  - Bases must be realistic and they must adhere to the laws of gravity
+- No building within militaries, police or medical
+- No building within 100m of coast (make a support-ticket if you are unsure)
+- No base building or blocking of main roads and bridges
+- No using unraidable objects, e.g a tent, to block doorways or entrances to hide loot
+- Doors must be at least 1 metre apart from each other
+- All loot must be accessible by raiding up to a maximum of 10 layers (any in excess will be removed without warning)
+  - 10 codelocked gates max
+- Base Flags have a 50 meter radius - Build as you please
+  - Any base deemed performance draining will be decreased without warning (maintain a 'realistic' size)
