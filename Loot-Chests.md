@@ -1,5 +1,7 @@
 Whilst you're looting, keep your eyes peeled for a Redemption loot crate.
 
+>This page has been archived for Redemption 2.0 and may no longer be relevant to the current iteration of the server
+
 These loot crates can have a wealth of loot, depending where it is located. Crates will respawn after every server restart, if it's already looted, you were too late this time!
 
 ## Types of Crate, Location and Contents
