@@ -18,28 +18,28 @@ With this comes adding other members if you play with friends. The Owner of the 
 
 ## All tools that are necessary to set up a base:
 
-- Hatchet
+- Hatchet or Splitting Axe
+- Hammer
 - Handsaw
 - Pliers
-- 
-- 
-- 
+- Shovel or Pickaxe
+- Rope
+- Metal Wire
+- Nails
+- Planks
+- Wooden Logs
+- Sticks
+- Sheet Metal (only required if you want to fortify your wooden build to metal)
 
-## Building Kits
+## How does building work?
 
-To create building kits, please purchase a workbench and a BBP Blueprint Book. Now you can craft the kits through the workbench. For more information please check this Fandom Wiki created for [Building Recipes](https://basebuildingplus.fandom.com/wiki/Building_Recipes).
+Check out this [Vanilla Base Building Video](https://youtu.be/Ri1RHdEuTMI?t=64) that should help you properly understand how to set up a base. (**1:04-4:29**) Feel free to ask questions on our [Discord](https://discord.gg/reddayz).
+>Note: The video linked is not recorded on our server, some small details may be different
 
-## Cement
+## Codelocks
 
-You can use Cement Mixers to make Concrete Bricks. Please refer to this page on Locations for [Cement Mixers](https://github.com/FelixForesight2020/BaseBuildingPlus/wiki/Cement-Mixer-Locations-with-Pictures).
-## Codelock / Protection
+We have the well known Codelock mod to make locking down your base as easy as possible.
 
-We have the Codelock mod to make locking down your base as easy as possible.
+Codelocks are findable at Industrial Areas, Sheds or Airdrops.
 
-Codelocks are findable around the map and in airdrops, but can also be bought at Safezone, Black Market & Builder traders.
-
-Codelocks can be applied onto these items
-
-* All tier gates/doors
-* BBP Hatches (Roof and Floor)
-* Tents of any kind
+They can be combined to fully built gates or a deployed tent.
