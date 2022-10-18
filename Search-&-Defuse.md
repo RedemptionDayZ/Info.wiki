@@ -2,6 +2,8 @@
 
 Search and Defuse is a mod created exclusively for Redemption DayZ and takes an aspect well known in the FPS community and brings it to DayZ.
 
+>This page has been archived for Redemption 2.0 and may no longer be relevant to the current iteration of the server
+
 - [Search and Defuse](#search-and-defuse)
 	* [How It Works](#how-it-works)
 		+ [Active Bombs](#active-bombs)
