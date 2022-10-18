@@ -1,5 +1,7 @@
 Care Package, quite similar to the [Airdrop](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops), has set times and locations they will drop.
 
+>This page has been archived for Redemption 2.0 and may no longer be relevant to the current iteration of the server
+
 It drops around every 1hr and 20 minutes.
 
 There will be a notification **15 minutes** before it drops telling you the drop location.
