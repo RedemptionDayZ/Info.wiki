@@ -1,3 +1,5 @@
+>This page is outdated for Redemption 2.0 - Please check back soon
+
 On Redemption, heavy plate carriers are your best protection against bullets but aren't purchasable at any trader. The only way to obtain a Heavy Plate Carrier, is from in-game dynamic events such as Search & Defuse and Care Packages, craftable using Ballistic Plates and a standard plate carrier or full MVS Heavy Plate Carriers can be found in `Tier 4 loot areas` - [more info here](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns#loot-tier-map).
 
 For more details on what protection different armour gives you on Redemption, [please visit here.](https://github.com/RedemptionUK/RedemptionWiki/wiki/Character-Status#factoring-armour)
