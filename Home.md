@@ -34,3 +34,5 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Vehicles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Vehicles)
 - [Spraycans & Gun Camo](https://github.com/RedemptionUK/RedemptionWiki/wiki/Spraycans-&-Gun-Camos)
 - [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
+
+> Some pages may be outdated, check for the notice at the top.
