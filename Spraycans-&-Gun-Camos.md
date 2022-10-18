@@ -1,5 +1,7 @@
 ## Background
 
+>This page is outdated for Redemption 2.0 - Please check back soon
+
 Here on Redemption we have revived a legacy DayZ feature - spray painting.
 
 As our server has a few weapons not found within trader we moved towards spray painting as the primary way to apply a gun skin. This is useful for event only weapons or just trader guns you found from a body or world spawns. There is still a trader where you can buy / sell all of these if you wish to use that instead.
