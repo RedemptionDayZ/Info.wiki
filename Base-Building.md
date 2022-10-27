@@ -1,4 +1,4 @@
-This is a page for the mechanics around base building. To see base building rules please refer to [#server-rules](https://discord.com/channels/715233593475072080/715274744097800244/802608733191405650) in the Discord.
+This is a page for the mechanics around base building. To see base building rules please refer to [#server-rules](https://discord.com/channels/715233593475072080/1031015369634218004/1032082982820925462) in the Discord.
 
 On Redemption we use Vanilla building.
 
