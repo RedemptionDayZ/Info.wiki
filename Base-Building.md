@@ -9,7 +9,7 @@ To build your base, you must claim the land first. This can be done by using a *
 
 Try to place the **Flag Pole Kit** down in a location that outsiders cannot access easily.
 
-To finish completing the build of your territory, you will need to find a **Flag**. They can be found all across Chernarus at any tier.
+To finish completing the build of your territory, you will need to find a **Flag**. They can be found at schools and stores in any tier.
 
 
 To gain access to the land your Flag is on, you will need to Claim Ownership. You can do this by looking at the bottom of the pole and pressing `F`. 
