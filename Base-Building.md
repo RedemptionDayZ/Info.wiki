@@ -4,15 +4,17 @@ On Redemption we use Vanilla building.
 
 ## Claiming Land
 
-To build your base, you must claim the land first. This can be done through the **Territory Flag**. This can be made by combining 3 Small Sticks to a Rope.
+To build your base, you must claim the land first. This can be done by using a **Territory Flag Pole**. It can be crafted by combining 3 Small Sticks to a Rope.
+> Land claiming covers a 50 metre radius around the centre of the flagpole.
 
-Try to place the **Territory Flag Kit** down in a location that outsiders cannot access easily.
+Try to place the **Flag Pole Kit** down in a location that outsiders cannot access easily.
 
-Land claiming covers a 50 metre radius around the centre of the flagpole.
+To finish completing the build of your territory, you will need to find a **Flag**. They can be found all across Chernarus at any tier.
 
-To gain access to the land your Flag is on, you will need to Claim Ownership. You can do this by looking at the bottom of the stand where the pole comes out and pressing `F`. 
 
-With this comes adding other members if you play with friends. The Owner of the Flag will need to press F again to **Add Members**. once done, the new member will need to then also press F to **Accept Invite**. This has to be repeated per each player.
+To gain access to the land your Flag is on, you will need to Claim Ownership. You can do this by looking at the bottom of the pole and pressing `F`. 
+
+With this comes adding other members if you play with friends. The owner of the flag will need to press `F` again to **Add Members**. once done, the new member will need to then also press `F` to **Accept Invite**. This has to be repeated per player.
 
 ## Tools
 
