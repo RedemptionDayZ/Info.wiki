@@ -3,19 +3,22 @@
 - [Plastic Explosive](https://dayz.fandom.com/wiki/Plastic_Explosive)
 - [Improvised Explosive](https://dayz.fandom.com/wiki/Improvised_Explosive)
 
-- [Hacksaw](https://dayz-archive.fandom.com/wiki/Hacksaw)
-- [Mokia](https://imgur.com/9R4uzKW)
+- [Hacksaw](https://dayz-archive.fandom.com/wiki/Hacksaw) 20 minutes
+- [Mokia](https://imgur.com/9R4uzKW) 10 minutes
 
-Raid Tools can be found around Chernarus.
+### Spawning
+
+- Hacksaws found in industrial
+- Mokias found in Redemption Teddy Bears in towns/villages
+- Plastic explosive found in industrial
+- Remote detonators found in military
+
+### Details
 
 - Explosives are used for raiding gates
     - One plastic explosive for a wooden gate
     - Two plastic explosives / one IED for a metal gate
 - Hacksaw and Mokia are both used for raiding tents (Mokia raiding faster)
-
-## Codelock Raiding
-
-Codelocks can only be attached to tents (excluding locked gates) they can be raided using either a **Hacksaw** or a **Mokia**
 
 ## Raiding Rules
 
