@@ -9,6 +9,8 @@
 Raid Tools can be found around Chernarus.
 
 - Explosives are used for raiding gates
+    - One plastic explosive for a wooden gate
+    - Two plastic explosives / one IED for a metal gate
 - Hacksaw and Mokia are both used for raiding tents (Mokia raiding faster)
 
 ## Codelock Raiding
