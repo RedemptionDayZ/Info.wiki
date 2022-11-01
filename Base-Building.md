@@ -11,8 +11,9 @@ Try to place the **Flag Pole Kit** down in a location that outsiders cannot acce
 
 To finish completing the build of your territory, you will need to find a **Flag**. They can be found at schools and stores in any tier.
 
+Once you have attached your Flag, you will need to raise it. This can be done by simply looking at the pole and holding `F`.
 
-To gain access to the land your Flag is on, you will need to Claim Ownership. You can do this by looking at the bottom of the pole and pressing `F`. 
+To gain access to the territory, you will need to Claim Ownership. You can do this by looking at the bottom of the pole and pressing `F`. 
 
 With this comes adding other members if you play with friends. The owner of the flag will need to press `F` again to **Add Members**. once done, the new member will need to then also press `F` to **Accept Invite**. This has to be repeated per player.
 
