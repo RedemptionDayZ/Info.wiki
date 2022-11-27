@@ -12,7 +12,7 @@ Raiding tools can also be found in various dynamic events such as airdrops and c
 | ------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
 | Duct Tape                       | `Industrial` `Farm` `Town` `Village`                                               | For making bottle suppressors
 | Redemption SledgeHammer         | `Farm` `Village` `Industrial` `Town`                                               | Raiding Expansion Safes                                                               |
-| Redemption Hacksaw              | `Farm` `Industrial` `Industrial` `Town`                                            | Raiding Doors/Gates and Tents                                                               |
+| Redemption Hacksaw              | `Farm` `Industrial`                                            | Raiding Doors/Gates and Tents                                                               |
 | Redemption Lockpick             | `Classified`                                                                       | Raiding Cars                                                           |
 | Teddy Bear                      | `Tier 1` `Tier 2` `Tier 3` `Tier 4`                                                | Money making, collectables and keycards                                         |
 | Spark Plug                      | `Industrial` `Town` `Village`                                                      | Car part                                                               |
