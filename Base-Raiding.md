@@ -2,16 +2,18 @@
 
 - Redemption Hacksaw
 - Redemption Sledgehammer
+- Redemption Lockpick
 
 ### Spawning
 
 - Redemption Hacksaws found in industrial or events
 - Redemption Sledgehammers can be found in towns, industrial or events
-
+- Redemption Lockpicks spawn locations are classified
 ### Details
 
-- Redemption Sledgehammer is used for Expansion Safes
 - Redemption Hacksaw is used for both Doors/Gates and Locked Tents
+- Redemption Sledgehammer is used for Expansion Safes
+- Redemption Lockpick is used to raid locked Vehicles
 
 ## Raiding Rules
 
