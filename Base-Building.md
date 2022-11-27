@@ -4,7 +4,7 @@ On Redemption we use Expansion building.
 
 ## Claiming Land
 
-To build your base, you must claim the land first. This can be done by using a **Territory Flag Pole**. It can be crafted by combining 3 Small Sticks to a Rope.
+To build your base, you must claim the land first. This can be done by using a **Territory Flag Pole**. It can either be bought at a safezone or be crafted by combining 3 Small Sticks to a Rope.
 > Land claiming covers a 100 metre radius around the centre of the flagpole.
 
 Try to place the **Flag Pole Kit** down in a location that outsiders cannot access easily.
