@@ -43,8 +43,6 @@ They can be combined to fully built doors, gates or a deployed tent.
 
 ## Base Building Rules
 
-- Base Building [BB] -
-
 - All bases must have a support frame/structure
   - Nothing can be floating
   - Bases must be realistic and they must adhere to the laws of gravity
