@@ -1,5 +1,7 @@
 # Key Cards
 
+>Page is currently outdated.
+
 Key Cards can be found around the map and inside Redemption Teddies.
 
 Each card has it's own door and location, one time use.
