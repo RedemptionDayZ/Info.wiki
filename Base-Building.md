@@ -13,9 +13,9 @@ To gain access to the territory, you will need to Claim Ownership. You can do th
 
 Now, you will need to raise your flag. This can be done by simply looking at the pole and holding `F`.
 
-With this comes adding other members if you play with friends. The owner of the territory will need to press `F` again to **Add Members**. once done, you can choose which player you would like to invite to it.
+With this comes adding other members if you play with friends. The owner of the territory will need to press `B` to access the **Book Menu**. once done, go to your territory and choose which player you would like to invite to it.
 
-The player who was invited will now need to accept it. This can be done by pressing `B` to open the **Book Menu**. Go to Territory Invites and accept.
+The player who was invited will now need to accept it. This can be done by again, pressing `B` to open the **Book Menu**. Go to Territory Invites and accept.
 
 ## Tools
 
