@@ -1,34 +1,52 @@
 # Key Cards
 
->Page is currently outdated.
-
 Key Cards can be found around the map and inside Redemption Teddies.
 
-Each card has it's own door and location, one time use.
+Each card has it's own tier, shown in the display name.
 
-Locations can be found listed [here](#key-card-locations).
+# Locations
 
-Inside these Key Card Rooms are a loot crate, inside the crate there will be loot specific to the location it's in.
+### Tier 1
+- Zelenogorsk (Military)
+- Stary Sobor
+- Mogilevka
+- Gorka
+- Severograd
 
-An alarm will sound once you have swiped the card, it can be heard from a far distance.
+### Tier 2
+- Lopatino
+- Vybor
+- Grishino
+
+### Tier 3
+- VMC Hill
+  - Underground Bunker
+
+# Underground Bunker
+
+The Underground Bunker can be accessed from VMC Hill.
+
+Items you will need to access and work your way through the Bunker:
+
+- Punch Card
+- NVGs/Headstrap/Flashlight/Flare/Glowstick
+- Tier 3 Keycard
+
+
+Once you've found the bunker on the hill, go inside the room. Your surroundings will darken. You will need to activate your light source, as listed above.
+
+To get underground you will first need the Punch Card, which can be found in all tiers.
+
+Use the punch card by pressing `F` on the prompt close to the door to ``open``.
+
+Now, make your way through the bunker and find the Tier 3 Vault.
+
+Here you will need to swipe your Tier 3 Keycard on the scanner to the left of the vault door.
+
+An alarm will sound once you have swiped the card, it can be heard from all across the bunker so beware for other players.
 
 > **Warning**: The door will shut after a limited time, get in and get out fast.
 
-## Key Card Types
+# Items needed
 
-* [Military](#Military)
-* [Police](#Police)
-* [Industrial](#Industrial)
-
-### Industrial
-<img src="https://imgur.com/2Evp6uu.png" width="750x750" />
-
-### Military
-<img src="https://imgur.com/wpSIGVm.png" width="750x750" />
-
-### Police
-<img src="https://imgur.com/VXPJ749.png" width="750x750" />
-
-## Key Card Locations
-
->Information will be added post wipe
+>Pictures will be added soon
