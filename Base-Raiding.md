@@ -28,6 +28,6 @@
 - You may not lock/block other players (including base owners) out of the base you're raiding, mid or post raid
 - Under no circumstances are you allowed to log out in someone else's base during or after a raid
 - Raiding Times:
-  - Door Raiding - Redemption Sledgehammer - 15 mins	   
-  - Tent Raiding - Redemption Hacksaw - 15 mins 
+  - Safe Raiding - Redemption Sledgehammer - 15 mins	   
+  - Door & Tent Raiding - Redemption Hacksaw - 15 mins 
   - Vehicle Raiding - Redemption Lockpick - 25 mins (60% chance of success/50hp per try)
