@@ -1,19 +1,30 @@
 ## Raid Tools
 
-- Redemption Hacksaw
-- Redemption Sledgehammer
-- Redemption Lockpick
+- Raiding Hacksaw
+- Raiding Sledgehammer
+- Raiding Lockpick
+- Raiding Hatchet
+- Raiding Firefighteraxe
+- Homemade Breachingcharge
+- Heavy Breachingcharge
 
 ### Spawning
 
-- Redemption Hacksaws found in industrial or events
-- Redemption Sledgehammers can be found in towns, industrial or events
-- Redemption Lockpicks spawn locations are classified
+- Raiding Hacksaws found in industrial or events
+- Raiding Hatchets & Sledgehammers can be found in towns, industrial or events
+- Raiding Firefighteraxes can be found in firestations, towns, industrial or events
+- Raiding Lockpicks spawn locations are classified
+- Homemade & Heavy Breaching Charge components can be found across industrial, military or events
+
 ### Details
 
-- Redemption Hacksaw is used for both Doors/Gates and Locked Tents
-- Redemption Sledgehammer is used for Expansion Safes
-- Redemption Lockpick is used to raid locked Vehicles
+- Raiding Hacksaw is used for Locked Tents
+- Raiding Hatchet is used for tier 1 doors
+- Raiding Firefighteraxe is used for tier 1 & 2 doors
+- Raiding Sledgehammer is used for all tier doors
+- Raiding Lockpick is used to raid locked Vehicles
+- Homemade Breaching Charge is used for tier 1 & 2 doors
+- Heavy Breaching Charge is used for all tier doors
 
 ## Raiding Rules
 
@@ -28,6 +39,10 @@
 - You may not lock/block other players (including base owners) out of the base you're raiding, mid or post raid
 - Under no circumstances are you allowed to log out in someone else's base during or after a raid
 - Raiding Times:
-  - Safe Raiding - Redemption Sledgehammer - 15 mins	   
-  - Door & Tent Raiding - Redemption Hacksaw - 15 mins 
-  - Vehicle Raiding - Redemption Lockpick - 25 mins (60% chance of success/50hp per try)
+  - Tier 1 Door Raiding - 10 Mins - Raiding Hatchet, Raiding Firefighteraxe & Raiding Sledgehammer
+  - Tier 2 Door Raiding - 15 Mins - Raiding Firefighteraxe & Raiding Sledgehammer
+  - Tier 3 Door Raiding - 20 Mins - Raiding Sledgehammer
+  - Breaching Charge (C4) - 15 Mins - Tier 1 & 2 Doors only
+  - Heavy Breach Charge (C4) - 10 Mins - Tier 1, 2 & 3 Doors
+  - Codelock Raiding - Raiding Hacksaw - 15 Mins for Tent Codelocks
+  - Vehicle Raiding - Raiding Lockpick - 25 Mins (60% success rate/50% damage per attempt)
