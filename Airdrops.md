@@ -1,30 +1,12 @@
 ## Scheduled Airdrops
-Airdrops occur once every 50 minutes. Their contents are picked at complete random.
+Airdrops occur once every 40 minutes.
 
 The location will be announced that an aircraft has been dispatched to a picked location.
 
-Beware, Zombies will spawn around the airdrops destination.
-
 <img src="https://imgur.com/fucm4RG.png" width="1920" />
 
-- Industrial Airdrops
-- Military Airdrops
+Airdrops can contain either military loot or construction loot.
 
-### Industrial Airdrops 
+Military loot varies from scopes and bullets to higher tier guns and meds.
 
-Industrial Airdrops can drop, you guessed it, Industrial Items.
-
-- Base Building Supplies
-- Base Storage
-- Construction Items
-
-### Military Airdrops
-
-Military Airdrops can drop Loot found at Inland Militaries
-
-- Military Clothing
-- Military Armour
-  - Helmets, Vests, Masks
-- Misc Items
-- High Tiered Weapons
-- Weapon Attachments
+Construction loot will have items needed for setting up a base or upgrading it. They can also drop storage.
