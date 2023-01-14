@@ -1,21 +1,14 @@
 This is a page for the mechanics around base building. To see base building rules please refer to [#server-rules](https://discord.com/channels/715233593475072080/1031015369634218004/1032082982820925462) in the Discord.
 
-On Redemption we use Expansion building.
+On Redemption we use BaseBuildingPlus building.
 
 ## Claiming Land
 
 To build your base, you must claim the land first. This can be done by using a **Territory Flag Pole**. It can either be bought at a safezone or be crafted by combining 3 Small Sticks to a Rope.
-> Land claiming covers a 100 metre radius around the centre of the flagpole.
 
 Try to place the **Flag Pole Kit** down in a location that outsiders cannot access easily.
 
-To gain access to the territory, you will need to Claim Ownership. You can do this by looking at the bottom of the pole and pressing `F`, naming your territory and finally choosing your flag.
-
-Now, you will need to raise your flag. This can be done by simply looking at the pole and holding `F`.
-
-With this comes adding other members if you play with friends. The owner of the territory will need to press `B` to access the **Book Menu**. once done, go to your territory and choose which player you would like to invite to it.
-
-The player who was invited will now need to accept it. This can be done by again, pressing `B` to open the **Book Menu**. Go to Territory Invites and accept.
+Once placed, you and your group will have access. Be sure to have all players promoted to member or above otherwise they cannot use your territory.
 
 ## Tools
 
@@ -24,22 +17,27 @@ The player who was invited will now need to accept it. This can be done by again
 - Hatchet or Splitting Axe
 - Hammer
 - Handsaw
-- Pliers
-- Shovel or Pickaxe
+- Shovel
 - Nails
 - Planks
-- Lumber
-- Sticks
+- Logs
+- Workbench
+- Blueprint Book
 
 ## How does building work?
 
-Check out this [Expansion Base Building Video](https://youtu.be/AeClmGBnH5E?t=10) that should help you properly understand how to set up a base. Feel free to ask questions on our [Discord](https://discord.gg/reddayz).
+Check out this [BaseBuildingPlus Video](https://www.youtube.com/watch?v=eLuLyq70z4I&t=702s) that should help you properly understand how to set up a base. 
+
+Here is a link with all building recipes also! - https://basebuildingplus.fandom.com/wiki/Building_Recipes 
+
+
+Feel free to ask questions on our [Discord](https://discord.gg/reddayz).
 
 ## Codelocks
 
-Codelocks are findable at Industrial Areas, Sheds and Airdrops.
+Codelocks can either be purchased at a trader or are findable at Industrial Areas, Sheds and Airdrops.
 
-They can be combined to fully built doors, gates or a deployed tent.
+They can be combined to fully built doors, hatches or a deployed tent.
 
 ## Base Building Rules
 
@@ -48,10 +46,10 @@ They can be combined to fully built doors, gates or a deployed tent.
   - Bases must be realistic and they must adhere to the laws of gravity
 - No build zones (no building or base items here - These can and will be deleted without warning)
   - 600m from any of the coast (If bases above 600m are used to camp freshies repeatedly or become a nuisance they will be removed without warning)
-  - 500m around Lopatino Auto Trader
-  - 500m around Grishino Heli Trader
-  - 50m's of any ATM's
-  - Within 1000m of safezones (Green Mountain SZ and Altar SZ)/Black Market
+  - 500m around Vybor Auto trader
+  - 500m around Lopatino Heli trader
+  - 50m of any ATM's
+  - 1,000m from Green Mountain, Altar & Black Market traders
   - Event spawns, please confirm your location with staff if unsure
 - NO base building or blocking of main roads and bridges
 - NO stacking walls, tents or items 
