@@ -28,13 +28,9 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Key Cards](https://github.com/RedemptionUK/RedemptionWiki/wiki/Key-Cards)
 - [Heli Crash Sites](https://github.com/RedemptionUK/RedemptionWiki/wiki/Helicrash-Sites)
 
-### Heavy Plate Carriers
-- [Heavy Plate Carriers](https://github.com/RedemptionUK/RedemptionWiki/wiki/Heave-Plate-Carriers)
-
 ### Other
 - [Health Items](https://github.com/RedemptionUK/RedemptionWiki/wiki/Health-Items)
 - [Vehicles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Vehicles)
-- [Spraycans & Gun Camo](https://github.com/RedemptionUK/RedemptionWiki/wiki/Spraycans-&-Gun-Camos)
 - [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
 
 > Some pages may be outdated, check for the notice at the top.
