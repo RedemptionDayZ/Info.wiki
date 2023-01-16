@@ -2,20 +2,16 @@
 
 Search and Defuse is a mod created exclusively for Redemption DayZ and takes an aspect well known in the FPS community and brings it to DayZ.
 
->This page has been archived for Redemption 2.0 and may no longer be relevant to the current iteration of the server
-
 - [Search and Defuse](#search-and-defuse)
 	* [How It Works](#how-it-works)
 		+ [Active Bombs](#active-bombs)
 		+ [Defusing](#defusing)
 			- [Defuser Jam](#defuser-jam)
-	* [Locations](#locations)
-	* [Loot](#loot)
 
 ## How It Works
 Every x minutes there will be a notifcation on screen that shows you that in **20 minutes** the bombs will be at a random location across the map.  
 
-Once the bomb is active there will be 5 Bomb Defusers that spawn in random loot locations in the immediate area. 
+Once the bomb is active there will be 3 Bomb Defusers that spawn in random loot locations in the immediate area. 
 These could spawn inside any of the loot spots so you will need to keep your eye open for them. 
 
 ***
@@ -88,25 +84,6 @@ If you are unable to unjam the defuser and the timer runs out everyone with in a
 
 ***
 
-## Locations
-
-The bomb can spawn anywhere in these locations, it's also possible for a bomb to spawn inside of a building so be prepared to look for the bomb, as it may not be immediately obvious where the bomb is located.  
-
-Here is a list of possible locations:
-- NWAF (HQ Compound)
-- NWAF (Construction)
-- NEAF
-- Lopatino
-- Grishino
-- VMC
-- Kabanino
-- Stary Sobor
-- Gorka
-- Zelenogorsk
-- Mogilevka
-- Opava Military
-
-***
 
 ## Loot
 You'll have to go and find out for yourself. However you can expect that with the higher risk comes a higher reward. Each one is definitely worth a visit.
