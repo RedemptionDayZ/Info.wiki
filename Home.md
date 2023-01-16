@@ -25,6 +25,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Airdrops](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops)
 - [Bank Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/Bank-Robbery)
 - [ATM Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/ATM-Robbery)
+- [Search & Defuse](https://github.com/RedemptionUK/RedemptionWiki/wiki/Search-&-Defuse)
 - [Key Cards](https://github.com/RedemptionUK/RedemptionWiki/wiki/Key-Cards)
 - [Heli Crash Sites](https://github.com/RedemptionUK/RedemptionWiki/wiki/Helicrash-Sites)
 
