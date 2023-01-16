@@ -30,7 +30,8 @@ This wiki was created to help new and experienced DayZ players understand the ec
 ### Other
 - [Sleeping Bags](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sleeping-Bags)
 - [Health Items](https://github.com/RedemptionUK/RedemptionWiki/wiki/Health-Items)
-- [Vehicles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Vehicles)
+- [Loot Chests](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Chests)
 - [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
+- [Vehicles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Vehicles)
 
 > Some pages may be outdated, check for the notice at the top.
