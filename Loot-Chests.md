@@ -8,7 +8,7 @@ These loot crates can have a wealth of loot, depending where it is located. Crat
 | :-: | :-: | :-: | :-: |
 | Industrial Crate<br><br>_Can be opened with a lockpick_ | Coastal Industrial | Mixture of tools & basebuilding supplies  | ![Industrial Loot Crate](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Industrial%20Chest.png)|
 | Tier 2 Crate<br><br>_Can be brown, green, grey, olive or tan in colour_ | Tier 1, 2 Military Areas | Weapons, optics and suppressors | ![Tier 2 Loot Crate](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Tier%202%20Chest.png) |
-| Tier 3 Crate | Tier 3 Military Areas such as NWAF, NEAF and VMC | Higher tier weapons, optics, suppressors, raiding & gems | ![Tier 3 Loot Crate](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Tier%203%20Chest.png) |
+| Tier 3 Crate | Tier 3 Military Areas such as NWAF, NEAF and VMC | Higher tier weapons, optics, suppressors & raiding | ![Tier 3 Loot Crate](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Tier%203%20Chest.png) |
 | Tier 4 Crate | Tisy Military and Tri Kresta | Higher tier weapons, optics, suppressors, raiding & gems | ![Tier 4 Loot Crate](https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Tier%204%20Chest.png) |
    
 ## Keys
