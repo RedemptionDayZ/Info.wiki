@@ -28,6 +28,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Heli Crash Sites](https://github.com/RedemptionUK/RedemptionWiki/wiki/Helicrash-Sites)
 
 ### Other
+- [Sleeping Bags](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sleeping-Bags)
 - [Health Items](https://github.com/RedemptionUK/RedemptionWiki/wiki/Health-Items)
 - [Vehicles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Vehicles)
 - [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
