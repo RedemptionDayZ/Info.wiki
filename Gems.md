@@ -29,7 +29,7 @@ The Blood Gem is the second rarest Gem on Redemption, red & green in colour, Sol
 <img src="https://imgur.com/3VaqNlE.png" width="200x200" />
 
 ### Night Gem
-The Night Gem is the rarest Gem on Redemption, named after it's fascinating ability to reflect the night sky... Sold for 200k.g
+The Night Gem is the rarest Gem on Redemption, named after it's fascinating ability to reflect the night sky... Sold for 200k.
 
 <img src="https://imgur.com/UeqlBVN.png" width="200x200" />
 
