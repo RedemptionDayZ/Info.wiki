@@ -23,7 +23,7 @@ press `F` to hello wow omg!
 
 <img src="https://imgur.com/vLeq6iz.png" width="250x250"/>
 
-<img src="https://imgur.com/a/n8uJduI.png" width="100x100"/>
+<img src="https://imgur.com/a/n8uJdui" width="100x100"/>
 
 <img src="https://imgur.com/vLeq6iz.png" width="50x50"/>
 
