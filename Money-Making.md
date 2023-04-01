@@ -59,6 +59,7 @@ Keep your eyes peeled in Tier 4 Military loot areas for high value items, such a
 * .308 Suppressor
 * Standardised Suppressor
 * Normalized Suppressor
+* Heavy Plate Carriers
 
 ### Miscellaneous Tips
 * The rifle bag has 140 slots and can attach a rifle on the side
