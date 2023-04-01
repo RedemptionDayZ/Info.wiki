@@ -63,7 +63,6 @@ Keep your eyes peeled in Tier 4 Military loot areas for high value items, such a
 
 ### Miscellaneous Tips
 * The rifle bag has 140 slots and can attach a rifle on the side
-* The MVS rucksack has 120 slots and can attach a rifle on the side
 * Bullpup is smaller than AWM / CS5, save inventory space and sell for more
 * Suppressors sell for a decent amount considering their size
 * Consider taking optics and other attachments to fill up your inventory
