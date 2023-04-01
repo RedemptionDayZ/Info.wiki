@@ -9,7 +9,7 @@ Search and Defuse is a mod created exclusively for Redemption DayZ and takes an 
 			- [Defuser Jam](#defuser-jam)
 
 ## How It Works
-Every x minutes there will be a notifcation on screen that shows you that in **20 minutes** the bombs will be at a random location across the map.  
+Every x minutes there will be a notifcation on screen that shows you that in **10 minutes** the bombs will be at a random location across the map.  
 
 Once the bomb is active there will be 3 Bomb Defusers that spawn in random loot locations in the immediate area. 
 These could spawn inside any of the loot spots so you will need to keep your eye open for them. 
