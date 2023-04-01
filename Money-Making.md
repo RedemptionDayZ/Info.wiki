@@ -16,7 +16,6 @@ You get that plus any gear from killing a player so this is usually most peoples
 * [Hunting](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#hunting)
 * [Teddy Bears](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#Teddy-Bears)
 * [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#Gems)
-* [Gold Guns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-Making/_edit#gold-guns)
 * [ATM Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-making#ATM-Robbery)
 * [Bank Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/Bank-Robbery)
 
@@ -216,18 +215,6 @@ Gems can be found either inside a Redemption Teddy Bear or through our [Dynamic 
 
 For full details on Gems please visit our [Gem](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems) section on the wiki!
 
-## Gold Guns
-
-
-Golden Guns are skinned varients of common guns found around the map that can be sold for a high price at the Cartel Trader. The weapons have a low chance to spawn in the gold varient so always be on the look out for them! 
-
-| Picture of GUn | GUN Type (in order of sell price) | 
-|:---:|:---:|
-| <img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Gold%20Deagle.png" width="200x200" /> | Deagle | 
-| <img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Gold%20MBR.png" width="200x200" /> | MBR | 
-| <img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Gold%20AK-M.png" width="200x200" /> | AK-M | 
-| <img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Gold%20M4.png" width="200x200" />| M4-A1 | 
-| <img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Gold%20MPT.png" width="200x200" />| MPT-76 Mod |
 
 ## ATM Robbery
 Perhaps one of the best ways to make money is by robbing ATMs across the map. ATMs spawn dynamically. 
