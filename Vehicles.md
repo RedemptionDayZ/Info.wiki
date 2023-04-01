@@ -20,3 +20,4 @@
 | Kawasaki Mule | 2 | 350<br><br>_1 barrel, 1 sea chest and Weapon Slot_ |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Mule.png" width="300x400" />|
 | Olga 24<br><br>_Available in White, Wine & Black_ | 4 | 400 |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/olga.png" width="300x400" />|
 | BMW 525I E34<br><br>_Available in Grey, Black, Red, Purple & Beater_ | 4 | 450<br><br>_Wooden crate & jerry can_ |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/bmw.png" width="300x400" />|
+| Land Rover Defender 110<br><br>_Available in Green, UN, Red, & Yellow_ | 4 | 600<br><br>_Wooden crate, barrels, sea chest & jerry can_ |<img src="https://imgur.com/MFwhpzr.png" width="300x400" />|
