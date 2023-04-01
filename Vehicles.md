@@ -8,6 +8,13 @@
 | Bell429 | 6 | 600<br><br> |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Bell429.png" width="300x400" />|
 | Blackhawk | 12 | 800<br><br>|<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Blackhawk.png" width="300x400" />|
 | EC135 | 12 | 800<br><br> |<img src="https://imgur.com/AwPcquk.png" width="300x400" />|
+| BO-105M | 6 | 600<br><br> |<img src="https://imgur.com/PcwbB6x.png" width="300x400" />|
+| R22 | 2 | 0 Unless Flight Case is purchased<br><br> |<img src="https://imgur.com/ZHuhabJ.png" width="300x400" />|
+| Little Bird | 4 | 300<br><br> |<img src="https://imgur.com/ngBEpYm.png" width="300x400" />|
+| KA-26 | 6 | 800<br><br> |<img src="https://imgur.com/i7CfsW3.png" width="300x400" />|
+| Mi2 | 5 | 800<br><br> |<img src="https://imgur.com/xRR2gyU.png" width="300x400" />|
+| CH47| 10 | 1000<br><br> |<img src="https://imgur.com/mTaop1C.png" width="300x400" />|
+| CH53e| 10 | 1000<br><br> |<img src="https://imgur.com/5DFyN6l.png" width="300x400" />|
 
 ## Road Vehicles
 
