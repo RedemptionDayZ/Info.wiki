@@ -19,6 +19,7 @@ Each card has it's own tier, shown in the display name.
 - Grishino
 
 ### Tier 3
+- Severograd Quarry
 - VMC Hill
   - Underground Bunker
 
