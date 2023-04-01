@@ -20,7 +20,7 @@
 | [Adrenaline Stim](#adrenaline-stim)  | Gives roughly 6x player HP regen | Player cannot go uncon with effect active (lasts 2 mins) |   1  |        1.5        | Medical T3      |
 | [IFAK](#ifak)             | Gives 10 HP                      | Does not heal player over 50 HP                          |   2  |         10        | SZ              |
 | [AI-2](#ai-2)            | Gives 30 HP                      | Does not heal player over 40 HP                          |   1  |         15        | BM              |
-| [Medkit](#medkit)           | Gives 50 HP                      | Does not heal player over 75 HP                          |   1  |         25        | 
+| [Medkit](#medkit)           | Gives 50 HP                      | Does not heal player over 75 HP                          |   1  |         25        | Medical T3 
 
 
 # Trauma Dressing
