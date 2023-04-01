@@ -10,9 +10,9 @@ Raiding tools can also be found in various dynamic events such as airdrops and c
 
 | Item                            | Locations                                                                          | Use                                                                 |
 | ------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
-| Duct Tape                       | `Industrial` `Farm` `Town` `Village`                                               | For making bottle suppressors
-| Redemption SledgeHammer         | `Farm` `Village` `Industrial` `Town`                                               | Raiding Expansion Safes                                                               |
-| Redemption Hacksaw              | `Farm` `Industrial`                                            | Raiding Doors/Gates and Tents                                                               |
+| Duct Tape                       | `Industrial` `Farm` `Town` `Village`                                               | For making Bottle Suppressors & Drug Bricks
+| Redemption SledgeHammer         | `Farm` `Village` `Industrial` `Town`                                               | Raiding Tier 1, Tier 2 & Tier 3 Doors & Gates                                                              |
+| Redemption Hacksaw              | `Farm` `Industrial`                                            | Raiding Tents                                                             |
 | Redemption Lockpick             | `Classified`                                                                       | Raiding Cars                                                           |
 | Teddy Bear                      | `Tier 1` `Tier 2` `Tier 3` `Tier 4`                                                | Money making, collectables and keycards                                         |
 | Spark Plug                      | `Industrial` `Town` `Village`                                                      | Car part                                                               |
