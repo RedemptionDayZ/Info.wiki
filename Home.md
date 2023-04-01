@@ -34,7 +34,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
 - [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems)
 - [Vehicles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Vehicles)
-- [Keycard Safes](https://github.com/RedemptionUK/RedemptionWiki/wiki/Vehicles)
+- [Keycard Safes](https://github.com/RedemptionUK/RedemptionWiki/wiki/Keycard-Safes)
 - [Heavy Plate Carriers](https://github.com/RedemptionUK/RedemptionWiki/wiki/Heavy-Plate-Carriers)
 - [Money Making](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-Making)
 
