@@ -48,9 +48,10 @@ They can be combined to fully built doors, hatches or a deployed tent.
   - 600m from any of the coast (If bases above 600m are used to camp freshies repeatedly or become a nuisance they will be removed without warning)
   - 500m around Vybor Auto trader
   - 500m around Lopatino Heli trader
+  - 500m around All Builder traders
   - 500m around Lipova Bank
   - 50m of any ATM's
-  - 1,000m from Green Mountain, Altar & Black Market traders
+  - 1,000m from Pulk, Altar & Black Market traders
   - Event spawns, please confirm your location with staff if unsure
 - NO base building or blocking of main roads and bridges
 - NO stacking walls, tents or items 
