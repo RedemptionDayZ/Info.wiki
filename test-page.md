@@ -19,7 +19,7 @@ press `F` to hello wow omg!
 
 [hello wow omg (but i'm a link!)](https://discord.com/channels/@me/999371642633465908/1087097110140297226)
 
-<img src="https://imgur.com/vLeq6iz.png" width="500x500"/>
+<img src="https://imgur.com/vLeq6iz.png" width="100x100"/>
 
 <img src="https://imgur.com/vLeq6iz.png" width="250x250"/>
 
