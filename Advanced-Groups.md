@@ -2,15 +2,11 @@
 
 Advanced group is an up and coming party mod that offers so much more control and features to you and your clan. 
 
->This page has been archived for Redemption 2.0 and may no longer be relevant to the current iteration of the server
 
 This page will aim to help explain these features.
 
 With this mod comes the ability to see party members, and map markers on the compass, group banking, active event markers, split your squad into groups, in group rankings and UI customisation.
 
-Also you can press `b` to be able to toggle the GPS  (however it is strongly recommended you turn this off as it has a huge performance hit)
-
-`GPS now be disabled`
 
 - [Advanced Group](#advanced-group)
   * [Main Map](#main-map)
