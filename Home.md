@@ -35,5 +35,6 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems)
 - [Vehicles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Vehicles)
 - [Keycard Safes](https://github.com/RedemptionUK/RedemptionWiki/wiki/Vehicles)
+- [Heavy Plate Carriers]https://github.com/RedemptionUK/RedemptionWiki/wiki/Heavy-Plate-Carriers
 
 > Some pages may be outdated, check for the notice at the top.
