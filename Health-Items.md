@@ -20,8 +20,7 @@
 | [Adrenaline Stim](#adrenaline-stim)  | Gives roughly 6x player HP regen | Player cannot go uncon with effect active (lasts 2 mins) |   1  |        1.5        | Medical T3      |
 | [IFAK](#ifak)             | Gives 10 HP                      | Does not heal player over 50 HP                          |   2  |         10        | SZ              |
 | [AI-2](#ai-2)            | Gives 30 HP                      | Does not heal player over 40 HP                          |   1  |         15        | BM              |
-| [Medkit](#medkit)           | Gives 50 HP                      | Does not heal player over 75 HP                          |   1  |         25        | Medical T3      |
-| [First Aid Case](#first-aid-case)   | Gives 75 HP                      | None                                                     |   1  |         45        | Med Loot Crates |
+| [Medkit](#medkit)           | Gives 50 HP                      | Does not heal player over 75 HP                          |   1  |         25        | 
 
 
 # Trauma Dressing
@@ -136,19 +135,4 @@ Can be bought in Black Market trader for 15,000 Rubles or found within medical l
 
 Can be found within medical locations in [Tiers 3](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns#loot-tier-map).
 
-# First Aid Case
-
-> Game Description: "The First Aid Case holds all the essentials needed to heal a player. Takes 45 seconds to apply and gives the player 75 HP."
-
-![medcase](https://user-images.githubusercontent.com/61466338/162601862-c1b58f56-39b3-4379-9b04-ee7fdc9b14ad.png)
-
-## Details
-
-- Single use
-- 45 seconds to apply
-- Gives 75 HP
-
-## Acquisition
-
-This rare health item can be found only within medical [loot crates](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Chests)
 
