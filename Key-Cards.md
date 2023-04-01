@@ -50,4 +50,9 @@ An alarm will sound once you have swiped the card, it can be heard from all acro
 
 # Items needed
 
->Pictures will be added soon
+<img src="https://imgur.com/MrYrpRE.png" width="250x250"/>
+
+<img src="https://imgur.com/YameJkV.png" width="250x250"/>
+
+<img src="https://imgur.com/VBcNaiD.png" width="250x250"/>
+
