@@ -1,8 +1,7 @@
 This page will attempt to help you understand how best to start making money. This includes looting (what items to look out for), weed farming and other profitable endeavours.
 
->This page has been archived for Redemption 2.0 and may no longer be relevant to the current iteration of the server
 
-It is also important to understand that a player ATM holds a maximum of 500,000.
+It is also important to understand that a player ATM holds a maximum of 300,000.
 
 If you have a full ATM it's wise to think about finding a safe place to bury it or store it, like your base. However other players can find hidden stashes and dig them up.
 
@@ -46,26 +45,25 @@ The best loot spawns within Tier 4 Military loot areas. You can find these all f
 
 Keep your eyes peeled in Tier 4 Military loot areas for high value items, such as:
 * PKM
-* Suspicious Blue Candy
-* MG-42
 * M60E4
 * M240
-* MK48
 * M249
-* AWM_S
-* VSV-338
 * Bullpup
 * AWM
-* MSR
-* Legion Suppressor
-* Hybrid Suppressor
+* SRSA2
+* M24A3
+* ACR17S
+* MPT
+* MK14 EBR
+* Mcmillan CS5
+* .308 Suppressor
 * Standardised Suppressor
 * Normalized Suppressor
 
 ### Miscellaneous Tips
 * The rifle bag has 140 slots and can attach a rifle on the side
 * The MVS rucksack has 120 slots and can attach a rifle on the side
-* Bullpup is smaller than AWM / MSR, save inventory space and sell for more
+* Bullpup is smaller than AWM / CS5, save inventory space and sell for more
 * Suppressors sell for a decent amount considering their size
 * Consider taking optics and other attachments to fill up your inventory
 * You can also put attachments on the guns in your inventory to save space
@@ -132,15 +130,16 @@ Each pack of seeds contains 9 seeds. Where they spawn can be found [here](https:
 3. Unpack your seeds (hold in hand and unpack)
 4. Plant a seed in each tile
 5. Water plant (hold water container in your hand and look at tile)
-6. Wait 1 hour for your plant to grow
+6. Wait for your plant to grow
 7. If there is a prompt "Harvest" then you are good to harvest your plant
-8. 2 buds of weed (4 if you used a fertiliser) should be placed on the floor
+8. Weed plants should drop on the floor
+9. Take them and place them on a Dry Post then press `F` to leave to try **(Dry Post Kit buyable from BM, SZ and Drug Trader) (Needed for Weed Only)**
+10. Take the buds from the Dry Post and then put them into empty 1oz bags **(Buyable from BM, SZ and Drug Trader) (Needed for Weed Only)**
 
 ### Packing and selling
 
-Drugs can be sold at the Black Market and Cartel Traders for varying prices depending on the rarity of the strain, type and trader (see seeds section).
+Drugs can be sold at the Black Market and Drug Traders for varying prices depending on the rarity of the strain, type and trader (see seeds section).
 
-> To get current prices for selling weed, please use the [#trader-prices bot on our Discord](https://discord.com/channels/715233593475072080/834473150368186369)
 
 Drugs can only be sold as either bags or bricks:
 **Bag:** combine two buds to get a bag
@@ -164,9 +163,8 @@ Sell prices are set out so that you get a slight profit if you sell a brick rath
 
 Although you won't pull in the same profits compared to the above this is still a way to get some extra cash.
 
-Wild animals roam around the map, kill them and skin them to sell their pelts at Novy and Pulk Safezones or the hunting trader for extra cash (no safezone at the hunting trader).
+Wild animals roam around the map, kill them and skin them to sell their pelts the hunting trader for extra cash (no safezone at the hunting trader).
 
-> To get current prices for pelts, please use the [#trader-prices bot on our Discord](https://discord.com/channels/715233593475072080/834473150368186369)
 
 | Pelts Available |
 |:---:|
@@ -190,7 +188,6 @@ Each teddy bear can sold at a Safezone or Black Market but it's always better to
 
 It is worth noting that these can sell for more at Black Market.
 
-> To get current prices for teddy bears, please use the [#trader-prices bot on our Discord](https://discord.com/channels/715233593475072080/834473150368186369)
 
 | Teddy Bears Available |
 |:---:|
