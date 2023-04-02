@@ -18,7 +18,6 @@ These could spawn inside any of the loot spots so you will need to keep your eye
 
 ### Active Bombs
 With the bomb active, your objective is to defuse the bomb whilst watching out for other players wanting to come and stop you and take the loot for themselves. 
-Bombs will spawn in the locations listed below in the [Locations](#locations) section.  
 
 Bombs have both an audio and visual indicator on them and it's important to pay attention to them. 
 On the bomb you will see a countdown timer, this is how long is left until the bomb is defused.  
