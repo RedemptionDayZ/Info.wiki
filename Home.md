@@ -37,6 +37,8 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Keycard Safes](https://github.com/RedemptionUK/RedemptionWiki/wiki/Keycard-Safes)
 - [Heavy Plate Carriers](https://github.com/RedemptionUK/RedemptionWiki/wiki/Heavy-Plate-Carriers)
 - [Money Making](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-Making)
-
+- [Sellables](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sellables)
+- [Toxic Zones](https://github.com/RedemptionUK/RedemptionWiki/wiki/Toxic-Zones)
+- [Mystery Box](https://github.com/RedemptionUK/RedemptionWiki/wiki/Mystery-Box)
 
 > Some pages may be outdated, check for the notice at the top.
