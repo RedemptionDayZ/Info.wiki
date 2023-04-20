@@ -8,6 +8,10 @@ It will cost 50k to open.
 
 There will only be 1 mystery box on the map, it has multiple spawn locations and will move around as it is opened and fails.
 
+Look out for the blue light beam in the sky to find it! 
+
+<img src="https://imgur.com/r9Slyw4.png" width="500x500"/>
+
 
 The locations are as follows - Grishino Military, Opava Military, Lipova Bank, NWAF, NEAF, Stary Military, VMC, Zelenogorsk and Black Market.
 
