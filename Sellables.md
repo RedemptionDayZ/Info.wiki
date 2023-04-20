@@ -15,6 +15,10 @@ The above items can be sold at **Safezones** for a smaller amount and **Black Ma
 <img src="https://imgur.com/qqtnYhv.png" width="350x350"/>
 
 
-Redemption Bear Colours
+## Redemption Bear Colours
 
 <img src="https://imgur.com/aMfMTSy.png" width="500x500"/>
+
+## Karambits 
+
+<img src="https://imgur.com/vyBCMiD.png" width="750x750"/>
