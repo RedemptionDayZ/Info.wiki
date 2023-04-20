@@ -11,3 +11,7 @@ They are located at **Tisy**, **Tri Kresta** & **Rify**
 - A Gas Mask Filter
 
 <img src="https://imgur.com/FaUis2d.png" width="250x250"/>
+
+## Map Marker
+
+<img src="https://imgur.com/OaBDqCv.png" width="250x250"/>
