@@ -22,3 +22,9 @@ The above items can be sold at **Safezones** for a smaller amount and **Black Ma
 ## Karambits 
 
 <img src="https://imgur.com/vyBCMiD.png" width="750x750"/>
+
+## Gems
+
+**Please see our [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems) page for more info**
+
+<img src="https://imgur.com/uif2d0V.png" width="500x500"/>
