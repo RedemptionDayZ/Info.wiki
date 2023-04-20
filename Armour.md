@@ -1,6 +1,8 @@
 
 On Redemption, heavy plate carriers are your best protection against bullets but aren't purchasable at any trader. The only way to obtain a Heavy Plate Carrier, is from in-game dynamic events such as Search & Defuse, Heli Crashes and KOTH. Heavy Plate Carriers can be found in `Tier 4 loot areas` - [more info here](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns#loot-tier-map).
 
+<img src="https://imgur.com/C9zmkF0.png" width="250x250"/>
+
 <img src="https://imgur.com/JE2BKbs.png" width="250x250"/>
 
 <img src="https://imgur.com/4lJHcLL.png" width="250x250"/>
