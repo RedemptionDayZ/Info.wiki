@@ -9,7 +9,7 @@ The Tier 2 Tactical Vest is the middle tier of armour on Redemption, they are lo
 
 
 <img src="https://imgur.com/a30ZsPt.png" width="250x250"/>
-<img src="https://imgur.com/q92jvNJ.png" width="250x250"/>
+<img src="https://imgur.com/ypcC5rq.png" width="250x250"/>
 
 
 
