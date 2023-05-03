@@ -2,7 +2,7 @@
 
 Toxic zones are marked on the map in yellow, they are your best chance of the highest tier loot on the server, such as Suppressors, Heavy Vests and even High Tiers!
 
-They are located at **Tisy**, **Tri Kresta** & **Rify**
+They are located at **Tisy** & **Tri Kresta** 
 
 ### Items Needed to enter
 
