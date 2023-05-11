@@ -1,12 +1,7 @@
 ## Raid Tools
 
-- Raiding Hacksaw
-- Raiding Sledgehammer
-- Raiding Lockpick
-- Raiding Hatchet
-- Raiding Firefighteraxe
-- Homemade Breachingcharge
-- Heavy Breachingcharge
+<img src="https://imgur.com/tleape5.png" width="750x750"/>
+
 
 ### Spawning
 
