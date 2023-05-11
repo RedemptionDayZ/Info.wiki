@@ -11,20 +11,10 @@ On Redemption we have multiple sellable items, they are lootable around the map.
 
 The above items can be sold at **Safezones** for a smaller amount and **Black Market** for the best price! 
 
-<img src="https://imgur.com/XNQLE6Y.png" width="350x350"/>
-<img src="https://imgur.com/qqtnYhv.png" width="350x350"/>
+<img src="https://imgur.com/3khfG8i.png" width="750x750"/>
 
 
-## Redemption Bear Colours
-
-<img src="https://imgur.com/aMfMTSy.png" width="500x500"/>
-
-## Karambits 
-
-<img src="https://imgur.com/vyBCMiD.png" width="750x750"/>
-
-## Gems
 
 **Please see our [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems) page for more info**
 
-<img src="https://imgur.com/uif2d0V.png" width="500x500"/>
+
