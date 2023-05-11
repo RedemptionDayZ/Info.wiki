@@ -8,18 +8,18 @@ Each card has it's own tier, shown in the display name.
 
 ### Tier 1
 - Zelenogorsk (Military)
-- Stary Sobor
-- Mogilevka
+- Stary Sobor (Military)
+- Mogilevka (Military)
 - Gorka
-- Severograd
+- NEAF 
 
 ### Tier 2
-- Lopatino
-- Vybor
-- Grishino
+- NWAF (Next to ATC)
+- VMC
+- Grishino (Barn)
 
 ### Tier 3
-- Severograd Quarry
+- Tisy 
 - VMC Hill
   - Underground Bunker
 
