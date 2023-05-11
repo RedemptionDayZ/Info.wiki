@@ -4,6 +4,9 @@ Key Cards can be found around the map and inside Redemption Teddies.
 
 Each card has it's own tier, shown in the display name.
 
+<img src="https://imgur.com/yrpiHPS.png" width="500x500"/>
+
+
 # Locations
 
 ### Tier 1
