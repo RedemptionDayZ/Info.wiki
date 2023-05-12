@@ -2,7 +2,9 @@
 
 - [AK 5C](#ak-5c)
 - [AK-ALFA](#ak-alfa)
+- [Bullpup](#bullpup)
 - [DDM4V5](#ddm4v5)
+- [G3A3](#g3a3)
 
 # AK 5C
 
@@ -100,3 +102,23 @@
 | Cherry Blossom | Howl |
 |---|---|
 | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/Textures/ddm4v5-cherryblossom.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/Textures/ddm4v5-howl.png"/> |
+
+# G3A3
+
+> The Heckler & Koch G3 (Gewehr 3) is a .308Win, select-fire battle rifle developed in the 1950s by the German armament manufacturer Heckler & Koch (H&K) in collaboration with the Spanish state-owned design and development agency CETME (Centro de Estudios Técnicos de Materiales Especiales).
+
+| <img align="justify" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/g3a3-default.png"/>  |  <img align="justify" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/g3a3-attachments.png"/> |
+|---|---|
+
+
+| **Calibre**| **Muzzle Velocity** | **Rate of Fire** | **Fire Modes** | **Optics**| **Magazines**| **Suppressors**| **Attachments**|
+|-----------|-----------------|--------------|------------|--------|-------------------|--------------------------|------|
+| .308Win | 770m/s          | 600RPM       | Full, Semi | None   | FAL | AAC .308, Improvised | Ghillie Wrap |
+
+| Default | Angled Grip | Vertical Grip | Shift Grip |
+| --- |--- | ---|---|
+| <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img  src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/>
+
+<p>
+<img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/g3a3-ballistic.png"/>
+</p>
