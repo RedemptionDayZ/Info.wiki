@@ -41,7 +41,7 @@
 
 | **Calibre**| **Muzzle Velocity** | **Rate of Fire** | **Fire Modes** | **Optics**| **Magazines**| **Suppressors**| **Attachments**|
 |-----------|-----------------|--------------|------------|--------|-------------------|--------------------------|--------------------------------------|
-| 5.56x45mm | 850m/s          | 600RPM       | Full, Semi | NATO   | 5.56 Standardised | Standardised, Improvised | Grips, Universal Light, Ghillie Wrap |
+| 5.56x45mm | 765m/s          | 900RPM       | Full, Semi | NATO   | 5.56 Standardised | Standardised, Improvised | Grips, M4 Buttstocks, Universal Light, Ghillie Wrap |
 
 | No Grip | Angled Grip | Vertical Grip | Shift Grip |
 | --- |--- | ---|---|
@@ -49,7 +49,7 @@
 
 
 <p>
-<img img align="left" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-ballistic.png"/>
+<img img align="left" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ddm4v5-ballistic.png"/>
 </p>
 
 
