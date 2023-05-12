@@ -21,7 +21,7 @@
 
 
 <p>
-<img img align="left" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-ballistic.png" width="1128" height="167"/>
+<img img align="left" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-ballistic.png"/>
 </p>
 
 
