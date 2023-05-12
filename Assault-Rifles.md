@@ -47,7 +47,7 @@
 
 | White 
 |---|
-| <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/Textures/akalfa-white.png" width="707" height="170"/> |
+| <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/Textures/akalfa-white.png" width="530" height="128"/> |
 
 # DDM4V5
 
