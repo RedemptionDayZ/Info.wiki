@@ -48,11 +48,12 @@
 | --- |--- | ---|---|
 | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-recoil-default.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-recoil-angled.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-recoil-vertical.png"/> | <img  src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-recoil-shift.png"/>
 
-
 <p>
-<img img align="left" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ddm4v5-ballistic.png"/>
+<img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ddm4v5-ballistic.png"/>
 </p>
 
+## Variants
 
-
-
+| Cherry Blossom | Howl |
+|---|---|
+| <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/Textures/ddm4v5-cherryblossom.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/Textures/ddm4v5-howl.png"/> |
