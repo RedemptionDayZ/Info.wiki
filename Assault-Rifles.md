@@ -10,6 +10,7 @@
 - [Mk18](#mk18)
 - [Vektor R4](#vektor-r4)
 - [DSA SA-58](#dsa-sa-58)
+- [Howa Type 89](#howa-type-89)
 
 # AK 5C
 
@@ -221,14 +222,19 @@
 | <img align="justify" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/type89-default.png"/>  |  <img align="justify" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/type89-modern-attachments.png"/> | <img align="justify" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/type89-classic-attachments.png"/> |
 |---|---|---|
 
+> You can only attach a grip if the KeyMod handguard is attached
 
 | **Calibre**| **Muzzle Velocity** | **Rate of Fire** | **Fire Modes** | **Optics**| **Magazines**| **Suppressors**| **Attachments**|
 |-----------|-----------------|--------------|------------|--------|-------------------|--------------------------|--------------------------------------|
-| 5.56x45mm | 724m/s          | 600RPM       | Full, Semi | NATO   | 5.56 Standardised | Standardised, Improvised | [Grips](https://github.com/RedemptionUK/RedemptionWiki/wiki/Grips-&-Bipods#magpul-angled-grip), Universal Light, Ghillie Wrap |
+| 5.56x45mm | 935m/s          | 600RPM       | Full, Semi | NATO   | 5.56 Standardised | Standardised, Improvised | [Grips](https://github.com/RedemptionUK/RedemptionWiki/wiki/Grips-&-Bipods#magpul-angled-grip), Universal Light, Ghillie Wrap |
 
-| Default | Angled Grip | Vertical Grip | Shift Grip |
+| Default | Plastic Handguard + Stock | Keymod Handguard + Stock |
 | --- |--- | ---|---|
 | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img  src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/>
+
+| Angled Grip | Vertical Grip | Shift Grip |
+|--- | ---|---|
+| <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img  src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/>
 
 <p>
 <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/type89-ballistic.png"/>
