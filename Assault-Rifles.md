@@ -5,6 +5,7 @@
 - [Bullpup](#bullpup)
 - [DDM4V5](#ddm4v5)
 - [G3A3](#g3a3)
+- [IMBEL IA2](#imbel-ia2)
 
 # AK 5C
 
@@ -122,3 +123,29 @@
 <p>
 <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/g3a3-ballistic.png"/>
 </p>
+
+# IMBEL IA2
+
+> The .308Win IA2 assault rifle, designed and built in Brazil by IMBEL, is designed to replace the FAL, M16A2 and HK33 currently in service with the Brazilian Armed Forces, takes standard FAL mags.
+
+| <img align="justify" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ia2-default.png"/>  |  <img align="justify" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ia2-attachments.png"/> |
+|---|---|
+
+
+| **Calibre**| **Muzzle Velocity** | **Rate of Fire** | **Fire Modes** | **Optics**| **Magazines**| **Suppressors**| **Attachments**|
+|-----------|-----------------|--------------|------------|--------|-------------------|--------------------------|--------------------------------------|
+| .308Winmm | 724m/s          | 600RPM       | Full, Semi | NATO   | FAL | AAC .308, Improvised | [Grips](https://github.com/RedemptionUK/RedemptionWiki/wiki/Grips-&-Bipods#magpul-angled-grip), Ghillie Wrap |
+
+| Default | Angled Grip | Vertical Grip | Shift Grip |
+| --- |--- | ---|---|
+| <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img  src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/>
+
+<p>
+<img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ia2-ballistic.png"/>
+</p>
+
+## Variants
+
+| Asiimov | Green |
+|---|---|
+| <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/Textures/ia2-asiimov.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/Textures/ia2-green.png"/> |
