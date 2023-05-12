@@ -7,7 +7,7 @@
 > The Ak 5 or Automatkarbin 5 is the Swedish version of the FN FNC assault rifle with certain modifications, mostly to adapt the weapon to the partially subarctic Swedish climate.
 
 <p>
-  <img img align="center" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-default.png" width="50%" height="140"/>
+  <img img align="center" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-default.png" width="49%" height="140"/>
   <img img align="center" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-attachments.png" width="50%" height="160"/>
 </p>
 
