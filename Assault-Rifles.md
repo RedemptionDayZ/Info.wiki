@@ -2,6 +2,7 @@
 
 - [AK 5C](#ak-5c)
 - [DDM4V5](#ddm4v5)
+- [AK-ALFA](#ak-alfa)
 
 # AK 5C
 
@@ -57,3 +58,33 @@
 | Cherry Blossom | Howl |
 |---|---|
 | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/Textures/ddm4v5-cherryblossom.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/Textures/ddm4v5-howl.png"/> |
+
+# AK-ALFA
+
+> The AK-ALFA essentially takes the Kalashnikov AK-47/AKM platform fully into the 21st-century, and as close to the latest tactical AR’s (Like the FN-SCAR & AR-15), including new modern abilities for attachments.
+
+| <img align="justify" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/akalfa-default.png" width="448" height="140"/>  |  <img align="justify" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/akalfa-attachments.png" width="483" height="160"/> |
+|---|---|
+
+<p>
+  
+  
+</p>
+
+| **Calibre**| **Muzzle Velocity** | **Rate of Fire** | **Fire Modes** | **Optics**| **Magazines**| **Suppressors**| **Attachments**|
+|-----------|-----------------|--------------|------------|--------|-------------------|--------------------------|--------------------------------------|
+| 7.62x39mm | 672m/s          | 600RPM       | Full, Semi | NATO   | 7.62 AKM | 7.62 Normalised, PBS-1, Improvised | [Grips](https://github.com/RedemptionUK/RedemptionWiki/wiki/Grips-&-Bipods#magpul-angled-grip), Universal Light, Ghillie Wrap |
+
+| No Grip | Angled Grip | Vertical Grip | Shift Grip |
+| --- |--- | ---|---|
+| <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-recoil-default.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-recoil-angled.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-recoil-vertical.png"/> | <img  src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-recoil-shift.png"/>
+
+<p>
+<img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/akalfa-ballistic.png"/>
+</p>
+
+## Variants
+
+| White 
+|---|
+| <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/Textures/ddm4v5-cherryblossom.png"/> |
