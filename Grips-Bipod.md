@@ -1,9 +1,9 @@
 # Contents
 
 - [Bipod](#bipod)
-- [Magpul  Angled Grip](#angled-grip)
+- [Magpul Angled Grip](#magpul-angled-grip)
 - [Vertical Grip](#vertical-grip)
-- [Shift Grip](#shift-grip)
+- [Shift Grip](#fortis-shift-grip)
 
 # Overview
 
