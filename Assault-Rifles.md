@@ -226,7 +226,7 @@
 
 | **Calibre**| **Muzzle Velocity** | **Rate of Fire** | **Fire Modes** | **Optics**| **Magazines**| **Suppressors**| **Attachments**|
 |-----------|-----------------|--------------|------------|--------|-------------------|--------------------------|--------------------------------------|
-| 5.56x45mm | 935m/s          | 600RPM       | Full, Semi | NATO   | 5.56 Standardised | Standardised, Improvised | [Grips](https://github.com/RedemptionUK/RedemptionWiki/wiki/Grips-&-Bipods#magpul-angled-grip), Universal Light, Ghillie Wrap |
+| 5.56x45mm | 935m/s          | 600RPM       | Full, Semi | NATO   | 5.56 Standardised | Standardised, Improvised | [Grips](https://github.com/RedemptionUK/RedemptionWiki/wiki/Grips-&-Bipods#magpul-angled-grip), Type 89 Buttstock, Type 89 Handguard, Universal Light, Ghillie Wrap |
 
 | Default | Plastic Handguard + Stock | Keymod Handguard + Stock |
 | --- |--- | ---|
