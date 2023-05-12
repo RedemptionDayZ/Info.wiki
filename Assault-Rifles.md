@@ -47,7 +47,7 @@
 
 | No Grip | Angled Grip | Vertical Grip | Shift Grip |
 | --- |--- | ---|---|
-| <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-recoil-default.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-recoil-angled.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-recoil-vertical.png"/> | <img  src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-recoil-shift.png"/>
+| <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img  src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/>
 
 <p>
 <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ddm4v5-ballistic.png"/>
@@ -63,7 +63,7 @@
 
 > The AK-ALFA essentially takes the Kalashnikov AK-47/AKM platform fully into the 21st-century, and as close to the latest tactical AR’s (Like the FN-SCAR & AR-15), including new modern abilities for attachments.
 
-| <img align="justify" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/akalfa-default.png" width="448" height="140"/>  |  <img align="justify" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/akalfa-attachments.png" width="483" height="160"/> |
+| <img align="justify" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/akalfa-default.png"/>  |  <img align="justify" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/akalfa-attachments.png"/> |
 |---|---|
 
 <p>
@@ -77,7 +77,7 @@
 
 | No Grip | Angled Grip | Vertical Grip | Shift Grip |
 | --- |--- | ---|---|
-| <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-recoil-default.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-recoil-angled.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-recoil-vertical.png"/> | <img  src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-recoil-shift.png"/>
+| <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/placeholder-recoil.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img  src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/>
 
 <p>
 <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/akalfa-ballistic.png"/>
@@ -87,4 +87,4 @@
 
 | White 
 |---|
-| <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/Textures/ddm4v5-cherryblossom.png"/> |
+| <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/Textures/akalfa-white.png" width="707" height="170"/> |
