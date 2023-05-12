@@ -229,8 +229,8 @@
 | 5.56x45mm | 935m/s          | 600RPM       | Full, Semi | NATO   | 5.56 Standardised | Standardised, Improvised | [Grips](https://github.com/RedemptionUK/RedemptionWiki/wiki/Grips-&-Bipods#magpul-angled-grip), Universal Light, Ghillie Wrap |
 
 | Default | Plastic Handguard + Stock | Keymod Handguard + Stock |
-| --- |--- | ---|---|
-| <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img  src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/>
+| --- |--- | ---|
+| <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> |
 
 | Angled Grip | Vertical Grip | Shift Grip |
 |--- | ---|---|
