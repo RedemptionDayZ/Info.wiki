@@ -27,6 +27,11 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Key Cards](https://github.com/RedemptionUK/RedemptionWiki/wiki/Key-Cards)
 - [Heli Crash Sites](https://github.com/RedemptionUK/RedemptionWiki/wiki/Helicrash-Sites)
 
+### Weapons & Attachments
+
+- [Grips/Bipods](https://github.com/RedemptionUK/RedemptionWiki/wiki/Grips-&-Bipods)
+- [Assault Rifles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Assault-Rifles)
+
 ### Other
 - [Sleeping Bags](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sleeping-Bags)
 - [Health Items](https://github.com/RedemptionUK/RedemptionWiki/wiki/Health-Items)
