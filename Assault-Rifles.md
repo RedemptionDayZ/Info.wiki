@@ -15,7 +15,7 @@
 |-----------|-----------------|--------------|------------|--------|-------------------|--------------------------|--------------------------------------|
 | 5.56x45mm | 850m/s          | 600RPM       | Full, Semi | NATO   | 5.56 Standardised | Standardised, Improvised | [Grips](https://github.com/RedemptionUK/RedemptionWiki/wiki/Grips-&-Bipods#magpul-angled-grip), Universal Light, Ghillie Wrap |
 
-| No Grip | Angled Grip | Vertical Grip | Shift Grip |
+| Default | Angled Grip | Vertical Grip | Shift Grip |
 | --- |--- | ---|---|
 | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-recoil-default.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-recoil-angled.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-recoil-vertical.png"/> | <img  src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/ak5c-recoil-shift.png"/>
 
@@ -33,9 +33,9 @@
 
 | **Calibre**| **Muzzle Velocity** | **Rate of Fire** | **Fire Modes** | **Optics**| **Magazines**| **Suppressors**| **Attachments**|
 |-----------|-----------------|--------------|------------|--------|-------------------|--------------------------|--------------------------------------|
-| 7.62x39mm | 672m/s          | 600RPM       | Full, Semi | NATO   | 7.62 AKM | 7.62 Normalised, PBS-1, Improvised | [Grips](https://github.com/RedemptionUK/RedemptionWiki/wiki/Grips-&-Bipods#magpul-angled-grip), Universal Light, Ghillie Wrap |
+| 7.62x39mm | 672m/s          | 600RPM       | Full, Semi | NATO   | 7.62 AKM | Normalised, PBS-1, Improvised | [Grips](https://github.com/RedemptionUK/RedemptionWiki/wiki/Grips-&-Bipods#magpul-angled-grip), Universal Light, Ghillie Wrap |
 
-| No Grip | Angled Grip | Vertical Grip | Shift Grip |
+| Default | Angled Grip | Vertical Grip | Shift Grip |
 | --- |--- | ---|---|
 | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img  src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/>
 
@@ -49,6 +49,32 @@
 |---|
 | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/Textures/akalfa-white.png" width="530" height="128"/> |
 
+# Bullpup
+
+> The rifle is essentially a bullpup AK, though with some obvious modification. It was a private endeavor, with interest from the Ukrainian government but no direct involvement. This internally silenced alternative to the AK-variant 7.62 rifles is lethal and heavily effective at close and mid range combat.
+
+| <img align="justify" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/bullpup-default.png"/>  |  <img align="justify" src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/bullpup-attachments.png"/> |
+|---|---|
+
+
+| **Calibre**| **Muzzle Velocity** | **Rate of Fire** | **Fire Modes** | **Optics**| **Magazines**| **Suppressors**| **Attachments**|
+|-----------|-----------------|--------------|------------|--------|-------------------|--------------------------|--------------------------------------|
+| 7.62x39mm | 640m/s          | 600RPM       | Full, Semi | NATO   | 7.62 AKM | Normalised, PBS-1, Improvised | Ghillie Wrap |
+
+| Default |
+| --- |
+| <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> |
+
+<p>
+<img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/AssaultRifles/bullpup-ballistic.png"/>
+</p>
+
+## Variants
+
+| Relish | Impact |
+|---|---|
+| <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/Textures/bullpup-relish.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/Textures/bullpup-impact.png"/> |
+
 # DDM4V5
 
 > The DDM4V5 is V5 of Daniel Defence's DDM4 lineup of the AR-15 rifle.
@@ -61,7 +87,7 @@
 |-----------|-----------------|--------------|------------|--------|-------------------|--------------------------|--------------------------------------|
 | 5.56x45mm | 765m/s          | 900RPM       | Full, Semi | NATO   | 5.56 Standardised | Standardised, Improvised | [Grips](https://github.com/RedemptionUK/RedemptionWiki/wiki/Grips-&-Bipods#magpul-angled-grip), M4 Buttstocks, Universal Light, Ghillie Wrap |
 
-| No Grip | Angled Grip | Vertical Grip | Shift Grip |
+| Default | Angled Grip | Vertical Grip | Shift Grip |
 | --- |--- | ---|---|
 | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/> | <img  src="https://raw.githubusercontent.com/RedemptionUK/RedemptionWiki/main/Weapons/placeholder-recoil.png"/>
 
