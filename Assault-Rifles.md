@@ -17,7 +17,7 @@
 
 | **Calibre**| **Muzzle Velocity** | **Rate of Fire** | **Fire Modes** | **Optics**| **Magazines**| **Suppressors**| **Attachments**|
 |-----------|-----------------|--------------|------------|--------|-------------------|--------------------------|--------------------------------------|
-| 5.56x45mm | 850m/s          | 600RPM       | Full, Semi | NATO   | 5.56 Standardised | Standardised, Improvised | Grips, Universal Light, Ghillie Wrap |
+| 5.56x45mm | 850m/s          | 600RPM       | Full, Semi | NATO   | 5.56 Standardised | Standardised, Improvised | [Grips](https://github.com/RedemptionUK/RedemptionWiki/wiki/Grips-Bipod#magpul-angled-grip), Universal Light, Ghillie Wrap |
 
 | No Grip | Angled Grip | Vertical Grip | Shift Grip |
 | --- |--- | ---|---|
@@ -42,7 +42,7 @@
 
 | **Calibre**| **Muzzle Velocity** | **Rate of Fire** | **Fire Modes** | **Optics**| **Magazines**| **Suppressors**| **Attachments**|
 |-----------|-----------------|--------------|------------|--------|-------------------|--------------------------|--------------------------------------|
-| 5.56x45mm | 765m/s          | 900RPM       | Full, Semi | NATO   | 5.56 Standardised | Standardised, Improvised | Grips, M4 Buttstocks, Universal Light, Ghillie Wrap |
+| 5.56x45mm | 765m/s          | 900RPM       | Full, Semi | NATO   | 5.56 Standardised | Standardised, Improvised | [Grips](https://github.com/RedemptionUK/RedemptionWiki/wiki/Grips-Bipod#magpul-angled-grip), M4 Buttstocks, Universal Light, Ghillie Wrap |
 
 | No Grip | Angled Grip | Vertical Grip | Shift Grip |
 | --- |--- | ---|---|
