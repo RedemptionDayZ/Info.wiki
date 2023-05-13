@@ -96,6 +96,10 @@ Drug farming is a mostly risk free approach and if set up correctly can be just 
 2. Seeds (more down below)
 3. Greenhouse (more down below)
 4. Planter Boxes (more down below)
+5. Cannabis Workbench (Optional)
+6. Plastic Wrap (Optional)
+7. Bagger (Optional)
+8. Wrapper (Optional) 
 
 ### Seeds
 
