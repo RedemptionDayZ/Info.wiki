@@ -138,7 +138,7 @@ Each pack of seeds contains 9 seeds. Where they spawn can be found [here](https:
 7. If there is a prompt "Harvest" then you are good to harvest your plant
 8. Weed plants should drop on the floor
 9. Take them and place them on a Dry Post then press `F` to leave to try **(Dry Post Kit buyable from BM, SZ and Drug Trader) (Needed for Weed Only)**
-10. Take the buds from the Dry Post and then put them into empty 1oz bags **(Buyable from BM, SZ and Drug Trader) (Needed for Weed Only)**
+10. Take the buds from the Dry Post and then put them into empty 1oz bags or on a Cannabis Workbench with a Bagger, Wrapper & Plastic Roll **(Buyable from BM, SZ and Drug Trader) (Needed for Weed Only)**
 
 ### Packing and selling
 
