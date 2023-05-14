@@ -5,9 +5,9 @@
 
 ## Safe Keycards
 
-Safe keycards can be found in white teddy bears, there are 2 different keycards level 3 and level 4.
+Safe keycards can be found in teddy bears, there are 2 different keycards level 3 and level 4.
 
-![Teddy](https://imgur.com/VH4Lxhn.png)
+![Teddy](https://imgur.com/68kIpCR.png)
 
 ![Key](https://imgur.com/KPA2pb1.png)
 
