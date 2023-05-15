@@ -1,6 +1,5 @@
 # Contents
 
-- [Contents](#contents)
 - [AK 5C](#ak-5c)
 - [AK-ALFA](#ak-alfa)
 - [Bullpup](#bullpup)
