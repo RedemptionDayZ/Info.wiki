@@ -24,6 +24,7 @@ Once called in, zombies will start to spawn around the area.
 There will be only 1 item that will land with this drop, but it is very worth it. Check out the list of possibilities:
 
 - M200
+- M300 Praetorian
 - Thor XM408
 - AX50
 - CDX50
