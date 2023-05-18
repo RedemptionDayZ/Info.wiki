@@ -13,7 +13,16 @@ Look out for the blue light beam in the sky to find it!
 <img src="https://imgur.com/r9Slyw4.png" width="500x500"/>
 
 
-The locations are as follows - **Grishino Military, Opava Military, Lipova Bank, NWAF, NEAF, Stary Military, VMC, Zelenogorsk and Black Market.**
+The locations are as follows:
+- Grishino Military
+- Opava Military
+- Lipova Bank
+- NWAF
+- NEAF
+- Stary Sobor (Military)
+- VMC 
+- Zelenogorsk (Military)
+- Black Market
 
 <img src="https://imgur.com/Tirk9oa.png" width="500x500"/>
 
