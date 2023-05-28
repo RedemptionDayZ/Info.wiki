@@ -40,7 +40,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems)
 - [Vehicles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Vehicles)
 - [Keycard Safes](https://github.com/RedemptionUK/RedemptionWiki/wiki/Keycard-Safes)
-- [Heavy Plate Carriers](https://github.com/RedemptionUK/RedemptionWiki/wiki/Heavy-Plate-Carriers)
+- [Armour System](https://github.com/RedemptionUK/RedemptionWiki/wiki/Armour)
 - [Money Making](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-Making)
 - [Sellables](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sellables)
 - [Toxic Zones](https://github.com/RedemptionUK/RedemptionWiki/wiki/Toxic-Zones)
