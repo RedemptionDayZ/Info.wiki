@@ -10,15 +10,15 @@ Raiding tools can also be found in various dynamic events such as airdrops and c
 
 | Item                            | Locations                                                                          | Use                                                                 |
 | ------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
-| Duct Tape                       | `Industrial` `Farm` `Town` `Village`                                               | For making Bottle Suppressors & Drug Bricks
-| Redemption SledgeHammer         | `Farm` `Village` `Industrial` `Town`                                               | Raiding Tier 1, Tier 2 & Tier 3 Doors & Gates                                                              |
-| Redemption Hacksaw              | `Farm` `Industrial`                                            | Raiding Tents                                                             |
-| Redemption Lockpick             | `Classified`                                                                       | Raiding Cars                                                           |
-| Teddy Bear                      | `Tier 1` `Tier 2` `Tier 3` `Tier 4`                                                | Money making, collectables and keycards                                         |
-| Spark Plug                      | `Industrial` `Town` `Village`                                                      | Car part                                                               |
-| Car Battery                     | `Industrial` `Town` `Village`                                                      | Car part                                                               |
-| Car Radiator                    | `Industrial` `Town` `Village`                                                      | Car part                                                               |
-| Wheels                          | `Farm` `Town` `Village`                                                            | Car Part                                                               |
-| Doors / Hood / Trunk            | `Industrial` `Town` `Village` `Buyable at trader`                                  | Car part                                                               |
+| Duct Tape                       | `Industrial` `Farm` `Town` `Village`                                               | For making Improvised Duppressors, C4 & Drug Bricks
+| Raiding Sledgehammer         | `Farm` `Village` `Industrial` `Town`                                               | Raiding Tier 1, Tier 2 & Tier 3 Doors & Gates                                                              |
+| Raiding Hacksaw              | `Farm` `Industrial`                                            | Raiding Tents                                                             |
+| Raiding Lockpick             | `Classified`                                                                       | Raiding Cars                                                           |
+| Teddy Bear                      | `Tier 1` `Tier 2` `Tier 3` `Tier 4`                                                | Money making, Collectables and Keycards                                         |
+| Spark Plug                      | `Industrial` `Town` `Village`                                                      | Car                                                               |
+| Car Battery                     | `Industrial` `Town` `Village`                                                      | Car                                                                |
+| Car Radiator                    | `Industrial` `Town` `Village`                                                      | Car                                                                |
+| Wheels                          | `Farm` `Town` `Village`                                                            | Car                                                              |
+| Doors / Hood / Trunk            | `Industrial` `Town` `Village` `Buyable at trader`                                  | Car                                                               |
 
 
