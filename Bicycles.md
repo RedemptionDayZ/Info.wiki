@@ -1,6 +1,6 @@
 On Redemption, we've added a new mod which adds Bicycles to DayZ! 
 
-To properly implement them to have good use we've decided they can only be found at [Coastal Spawn Locations](https://github.com/RedemptionUK/RedemptionWiki/wiki#custom-spawn-locations). This will help fresh spawns get into inland / high pvp areas quicker. 
+To properly implement them to have good use we've decided they can only be found at [Coastal Spawn Locations](https://github.com/RedemptionUK/RedemptionWiki/wiki/Bicycles#coastal-spawn-locations). This will help fresh spawns get into inland / high pvp areas quicker. 
 
 Their entire purpose is a one or two use thing and will despawn shortly after they've been inactive.
 
