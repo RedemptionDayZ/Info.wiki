@@ -6,7 +6,7 @@ Their entire purpose is a one or two use thing and will despawn shortly after th
 
 <img src="https://imgur.com/GnxT6uA.png" style="zoom:45%;" />
 
-> Please note: Bicycles have a very short lifetime, make sure to remove all store items inside after use.
+> Please note: Bicycles have a very short lifetime, make sure to remove all stored items inside after use.
 
 
 ### Coastal Spawn Locations
