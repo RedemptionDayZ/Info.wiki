@@ -19,4 +19,4 @@ Their entire purpose is a one or two use thing and will despawn shortly after th
 - Kamyshovo
 - Solnechny
 
-Precise coordinate locations will not be given but just know they are easier spottable within a town and mainly on the edge of sidewalks.
+Precise coordinate locations will not be given but just know they are easily spottable within a town and mainly on the edge of sidewalks.
