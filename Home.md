@@ -19,12 +19,14 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Base Building](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Building)
 - [Base Raiding](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding)
 
-### Dynamic Events
+### Events
 - [Airdrops](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops)
 - [Bank Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/Bank-Robbery)
 - [ATM Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/ATM-Robbery)
 - [Search & Defuse](https://github.com/RedemptionUK/RedemptionWiki/wiki/Search-&-Defuse)
 - [Key Cards](https://github.com/RedemptionUK/RedemptionWiki/wiki/Key-Cards)
+- [Keycard Safes](https://github.com/RedemptionUK/RedemptionWiki/wiki/Keycard-Safes)
+- [Mystery Box](https://github.com/RedemptionUK/RedemptionWiki/wiki/Mystery-Box)
 - [Heli Crash Sites](https://github.com/RedemptionUK/RedemptionWiki/wiki/Helicrash-Sites)
 
 ### Weapons & Attachments
@@ -34,17 +36,16 @@ This wiki was created to help new and experienced DayZ players understand the ec
 
 ### Other
 - [Sleeping Bags](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sleeping-Bags)
+- [Advanced Groups](https://github.com/RedemptionUK/RedemptionWiki/wiki/Advanced-Groups)
 - [Health Items](https://github.com/RedemptionUK/RedemptionWiki/wiki/Health-Items)
 - [Bicycles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Bicycles)
 - [Loot Chests](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Chests)
 - [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
 - [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems)
 - [Vehicles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Vehicles)
-- [Keycard Safes](https://github.com/RedemptionUK/RedemptionWiki/wiki/Keycard-Safes)
 - [Armour System](https://github.com/RedemptionUK/RedemptionWiki/wiki/Armour)
 - [Money Making](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-Making)
 - [Sellables](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sellables)
 - [Toxic Zones](https://github.com/RedemptionUK/RedemptionWiki/wiki/Toxic-Zones)
-- [Mystery Box](https://github.com/RedemptionUK/RedemptionWiki/wiki/Mystery-Box)
 
 > Some pages may be outdated, check for the notice at the top.
