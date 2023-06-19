@@ -1,3 +1,5 @@
+> **This page is outdated / not relevant to the current build of the server.**
+
 Here on Redemption we have a pretty unique mod that adds in Claymores! These have a wide range of abilities that can be used in creative ways to kill your enemies.
 
 
