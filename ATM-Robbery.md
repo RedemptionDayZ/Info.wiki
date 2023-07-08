@@ -7,8 +7,7 @@ Here is a picture below if you are a new player.
 
 <img src="https://imgur.com/OcTc4fh.png" width="1020" />
 
-ATMs can be robbed every 2 hours. Simply walk up to the ATM and press and Hold `f` to "Rob ATM", as shown above. Once the robbery is in process you will need to stay within **15 meters** of the ATM and stay within that 15 meters for the duration of the robbery which takes 15 minutes. If you manage to successfully rob the ATM the cash will automatically go into your inventory.
-> Note: if you do not have space the cash will drop below your characters position on completion of the robbery.
+ATMs can be robbed every 2 hours. Simply walk up to the ATM and press and Hold `f` to "Rob ATM", as shown above. Once the robbery is in process you will need to stay within **15 meters** of the ATM and stay within that 15 meters for the duration of the robbery which takes 15 minutes. If you manage to successfully rob the ATM, you'll have to grab the cash from it.
 
 ATM rewards are from a minimum of 50K to a maximum of 120K (making this event a PvP hotspot so be prepared to fight your way out).
 
