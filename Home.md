@@ -5,10 +5,6 @@
 Welcome to the Redemption wiki! If you haven't already then we recommend you join our [Discord](https://discord.gg/reddayz).  
 Whilst you are here, please make sure you read and understand the rules and come say hi.
 
-> Our website is currently being reworked
-
-Subscribe to our [YouTube](https://www.youtube.com/channel/UCgBBdaQ68fcV7YJdafEWdCA/featured), we post trailers for upcoming wipes and new content.
-
 This wiki was created to help new and experienced DayZ players understand the economy and other changes made to this server. Sometimes when joining a server there are a lot of tiny adjustments that you would never know existed. This aims to rectify that!
 
 > If you find anything you may think is outdated please create a [Support Ticket](https://discord.com/channels/715233593475072080/715277974160670731/965686297547124877) in our discord.
