@@ -1,4 +1,4 @@
-# This page is no longer relevant to the current live server
+> This page is no longer relevant to the current live server
 
 Whilst you're looting, keep your eyes peeled for a Redemption loot crate.
 
