@@ -28,7 +28,6 @@ There are 4 tiers of dogtag you'll find on a dead player. The types vary dependi
 |   Survivor   |     Spawn     |
 |    Silver    |      30 Mins      |
 |   Granite    |      4 Hours      |
-|    Cobalt    |      8 Hours      |
 
 ## Military Loot runs
 
@@ -38,7 +37,6 @@ By far the quickest and easiest way of gaining quick cash, with the drawback of 
 
 The best loot spawns within Tier 4 Military loot areas. You can find these all far inland:  
 * Tisy Military
-* Black Market
 * Tri Kresta
 
 ### Items to look out for
@@ -48,22 +46,21 @@ Keep your eyes peeled in Tier 4 Military loot areas for high value items, such a
 * M60E4
 * M240
 * M249
-* Bullpup
-* AWM
 * SRSA2
 * M24A3
 * ACR17S
-* MPT
+* Scar-H
 * MK14 EBR
 * Mcmillan CS5
-* .308 Suppressor
-* Standardised Suppressor
-* Normalized Suppressor
+* M200
 * Heavy Plate Carriers
+* Altyn Helmets
+* .308 Suppressor
+* .338 Suppressor
+* .408 Suppressor
 
 ### Miscellaneous Tips
 * The rifle bag has 140 slots and can attach a rifle on the side
-* Bullpup is smaller than AWM / CS5, save inventory space and sell for more
 * Suppressors sell for a decent amount considering their size
 * Consider taking optics and other attachments to fill up your inventory
 * You can also put attachments on the guns in your inventory to save space
@@ -72,11 +69,11 @@ Keep your eyes peeled in Tier 4 Military loot areas for high value items, such a
 > Some items to look out for that are valuable for either player trading or raiding etc:
 > | Item | Use |
 > |:----:|:---:|
-> | Redemption Hatchet | Raid Tool |
-> | Redemption Fireaxe | Raid Tool |
-> | Redemption Sledge Hammer | Raid Tool |
-> | Redemption Hacksaw | Raid Tool |
-> | Redemption Lock Pick | Raid Tool |
+> | Raiding Hatchet | Raid Tool |
+> | Raiding Fireaxe | Raid Tool |
+> | Raiding Sledge Hammer | Raid Tool |
+> | Raiding | Raid Tool |
+> | Raiding Lock Pick | Raid Tool |
 > | Burlap Sack | Raid Tool Ingredient | 
 > | Sulphur / Charcoal Powder | Raid Tool Ingredient | 
 > | Explosive | Raid Tool Ingredient | 
