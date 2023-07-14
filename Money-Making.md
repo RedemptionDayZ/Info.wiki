@@ -219,6 +219,3 @@ Perhaps one of the best ways to make money is by robbing ATMs across the map. AT
 You will need to go to the locations and check to see if they are active or not.
 
 > We have moved this section to it's own page, please click [here](https://github.com/RedemptionUK/RedemptionWiki/wiki/ATM-Robbery).
-
-### ATM Location Map:
-<img src="https://imgur.com/90wOzMe.png" alt="ATM Locations" style="zoom:80%;" />
