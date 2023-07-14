@@ -11,7 +11,7 @@ On Redemption we have multiple sellable items, they are lootable around the map.
 
 The above items can be sold at **Safezones** for a smaller amount and **Black Market** for the best price! 
 
-<img src="https://imgur.com/3khfG8i.png" width="750x750"/>
+<img src="https://imgur.com/WgcAIGr.png" width="750x750"/>
 
 
 
