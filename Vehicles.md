@@ -31,4 +31,5 @@
 | Gaz Tigr<br><br>_Available in Green, Black, & Camo_ | 4 | 600<br><br> |<img src="https://imgur.com/7UOXI7Q.png" width="300x400" />|
 | HMMWV M1151A1<br><br>_Available in Green, Desert, & Camo_ | 4 | 600<br><br> |<img src="https://imgur.com/d3klOBX.png" width="300x400" />|
 | HMMWV M1151A1<br><br>_Available in Black, & Grey_ | 4 | 600<br><br> |<img src="https://imgur.com/RBCa898.png" width="300x400" />|
+| Hennessey Velociraptor 6x6<br><br>_Available in Black, & Blue_ | 8 | 800<br><br> |<img src="https://imgur.com/RuyINEY.png" width="300x400" />|
 
