@@ -1,3 +1,5 @@
+### This page is not relevant to the latest Redemption Server build!
+
 | Item | Potential Spawn Location | Contents | Image of loot crate |
 | :-: | :-: | :-: | :-: |
 | Level 3 Safe | Zaprudnoye Military and Stary Sobor Military | Homemade Breaching Charge | ![Level 3 Safe](https://imgur.com/ab9lYpE.png) |
