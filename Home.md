@@ -21,7 +21,6 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [ATM Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/ATM-Robbery)
 - [Search & Defuse](https://github.com/RedemptionUK/RedemptionWiki/wiki/Search-&-Defuse)
 - [Key Cards](https://github.com/RedemptionUK/RedemptionWiki/wiki/Key-Cards)
-- [Keycard Safes](https://github.com/RedemptionUK/RedemptionWiki/wiki/Keycard-Safes)
 - [Mystery Box](https://github.com/RedemptionUK/RedemptionWiki/wiki/Mystery-Box)
 - [Heli Crash Sites](https://github.com/RedemptionUK/RedemptionWiki/wiki/Helicrash-Sites)
 
