@@ -4,6 +4,8 @@ On Redemption we use BaseBuildingPlus building.
 
 ## Claiming Land
 
+More details on flagpoles here! - [Flagpole FAQ's](https://github.com/RedemptionUK/RedemptionWiki/wiki/Flagpole-FAQ's)
+
 To build your base, you must claim the land first. This can be done by using a **Territory Flag Pole**. It can be bought at a safezone, black market and building trader.
 
 Try to place the **Flag Pole Kit** down in a location that outsiders cannot access easily.
