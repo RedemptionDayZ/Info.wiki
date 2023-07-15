@@ -31,3 +31,4 @@ There will be only 1 item that will land with this drop, but it is very worth it
 - AS50
 - M107
 - GM6 Lynx
+- SNIPEX ALLIGATOR
