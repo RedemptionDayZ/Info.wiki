@@ -26,6 +26,8 @@ Once placed, you and your group will have access. Be sure to have all players pr
 
 ## How does building work?
 
+### PLEASE NOTE - THE SERVER USES INVENTORY BUILDING, YOU DO NOT NEED TO ADD THE MATERIALS INTO THE BLUEPRINTS, SIMPLY LEAVE THEM IN YOUR INVENTORY AND BUILD!
+
 Check out this [BaseBuildingPlus Video](https://www.youtube.com/watch?v=eLuLyq70z4I&t=285s) that should help you properly understand how to set up a base. 
 
 Here is a link with all building recipes also! - https://basebuildingplus.fandom.com/wiki/Building_Recipes 
