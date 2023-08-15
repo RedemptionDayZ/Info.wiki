@@ -2,7 +2,7 @@
 **ATM Robbery** is a mod by LBmaster - ATMs are all across the map and spawn dynamically per server restart. You will need to go to the locations and check to see if they are active or not.
 
 
-ATMs look the same as the ones inside of our Pulk & Altar Safezones.
+ATMs look the same as the ones inside of our Safezones.
 Here is a picture below if you are a new player.
 
 <img src="https://imgur.com/QXkueWC.png" width="1020" />
