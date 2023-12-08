@@ -22,7 +22,6 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [ATM Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/ATM-Robbery)
 - [Search & Defuse](https://github.com/RedemptionUK/RedemptionWiki/wiki/Search-&-Defuse)
 - [Key Cards](https://github.com/RedemptionUK/RedemptionWiki/wiki/Key-Cards)
-- [Mystery Box](https://github.com/RedemptionUK/RedemptionWiki/wiki/Mystery-Box)
 - [Heli Crash Sites](https://github.com/RedemptionUK/RedemptionWiki/wiki/Helicrash-Sites)
 
 ### Weapons & Attachments
@@ -46,3 +45,6 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Virtual Garage](https://github.com/RedemptionUK/RedemptionWiki/wiki/Virtual-Garage)
 
 > Some pages may be outdated, check for the notice at the top.
+
+### Not in use
+- [Mystery Box](https://github.com/RedemptionUK/RedemptionWiki/wiki/Mystery-Box)
