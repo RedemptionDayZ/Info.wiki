@@ -1,5 +1,3 @@
-# Virtual Garage
-
 Virtual garage is how we want our members to store their vehicles for over 8 hours. 
 Vehicles that are not interacted with until 8 hours, will despawn and compensation will not be given. 
 
