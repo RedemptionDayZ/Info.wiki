@@ -1,5 +1,3 @@
-## Underground Base
-
 Underground base has 3 different Upgrade options. Tier 1, Tier 2 and Tier 3. 
 The base can be used as a last door option inside your Ground base, or you can have just the Underground base, and add doors inside the Tier 3 base. 
 
