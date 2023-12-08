@@ -35,7 +35,6 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Sleeping Bags](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sleeping-Bags)
 - [Advanced Groups](https://github.com/RedemptionUK/RedemptionWiki/wiki/Advanced-Groups)
 - [Health Items](https://github.com/RedemptionUK/RedemptionWiki/wiki/Health-Items)
-- [Bicycles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Bicycles)
 - [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
 - [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems)
 - [Vehicles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Vehicles)
@@ -49,3 +48,4 @@ This wiki was created to help new and experienced DayZ players understand the ec
 
 ### Not in use
 - [Mystery Box](https://github.com/RedemptionUK/RedemptionWiki/wiki/Mystery-Box)
+- [Bicycles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Bicycles)
