@@ -14,6 +14,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 ### Bases
 - [Base Building](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Building)
 - [Base Raiding](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding)
+- [Underground Base](https://github.com/RedemptionUK/RedemptionWiki/wiki/Underground-Bases)
 
 ### Events
 - [Airdrops](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops)
