@@ -26,4 +26,4 @@ You can upgrade your base to Tier 3 if you want even more room in there.
 Now your base is "Tier 3", in here you can also add doors if you want too. 
 
 ### Support
-If you need additional support, please create a Support ticket on our discord. 
+If you need additional support, please create a [Support Ticket](https://discord.com/channels/715233593475072080/715277974160670731/965686297547124877) in our discord.
