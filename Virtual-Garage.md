@@ -1,9 +1,9 @@
-### Virtual Garage
+# Virtual Garage
 
 Virtual garage is how we want our members to store their vehicles for over 8 hours. 
 Vehicles that are not interacted with until 8 hours, will despawn and compensation will not be given. 
 
-# Steps to setup your Virtual Garage
+## Steps to setup your Virtual Garage
 
 1. Buy Garage kit at Altar, Pulkovo and Building Trader
 2. Go into your territory
@@ -17,13 +17,16 @@ Vehicles that are not interacted with until 8 hours, will despawn and compensati
 7. Scroll till you find "Enable Spawn Area Cones" and enable
 ![image](https://github.com/RedemptionDayZ/Info/assets/152442970/ef1025e1-5a7e-454a-b103-0d067fd95dcd)
 
-### Functions of Garage
+## Functions of Garage
 Virtual Garage has a lot of options, which is:
 Upgrading slots, Store Vehicle, Dump vehicles, Reset PIN, Sell Vehicle, Restore Vehicle, Pack Garage, Reset SpawnArea, Fuel and Repair your vehicle. 
 
 What you will be using most is:
 Store and Restore Vehicle. 
 
-### Support
+## Raiding
+The virtual garage is raidable, you can find "Garage Hack Tool" on the map, and use that to gain access to saved vehicles in the garage.
+
+## Support
 If you need additional support, please create a [Support Ticket](https://discord.com/channels/715233593475072080/715277974160670731/965686297547124877) in our discord.
 
