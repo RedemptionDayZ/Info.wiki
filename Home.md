@@ -42,5 +42,6 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Money Making](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-Making)
 - [Sellables](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sellables)
 - [Toxic Zones](https://github.com/RedemptionUK/RedemptionWiki/wiki/Toxic-Zones)
+- [Virtual Garage](https://github.com/RedemptionUK/RedemptionWiki/wiki/Virtual-Garage)
 
 > Some pages may be outdated, check for the notice at the top.
