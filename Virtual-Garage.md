@@ -24,5 +24,6 @@ Upgrading slots, Store Vehicle, Dump vehicles, Reset PIN, Sell Vehicle, Restore 
 What you will be using most is:
 Store and Restore Vehicle. 
 
-If this doesn't work for you, please create a Support Ticket on our discord. 
+### Support
+If you need additional support, please create a Support Ticket on our Discord. 
 
