@@ -25,5 +25,5 @@ What you will be using most is:
 Store and Restore Vehicle. 
 
 ### Support
-If you need additional support, please create a Support Ticket on our Discord. 
+If you need additional support, please create a [Support Ticket](https://discord.com/channels/715233593475072080/715277974160670731/965686297547124877) in our discord.
 
