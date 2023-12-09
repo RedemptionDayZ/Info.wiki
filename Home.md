@@ -31,7 +31,6 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Assault Rifles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Assault-Rifles)
 
 ### Other
-- [Player to Player Trader](https://github.com/RedemptionUK/RedemptionWiki/wiki/Player-to-Player-Trader)
 - [Sleeping Bags](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sleeping-Bags)
 - [Advanced Groups](https://github.com/RedemptionUK/RedemptionWiki/wiki/Advanced-Groups)
 - [Health Items](https://github.com/RedemptionUK/RedemptionWiki/wiki/Health-Items)
@@ -49,3 +48,4 @@ This wiki was created to help new and experienced DayZ players understand the ec
 ### Not in use
 - [Mystery Box](https://github.com/RedemptionUK/RedemptionWiki/wiki/Mystery-Box)
 - [Bicycles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Bicycles)
+- [Player to Player Trader](https://github.com/RedemptionUK/RedemptionWiki/wiki/Player-to-Player-Trader)
