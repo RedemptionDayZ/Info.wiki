@@ -57,7 +57,7 @@ They can be combined to fully built doors, hatches or a deployed tent.
   - 50m of any ATM's
   - 1,000m from Pulkovo, Altar & Black Market traders
   - Event spawns, please confirm your location with staff if unsure
-- NO base building or blocking of main roads and bridges
+- NO base building or blocking of roads and bridges
 - NO stacking walls, tents or items 
 - No blocking military spawns with bases
 - No use of unraidable objects such as, but not exclusive to tents, lockers or storage items to block doorways or entrances or to hide loot (all 
