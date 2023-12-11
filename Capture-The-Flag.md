@@ -22,6 +22,15 @@ Once this is done, a marker on the map will show the Flag Destination.
 
 ## The delivery of Flag
 
+Flag Destination marker on map
+
+![image](https://github.com/RedemptionDayZ/Info/assets/152442970/fc64e6d4-2d40-480d-a96e-1ee0eec49a94)
+
+Flag Destination marker Ingame
+
+![image](https://github.com/RedemptionDayZ/Info/assets/152442970/91d1f2dc-16b3-4f96-bbcf-a573e7653537)
+
+
 The player needs to run to Flag Destination, as the flag does not fit in any vehicle, or cant enter vehicle while holding the flag. 
 
 If the flag drops on the ground (Flag carrier get killed or drops it) it needs to be recaptured all over again, but this time it will take 1 minute to recapture. 
