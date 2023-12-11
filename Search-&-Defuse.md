@@ -1,5 +1,3 @@
-# Search and Defuse
-
 Search and Defuse is a mod created exclusively for Redemption DayZ and takes an aspect well known in the FPS community and brings it to DayZ.
 
 - [Search and Defuse](#search-and-defuse)
