@@ -14,6 +14,7 @@ When you get in a certain area close to the flag, a progress bar will start to f
 If the player who starts to capture it, the next player will proceed where it stopped. After its been captured a player needs to pick it up, on shoulder or take it in the hands. 
 
 Once this is done, a marker on the map will show the Flag Destination.
+
 ![image](https://github.com/RedemptionDayZ/Info/assets/152442970/4f9cb79d-f377-4837-8fa7-87ccbb4adb98)
 
 ## The delivery of Flag
