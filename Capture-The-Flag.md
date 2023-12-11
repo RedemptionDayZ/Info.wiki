@@ -12,6 +12,7 @@ Once the flag is active there will be a flag destination marker that spawns rand
 * Kabanino
 * NWAF
 * TISY
+* Novaya Petrovka
 ### More locations will be updated in WIKI
 
 ## The capture
