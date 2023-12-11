@@ -9,12 +9,11 @@ Once the flag is active there will be a flag destination marker that spawns rand
 
 ## Possible locations
 * Black Market
-* 
-* 
-* 
-* 
-* 
-* 
+* Kabanino
+* NWAF
+* TISY
+More locations will be updated in WIKI
+
 ## The capture
 When you get in a certain area close to the flag, a progress bar will start to fill. This takes 10 minutes without interruption.
 
