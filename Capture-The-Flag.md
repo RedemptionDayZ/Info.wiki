@@ -7,7 +7,14 @@ Once the flag is active there will be a flag destination marker that spawns rand
 
 ![image](https://github.com/RedemptionDayZ/Info/assets/152442970/f6f8d90f-2f5c-4d77-8462-e7a0c3e51138)
 
-
+## Possible locations
+* Black Market
+* 
+* 
+* 
+* 
+* 
+* 
 ## The capture
 When you get in a certain area close to the flag, a progress bar will start to fill. This takes 10 minutes without interruption.
 
