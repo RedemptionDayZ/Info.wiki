@@ -10,6 +10,7 @@ Once the flag is active there will be a flag destination marker that spawns rand
 
 ## The capture
 When you get in a certain area close to the flag, a progress bar will start to fill. This takes 10 minutes without interruption.
+
 If the player who starts to capture it, the next player will proceed where it stopped. After its been captured a player needs to pick it up, on shoulder or take it in the hands. 
 
 Once this is done, a marker on the map will show the Flag Destination.
