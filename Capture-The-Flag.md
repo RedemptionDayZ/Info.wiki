@@ -1,4 +1,3 @@
-# Capture The flag
 Capture The Flag is a mod created exclusively for Redemption DayZ well known in the FPS community and brings it to DayZ.
 
 ## How It Works
