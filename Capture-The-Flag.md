@@ -5,6 +5,7 @@ Capture The Flag is a mod created exclusively for Redemption DayZ well known in 
 Every x minutes there will be a notifcation on screen that shows you that in x minutes the flag will be at a random location across the map.
 
 Once the flag is active there will be a flag destination marker that spawns randomly on the map. This is the location where a player need to go to start the capture of the flag. 
+
 ![image](https://github.com/RedemptionDayZ/Info/assets/152442970/f6f8d90f-2f5c-4d77-8462-e7a0c3e51138)
 
 
