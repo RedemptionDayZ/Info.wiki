@@ -39,6 +39,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Vehicles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Vehicles)
 - [Armour System](https://github.com/RedemptionUK/RedemptionWiki/wiki/Armour)
 - [Money Making](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-Making)
+- [Collectables](https://github.com/RedemptionUK/RedemptionWiki/wiki/Collectables)
 - [Sellables](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sellables)
 - [Toxic Zones](https://github.com/RedemptionUK/RedemptionWiki/wiki/Toxic-Zones)
 - [Virtual Garage](https://github.com/RedemptionUK/RedemptionWiki/wiki/Virtual-Garage)
