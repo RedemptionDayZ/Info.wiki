@@ -11,17 +11,20 @@ The reward is a Helicopter of your choice.
 
 # Other collectables
 These collectables is sellable at Altar and Pulkovo trader. 
-* Polaroid Photo
-* Floppy Disk
+* Gems
+* Teddy Bears
+* Karambits
+* Polaroid Photos
+* Floppy Disks
 * USB Evidence
 * Retro Memory Card
-* GameBoy Cartidge
+* GameBoy Cartidges
 * Tetris Toy
 * Intel Folder
 * RAM
-* Solid State Drive
+* Solid State Drives
 * Retro Toy
-* Smartphone
+* Smartphones
 * Pocket Watch
 * Diamond Cross Necklace
 * Graphics Card
