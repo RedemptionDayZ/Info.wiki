@@ -6,6 +6,6 @@ Redemption DayZ have Pokemon Cards and Empty Albums spawning around the map
 
 These can be collected into an album, once it's filled you will need to create a Event Ticket on our Discord and claim your reward to the Redemption STAFF Team
 ### Reward
-The reward is a Heli of your choice.
+The reward is a Helicopter of your choice.
 ## Support
 If you need additional support, please create a [Support Ticket](https://discord.com/channels/715233593475072080/715277974160670731/965686297547124877) in our discord.
