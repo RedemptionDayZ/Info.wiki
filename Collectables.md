@@ -11,20 +11,20 @@ The reward is a Helicopter of your choice.
 
 # Other collectables
 These collectables is sellabe at Altar and Pulkovo trader. 
-Polaroid Photo
-Floppy Disk
-USB Evidence
-Retro Memory Card
-GameBoy Cartidge
-Tetris Toy
-Intel Folder
-RAM
-Solid State Drive
-Retro Toy
-Smartphone
-Pocket Watch
-Diamond Cross Necklace
-Graphics Card
-Bitcoin
+* Polaroid Photo
+* Floppy Disk
+* USB Evidence
+* Retro Memory Card
+* GameBoy Cartidge
+* Tetris Toy
+* Intel Folder
+* RAM
+* Solid State Drive
+* Retro Toy
+* Smartphone
+* Pocket Watch
+* Diamond Cross Necklace
+* Graphics Card
+* Bitcoin
 ## Support
 If you need additional support, please create a [Support Ticket](https://discord.com/channels/715233593475072080/715277974160670731/965686297547124877) in our discord.
