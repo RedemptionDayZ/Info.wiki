@@ -10,7 +10,7 @@ These can be collected into an album, once it's filled you will need to create a
 The reward is a Helicopter of your choice.
 
 # Other collectables
-These collectables is sellabe at Altar and Pulkovo trader. 
+These collectables is sellable at Altar and Pulkovo trader. 
 * Polaroid Photo
 * Floppy Disk
 * USB Evidence
