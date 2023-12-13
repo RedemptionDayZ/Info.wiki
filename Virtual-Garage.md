@@ -18,6 +18,8 @@ Vehicles that are not interacted with until 8 hours, will despawn and compensati
 ## Functions of Garage
 ![image](https://github.com/RedemptionDayZ/Info/assets/152442970/4091ba79-3324-4b91-b2d1-b934e4028394)
 
+In order to store your vehicle, you must have been the last one to drive it, and have the key inside your inventory
+
 Virtual Garage has a lot of options, which is:
 Upgrading slots, Store Vehicle, Dump vehicles, Reset PIN, Sell Vehicle, Restore Vehicle, Pack Garage, Reset SpawnArea, Fuel and Repair your vehicle. 
 
