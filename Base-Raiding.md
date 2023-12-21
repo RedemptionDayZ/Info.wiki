@@ -24,6 +24,8 @@
 ## Raiding Rules
 
 - Raiding needs to be done in a realistic way
+  - You are only allowed to raid doors, and windows
+  - No use of glitches (dismantling vehicles through walls, glitching/vaulting/crawling through any kind of window)
   - No item stacking or use of floating objects of any kind can be used 
   - No use of glitches (dismantling vehicles through walls, glitching/vaulting/crawling through any kind of window)
   - One player boosts only, vehicles, barrels, etc. may also be used where possible, provided they are not glitched into walls to gain an advantage
@@ -34,9 +36,9 @@
 - You may not lock/block other players (including base owners) out of the base you're raiding, mid or post raid
 - Under no circumstances are you allowed to log out in someone else's base during or after a raid
 - Raiding Times:
-  - Tier 1 Door Raiding - 10 Mins - Raiding Hatchet, Raiding Firefighteraxe & Raiding Sledgehammer
-  - Tier 2 Door Raiding - 15 Mins - Raiding Firefighteraxe & Raiding Sledgehammer
-  - Tier 3 Door Raiding - 20 Mins - Raiding Sledgehammer
+  - Tier 1 Door/Window Raiding - 10 Mins - Raiding Hatchet, Raiding Firefighteraxe & Raiding Sledgehammer
+  - Tier 2 Door/Window Raiding - 15 Mins - Raiding Firefighteraxe & Raiding Sledgehammer
+  - Tier 3 Door/Window Raiding - 20 Mins - Raiding Sledgehammer
   - Breaching Charge (C4) - 15 Mins - Tier 1 & 2 Doors only
   - Heavy Breach Charge (C4) - 10 Mins - Tier 1, 2 & 3 Doors
   - Codelock Raiding - Raiding Hacksaw - 15 Mins for Tent Codelocks
