@@ -23,6 +23,10 @@
 
 ## Raiding Rules
 
+## Raid Schedule
+
+We have Raid Schedule on Redemption, which means bases and vehicles are only raidable from Friday 4pm UK time till 12am on sunday midnight.
+
 - Raiding needs to be done in a realistic way
   - You are only allowed to raid doors, and windows
   - No use of glitches (dismantling vehicles through walls, glitching/vaulting/crawling through any kind of window)
