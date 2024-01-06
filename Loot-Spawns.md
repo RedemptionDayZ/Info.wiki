@@ -10,7 +10,7 @@ Raiding tools can also be found in various dynamic events such as airdrops and c
 
 | Item                            | Locations                                                                          | Use                                                                 |
 | ------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
-| Duct Tape                       | `Industrial` `Farm` `Town` `Village`                                               | For making Improvised Duppressors, C4 & Drug Bricks
+| Duct Tape                       | `Industrial` `Farm` `Town` `Village`                                               | For making Improvised Suppressors, C4 & Drug Bricks
 | Raiding Sledgehammer         | `Farm` `Village` `Industrial` `Town`                                               | Raiding Tier 1, Tier 2 & Tier 3 Doors & Gates                                                              |
 | Raiding Hacksaw              | `Farm` `Industrial`                                            | Raiding Tents                                                             |
 | Raiding Lockpick             | `Classified`                                                                       | Raiding Cars                                                           |
