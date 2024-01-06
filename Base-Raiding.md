@@ -20,7 +20,7 @@
 - Raiding Lockpick is used to raid locked Vehicles
 - Homemade Breaching Charge is used for tier 1 & 2 doors
 - Heavy Breaching Charge is used for all tier doors
-
+- Garage Hacking tool - Used to hack garages
 ## Raiding Rules
 
 ## Raid Schedule
