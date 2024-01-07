@@ -25,7 +25,7 @@ Here is a list of possible ATM spawn locations:
 - Zeleno (PD)
 - Stary (Market)
 - Pustoshka (Market)
-- NWAF (HQ)
+- NWAF (Camo, AutoTrader)
 - VMC (Camo)
 - Novy Sobor
 - Lopatino
