@@ -46,4 +46,4 @@ Once the flag reaches the target, it will disappear and a loot box will appear.
 Grab the loot and get out of the area before someone finds you.
 
 ## Support
-If you need additional support, please create a [Support Ticket](https://discord.com/channels/715233593475072080/715277974160670731/965686297547124877) in our Discord.
+If you need additional support, please create a [Support Ticket](https://discord.com/channels/715233593475072080/715277974160670731/965686297547124877) in our Discord.  
