@@ -44,6 +44,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Sellables](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sellables)
 - [Toxic Zones](https://github.com/RedemptionUK/RedemptionWiki/wiki/Toxic-Zones)
 - [Virtual Garage](https://github.com/RedemptionUK/RedemptionWiki/wiki/Virtual-Garage)
+- [3D Printer](https://github.com/RedemptionUK/RedemptionWiki/wiki/3D-Printer)
 
 > Some pages may be outdated, check for the notice at the top.
 
