@@ -1,5 +1,7 @@
 # Key Cards
 
+### This picture is a little bit outdated, will be updated shortly! (22.01.24)
+
 Key Cards can be found around the map and inside Redemption Teddies.
 
 Each card has it's own tier, shown in the display name.
