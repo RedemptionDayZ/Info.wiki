@@ -1,14 +1,14 @@
 **Bank Robbery** is a mod created exclusively for LDOH. This mods permission was kindly given to use by the LDOH Owners.
 
 
-You'll be able to find our bank at our custom town "Lipova".
+You'll be able to find our bank at our custom town "The Reservation".
 
 ### Quick Details:
 - The bank can be robbed every 60 minutes after the previous robbery.
 - 30 meter radius - beware of how far you are from the ATM.
 - If the robber is killed, the murderer can take over the robbery by pressing and holding `F`
 
-Lipova is located between Kabanino & Stary Sobor. You can see this pinned on your map in game.
+The Reservation is located between Kabanino & Stary Sobor. You can see this pinned on your map in game.
 
 The Bank is the centre building here:
 
