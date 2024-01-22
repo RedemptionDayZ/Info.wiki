@@ -39,7 +39,7 @@ Each card has it's own tier, shown in the display name.
 - Gorka PD
 
 ### Tier C (Yellow)
-- Tisy 
+- No locations as of now, please create a ticket if you find one
 
 # Underground Bunker
 
