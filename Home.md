@@ -42,7 +42,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Money Making](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-Making)
 - [Collectables](https://github.com/RedemptionUK/RedemptionWiki/wiki/Collectables)
 - [Sellables](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sellables)
-- [Toxic Zones](https://github.com/RedemptionUK/RedemptionWiki/wiki/Toxic-Zones)
+- [Toxic Zone](https://github.com/RedemptionUK/RedemptionWiki/wiki/Toxic-Zone)
 - [Virtual Garage](https://github.com/RedemptionUK/RedemptionWiki/wiki/Virtual-Garage)
 - [3D Printer](https://github.com/RedemptionUK/RedemptionWiki/wiki/3D-Printer)
 
