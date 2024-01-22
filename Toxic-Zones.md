@@ -16,4 +16,3 @@ They are located at **Tisy** & **Tri Kresta**
 ![image](https://github.com/RedemptionDayZ/Info/assets/152442970/488414b4-f9a1-4f83-89bd-4f6512994ce7)
 
 
-<img src="https://imgur.com/FaUis2d.png" width="250x250"/>
