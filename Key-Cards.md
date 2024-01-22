@@ -25,8 +25,6 @@ Each card has it's own tier, shown in the display name.
 
 ### Tier 3 (Red)
 - Tisy 
-- VMC Hill
-  - Underground Bunker
 
 # Locations of Letter Tiers
 
@@ -41,7 +39,6 @@ Each card has it's own tier, shown in the display name.
 - Gorka PD
 
 ### Tier C (Yellow)
-- Kabanino Military
 - Tisy 
 
 # Underground Bunker
