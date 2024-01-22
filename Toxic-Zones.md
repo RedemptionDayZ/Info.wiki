@@ -13,5 +13,7 @@ They are located at **Tisy** & **Tri Kresta**
 <img src="https://imgur.com/FaUis2d.png" width="250x250"/>
 
 ## Map Marker
+![image](https://github.com/RedemptionDayZ/Info/assets/152442970/488414b4-f9a1-4f83-89bd-4f6512994ce7)
 
-(https://github.com/RedemptionDayZ/Info/assets/152442970/187b085c-14ed-46ed-84f4-052313e5eeab)
+
+<img src="https://imgur.com/FaUis2d.png" width="250x250"/>
