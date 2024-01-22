@@ -14,4 +14,4 @@ They are located at **Tisy** & **Tri Kresta**
 
 ## Map Marker
 
-<img src="![image](https://github.com/RedemptionDayZ/Info/assets/152442970/187b085c-14ed-46ed-84f4-052313e5eeab)" width="250x250"/>
+[image](https://github.com/RedemptionDayZ/Info/assets/152442970/187b085c-14ed-46ed-84f4-052313e5eeab)" width="250x250"/>
