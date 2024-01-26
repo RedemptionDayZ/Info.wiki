@@ -51,4 +51,5 @@ This wiki was created to help new and experienced DayZ players understand the ec
 ### Not in use
 - [Mystery Box](https://github.com/RedemptionUK/RedemptionWiki/wiki/Mystery-Box)
 - [Bicycles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Bicycles)
+- [Underground Bunker](https://github.com/RedemptionUK/RedemptionWiki/wiki/Underground-Bunker)
 - [Player to Player Trader](https://github.com/RedemptionUK/RedemptionWiki/wiki/Player-to-Player-Trader)
