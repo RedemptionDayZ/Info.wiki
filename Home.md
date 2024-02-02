@@ -37,7 +37,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems)
 - [Karambit](https://github.com/RedemptionUK/RedemptionWiki/wiki/Karambit)
 - [Vehicles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Vehicles)
-- [Armour System](https://github.com/RedemptionUK/RedemptionWiki/wiki/Armour)
+- [Armour System](https://github.com/RedemptionDayZ/Info/wiki/Armour-System)
 - [Money Making](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-Making)
 - [Collectables](https://github.com/RedemptionUK/RedemptionWiki/wiki/Collectables)
 - [Sellables](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sellables)
