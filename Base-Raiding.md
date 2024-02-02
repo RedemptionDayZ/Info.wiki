@@ -31,7 +31,6 @@ We have Raid Schedule on Redemption, which means bases and vehicles are only rai
   - You are only allowed to raid doors, and windows
   - No use of glitches (dismantling vehicles through walls, glitching/vaulting/crawling through any kind of window)
   - No item stacking or use of floating objects of any kind can be used 
-  - No use of glitches (dismantling vehicles through walls, glitching/vaulting/crawling through any kind of window)
   - One player boosts only, vehicles, barrels, etc. may also be used where possible, provided they are not glitched into walls to gain an advantage
   - Using any vehicle to illegally gain access to any bases will result in bans (we trace logs)
 - No griefing bases. This includes dismantling building structure without need and despawning or ruining gear you do not wish to take
