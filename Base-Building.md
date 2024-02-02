@@ -47,13 +47,16 @@ They can be combined to fully built doors, hatches or a deployed tent.
 
 - All bases must have a support frame/structure
   - Nothing can be floating
+  - ANYTHING overhanging by more than half a tile must be supported
+  - Use supports where possible (if in doubt speak to a staff member)
+  - No mushroom or sky bases 
   - Bases must be realistic and they must adhere to the laws of gravity
 - No build zones (no building or base items here - These can and will be deleted without warning)
   - 600m from any of the coast (If bases above 600m are used to camp freshies repeatedly or become a nuisance they will be removed without warning)
-  - 500m around All Builder traders
-  - 500m around Lipova Bank
+  - 500m around the NW Auto, Heli and Building Traders
+  - 500m around The Reservation Bank
   - 50m of any ATM's
-  - 1,000m from Pulkovo, Altar & Black Market traders
+  - 1,000m from Pulkovo, Altar, Klen & Black Market traders
   - Event spawns, please confirm your location with staff if unsure
 - NO base building or blocking of roads and bridges
 - NO stacking walls, tents or items 
@@ -67,8 +70,12 @@ They can be combined to fully built doors, hatches or a deployed tent.
 - Maximum of 14 codelocks per base
   - 10 codelocks for doors/gates
   - 4 codelocks for tents
-      
-- Bases must not exceed a cube limit of 24 tiles, this applies to both free standing, and pre-existing structures built on.
+- Bases must not be built to abuse animations and prevent raids
+     - If a player has to crawl/jump/crouch through walkways
+
+- Bases must not exceed this limit of tiles:
+  - 24 tiles for free standing (1x24, 2x12 3x6 etc)
+  - 16 tiles for adding additions to a pre-existing structure
   - Any bases deemed a server fps drain will be reduced without warning.
 
 These rules, unless otherwise specified, apply to all base types, including sky bases, mushroom bases or anything similar, if in doubt please contact staff to verify.
