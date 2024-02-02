@@ -10,6 +10,7 @@
 - Raiding Firefighteraxes can be found in firestations, towns, industrial or events
 - Raiding Lockpicks spawn locations are classified
 - Homemade & Heavy Breaching Charge components can be found across industrial, military or events
+- Garage Hacking Tool found in industrial and military areas
 
 ### Details
 
@@ -25,7 +26,7 @@
 
 ## Raid Schedule
 
-We have Raid Schedule on Redemption, which means bases and vehicles are only raidable from Friday 4pm UK time till 12am on sunday midnight.
+We have Raid Schedule on Redemption, which means bases and vehicles are only raidable from Friday 4pm UK time till 12am on Sunday midnight.
 
 - Raiding needs to be done in a realistic way
   - You are only allowed to raid doors, and windows
@@ -39,10 +40,11 @@ We have Raid Schedule on Redemption, which means bases and vehicles are only rai
 - You may not lock/block other players (including base owners) out of the base you're raiding, mid or post raid
 - Under no circumstances are you allowed to log out in someone else's base during or after a raid
 - Raiding Times:
-  - Tier 1 Door/Window Raiding - 10 Mins - Raiding Hatchet, Raiding Firefighteraxe & Raiding Sledgehammer
-  - Tier 2 Door/Window Raiding - 15 Mins - Raiding Firefighteraxe & Raiding Sledgehammer
-  - Tier 3 Door/Window Raiding - 20 Mins - Raiding Sledgehammer
-  - Breaching Charge (C4) - 15 Mins - Tier 1 & 2 Doors only
-  - Heavy Breach Charge (C4) - 10 Mins - Tier 1, 2 & 3 Doors
-  - Codelock Raiding - Raiding Hacksaw - 15 Mins for Tent Codelocks
+  - Tier 1 Door/Window Raiding - 5 Mins - Raiding Hatchet, Raiding Firefighteraxe & Raiding Sledgehammer
+  - Tier 2 Door/Window Raiding - 10 Mins - Raiding Firefighteraxe & Raiding Sledgehammer
+  - Tier 3 Door/Window Raiding - 15 Mins - Raiding Sledgehammer
+  - Breaching Charge (C4) - 10 Mins - Tier 1 & 2 Doors only
+  - Heavy Breach Charge (C4) - 7.5 Mins - Tier 1, 2 & 3 Doors
+  - Tent Raiding - Raiding Hacksaw - 15 Mins 
   - Vehicle Raiding - Raiding Lockpick - 25 Mins (60% success rate/50% damage per attempt)
+  - Garage Hacking - Hacking Tablet/Tool - 20 Mins
