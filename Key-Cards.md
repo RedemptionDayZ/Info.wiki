@@ -39,4 +39,4 @@ Each card has it's own tier, shown in the display name.
 - Gorka PD
 
 ### Tier C (Yellow)
-- Tisy
+- Tisy (Underground in HQ Building)
