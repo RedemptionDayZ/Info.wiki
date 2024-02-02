@@ -14,7 +14,6 @@ This wiki was created to help new and experienced DayZ players understand the ec
 ### Bases
 - [Base Building](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Building)
 - [Base Raiding](https://github.com/RedemptionUK/RedemptionWiki/wiki/Base-Raiding)
-- [Underground Base](https://github.com/RedemptionUK/RedemptionWiki/wiki/Underground-Bases)
 
 ### Events
 - [Airdrops](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops)
@@ -53,3 +52,4 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Bicycles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Bicycles)
 - [Underground Bunker](https://github.com/RedemptionUK/RedemptionWiki/wiki/Underground-Bunker)
 - [Player to Player Trader](https://github.com/RedemptionUK/RedemptionWiki/wiki/Player-to-Player-Trader)
+- [Underground Bases](https://github.com/RedemptionUK/RedemptionWiki/wiki/Underground-Bases)
