@@ -25,9 +25,7 @@ https://youtu.be/eOxo04TAeRY
 
 ### Please note that cancelling will not give you any filament back
 
-## Where to obtain: 
- - The 3D printer itself is findable around the map or chenarus or buyable from the safezone trader for 10,000 rubles
- - Filament is findable only
+
 
 ![image](https://github.com/RedemptionDayZ/Info/assets/157832761/14df9a8c-8135-41b4-bf96-6f804c5474b9)
 
