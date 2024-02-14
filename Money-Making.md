@@ -132,7 +132,7 @@ Each pack of seeds contains 9 seeds. Where they spawn can be found [here](https:
 4. Plant a seed in each tile
 5. Water plant (hold water container in your hand and look at tile)
 6. Wait for your plant to grow
-7. If there is a prompt "Harvest" then you are good to harvest your plant
+7. If there is a prompt "Gather" then you are good to harvest your plant
 8. Weed plants should drop on the floor
 9. Take them and place them on a Dry Post then press `F` to leave to try **(Dry Post Kit buyable from BM, SZ and Drug Trader) (Needed for Weed Only)**
 10. Take the buds from the Dry Post and then put them into empty 1oz bags or on a Cannabis Workbench with a Bagger, Wrapper & Plastic Roll **(Buyable from BM, SZ and Drug Trader) (Needed for Weed Only)**
