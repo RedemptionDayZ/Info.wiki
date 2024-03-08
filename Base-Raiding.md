@@ -5,23 +5,21 @@
 
 ### Spawning
 
-- Raiding Hacksaws found in industrial or events
-- Raiding Hatchets & Sledgehammers can be found in towns, industrial or events
-- Raiding Firefighteraxes can be found in firestations, towns, industrial or events
-- Raiding Lockpicks spawn locations are classified
 - Homemade & Heavy Breaching Charge components can be found across industrial, military or events
 - Garage Hacking Tool found in industrial and military areas
 
 ### Details
 
 - Raiding Hacksaw is used for Locked Tents
-- Raiding Hatchet is used for tier 1 doors
-- Raiding Firefighteraxe is used for tier 1 & 2 doors
-- Raiding Sledgehammer is used for all tier doors
 - Raiding Lockpick is used to raid locked Vehicles
 - Homemade Breaching Charge is used for tier 1 & 2 doors
 - Heavy Breaching Charge is used for all tier doors
 - Garage Hacking tool - Used to hack garages
+
+Tier 1 Door = x1 Homemade or x1 Heavy Breach
+Tier 2 Door = x2 Homemade or x1 Heavy Breach
+Tier 3 Door = x1 Homemade & x1 Heavy Breach or x2 Heavy Breach
+
 ## Raiding Rules
 
 ## Raid Schedule
