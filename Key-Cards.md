@@ -1,42 +1,37 @@
-# Key Cards
+# DNA Keycards / Strongrooms
 
-### This picture is a little bit outdated, will be updated shortly! (22.01.24)
+StrongRooms Spawn :
 
-Key Cards can be found around the map and inside Redemption Teddies.
+Green  = NEAF / Balota
+Blue   = Gorka / Servegino / Zeleno
+Yellow = NWAF / VMC / Stary Sobor
+Red    = Tisy
+Purple = NWAF
 
-Each card has it's own tier, shown in the display name.
+Security KeyRooms Spawn :
 
-<img src="https://imgur.com/quAdiGh.png" width="750x750"/>
+Green  -  Mogilevka-Gorka-NOVO
+Blue   -  BOR/MyskinoDam-Severo Chappel
+Yellow -  Grishino Market/Vybor Office/NOVAYA Carousel shed
+Purple -  BASH
+Red    -  Tisy (Shed near Cartel Trader)
 
 
-# Locations of Number Tiers
 
-### Tier 1 (Yellow)
-- Zelenogorsk (Military)
-- Stary Sobor (Military)
-- Mogilevka (Military)
-- Gorka
-- NEAF 
+Tiers keycard low to high
 
-### Tier 2 (Blue)
-- NWAF (Next to ATC)
-- VMC
-- Grishino (Barn)
+Green-Blue-Yellow-Red-Purple  (Green = Tier1/2 loot Yellow = Tier2/3 Blue = Building red = Raidtools / Purple = Tappers) 
 
-### Tier 3 (Red)
-- Tisy 
+![image](https://github.com/RedemptionDayZ/Info/assets/104414201/4b5b56d3-7121-4334-9cac-59fffb4f04ac)
 
-# Locations of Letter Tiers
 
-### Tier A (Green)
-- NEAF
-- Novy Sobor PD
-- Novaya Petrovka PD
 
-### Tier B (Pink)
-- Zaprudnoye Military
-- Bashnaya Military
-- Gorka PD
 
-### Tier C (Yellow)
-- Tisy (Underground in HQ Building)
+
+![image](https://github.com/RedemptionDayZ/Info/assets/104414201/d035ce6b-5c44-40be-879e-78a5500f6473)
+![image](https://github.com/RedemptionDayZ/Info/assets/104414201/b4cf5651-9c22-4fa9-a9bc-43c0a00480d0)
+![image](https://github.com/RedemptionDayZ/Info/assets/104414201/60579d0a-ec63-4f9b-bb69-405208ecae10)
+
+
+
+
