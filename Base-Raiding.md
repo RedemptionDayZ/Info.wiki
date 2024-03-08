@@ -30,12 +30,11 @@ Tier 3 Door = x1 Homemade & x1 Heavy Breach or x2 Heavy Breach
 - You will need a Raid Lockpick to open the vehicle
 - Raid Lockpick will take 10 minutes (change dependant)
 
-
-## Raiding Rules
-
 ## Raid Schedule
 
 We have Raid Schedule on Redemption, which means bases and vehicles are only raidable from Friday 4pm UK time till 12am on Sunday midnight.
+
+## Raiding Rules
 
 - Raiding needs to be done in a realistic way
   - You are only allowed to raid doors, and windows
