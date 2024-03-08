@@ -2,6 +2,8 @@
 
 ### Spawning
 
+- Hacksaw found anywhere on map.
+- Lockpick found anywhere on map
 - Homemade & Heavy Breaching Charge components can be found across industrial, military or events
 - Garage Hacking Tool found in industrial and military areas
 
