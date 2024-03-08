@@ -1,8 +1,5 @@
 ## Raid Tools
 
-<img src="https://imgur.com/tleape5.png" width="750x750"/>
-
-
 ### Spawning
 
 - Homemade & Heavy Breaching Charge components can be found across industrial, military or events
@@ -12,13 +9,26 @@
 
 - Raiding Hacksaw is used for Locked Tents
 - Raiding Lockpick is used to raid locked Vehicles
-- Homemade Breaching Charge is used for tier 1 & 2 doors
+- Homemade Breaching Charge is used for all tier doors
 - Heavy Breaching Charge is used for all tier doors
 - Garage Hacking tool - Used to hack garages
 
 Tier 1 Door = x1 Homemade or x1 Heavy Breach
 Tier 2 Door = x2 Homemade or x1 Heavy Breach
 Tier 3 Door = x1 Homemade & x1 Heavy Breach or x2 Heavy Breach
+
+Standard Raid Tools have been removed
+Raid Times slightly decreased to coincide with door number increase
+C4 components increased around the map
+Multiple C4 can be placed at one time
+
+## Garage/Vehicle
+
+Garages will now take 10 minutes to raid
+Vehicles will spawn locked
+You will need a Raid Lockpick to open the vehicle
+Raid Lockpick will take 10 minutes (change dependant)
+These times are balanced from the previous wipe
 
 ## Raiding Rules
 
@@ -37,12 +47,5 @@ We have Raid Schedule on Redemption, which means bases and vehicles are only rai
 - If you want to take over a base, you must first remove all codelocks (including tents) before placing any of your own codelocks
 - You may not lock/block other players (including base owners) out of the base you're raiding, mid or post raid
 - Under no circumstances are you allowed to log out in someone else's base during or after a raid
-- Raiding Times:
-  - Tier 1 Door/Window Raiding - 5 Mins - Raiding Hatchet, Raiding Firefighteraxe & Raiding Sledgehammer
-  - Tier 2 Door/Window Raiding - 10 Mins - Raiding Firefighteraxe & Raiding Sledgehammer
-  - Tier 3 Door/Window Raiding - 15 Mins - Raiding Sledgehammer
-  - Breaching Charge (C4) - 10 Mins - Tier 1 & 2 Doors only
-  - Heavy Breach Charge (C4) - 7.5 Mins - Tier 1, 2 & 3 Doors
-  - Tent Raiding - Raiding Hacksaw - 15 Mins 
-  - Vehicle Raiding - Raiding Lockpick - 25 Mins (60% success rate/50% damage per attempt)
-  - Garage Hacking - Hacking Tablet/Tool - 20 Mins
+
+  
