@@ -14,23 +14,22 @@
 - Homemade Breaching Charge is used for all tier doors
 - Heavy Breaching Charge is used for all tier doors
 - Garage Hacking tool - Used to hack garages
-
+##
 Tier 1 Door = x1 Homemade or x1 Heavy Breach
+
 Tier 2 Door = x2 Homemade or x1 Heavy Breach
+
 Tier 3 Door = x1 Homemade & x1 Heavy Breach or x2 Heavy Breach
 
-Standard Raid Tools have been removed
-Raid Times slightly decreased to coincide with door number increase
-C4 components increased around the map
-Multiple C4 can be placed at one time
+**Multiple C4 can be placed at one time**
 
 ## Garage/Vehicle
 
-Garages will now take 10 minutes to raid
-Vehicles will spawn locked
-You will need a Raid Lockpick to open the vehicle
-Raid Lockpick will take 10 minutes (change dependant)
-These times are balanced from the previous wipe
+- Garages will now take 10 minutes to raid
+- Vehicles will spawn locked
+- You will need a Raid Lockpick to open the vehicle
+- Raid Lockpick will take 10 minutes (change dependant)
+
 
 ## Raiding Rules
 
