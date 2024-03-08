@@ -1,6 +1,6 @@
 # DNA Keycards / Strongrooms
 
-StrongRooms Spawn :
+## StrongRooms Spawn :
 
 Green  = NEAF / Balota
 Blue   = Gorka / Servegino / Zeleno
@@ -8,7 +8,7 @@ Yellow = NWAF / VMC / Stary Sobor
 Red    = Tisy
 Purple = NWAF
 
-Security KeyRooms Spawn :
+## Security KeyRooms Spawn :
 
 Green  -  Mogilevka-Gorka-NOVO
 Blue   -  BOR/MyskinoDam-Severo Chappel
@@ -18,7 +18,7 @@ Red    -  Tisy (Shed near Cartel Trader)
 
 
 
-Tiers keycard low to high
+## Tiers keycard low to high
 
 Green-Blue-Yellow-Red-Purple  (Green = Tier1/2 loot Yellow = Tier2/3 Blue = Building red = Raidtools / Purple = Tappers) 
 
