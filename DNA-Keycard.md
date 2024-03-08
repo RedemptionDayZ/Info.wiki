@@ -22,6 +22,8 @@ Red    -  Tisy (Shed near Cartel Trader)
 
 Green-Blue-Yellow-Red-Purple  (Green = Tier1/2 loot Yellow = Tier2/3 Blue = Building red = Raidtools / Purple = Tappers) 
 
+Youtube tutorial -  https://youtu.be/EF9ZStgGoj0?feature=shared
+
 ![image](https://github.com/RedemptionDayZ/Info/assets/104414201/4b5b56d3-7121-4334-9cac-59fffb4f04ac)
 
 
