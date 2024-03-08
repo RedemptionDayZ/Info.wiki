@@ -70,7 +70,6 @@ Keep your eyes peeled in Tier 4 Military loot areas for high value items, such a
 > | Item | Use |
 > |:----:|:---:|
 > | Raiding Hatchet | Raid Tool |
-> | Raiding | Raid Tool |
 > | Raiding Lock Pick | Raid Tool |
 > | Burlap Sack | Raid Tool Ingredient | 
 > | Sulphur / Charcoal Powder | Raid Tool Ingredient | 
