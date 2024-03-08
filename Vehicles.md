@@ -1,4 +1,6 @@
-* Helicopters can be bought at the Heli Trader in **Lopatino**.
+* At Redemption we both two different types of Helicopters, these being SIBNIC/Nightwolf Helis and Red Falcon Helis. 
+
+These can be bought at the Heli Trader in **NWAF**.
 
 ## Helicopters
 
