@@ -1,6 +1,8 @@
 # Pokemon
 On Redemption we have Pokemon Cards spawning around the map.
+
 Along with this you can also find booster pack and boxes!!
+
 These are NOT sellable at trader, and are p2p trade only.
 
 ![image](https://github.com/RedemptionDayZ/Info/assets/152442970/2db45e1d-3859-4c69-adcc-d4aefbb8d38e)
