@@ -28,8 +28,6 @@ Once placed, you and your group will have access. Be sure to have all players pr
 
 ## How does building work?
 
-### PLEASE NOTE - THE SERVER USES INVENTORY BUILDING, YOU DO NOT NEED TO ADD THE MATERIALS INTO THE BLUEPRINTS, SIMPLY LEAVE THEM IN YOUR INVENTORY AND BUILD!
-
 Check out this [BaseBuildingPlus Video](https://www.youtube.com/watch?v=eLuLyq70z4I&t=285s) that should help you properly understand how to set up a base. 
 
 Here is a link with all building recipes also! - https://basebuildingplus.fandom.com/wiki/Building_Recipes 
@@ -51,6 +49,8 @@ They can be combined to fully built doors, hatches or a deployed tent.
   - Use supports where possible (if in doubt speak to a staff member)
   - No mushroom or sky bases 
   - Bases must be realistic and they must adhere to the laws of gravity
+- Bases must be built without the use of Toe Peaks/Sniper Peaks or anything similar (window peaks in corridors only)
+  - This makes the base unraidable
 - No build zones (no building or base items here - These can and will be deleted without warning)
   - 600m from any of the coast (If bases above 600m are used to camp freshies repeatedly or become a nuisance they will be removed without warning)
   - 500m around the NW Auto, Heli and Building Traders
@@ -66,16 +66,16 @@ They can be combined to fully built doors, hatches or a deployed tent.
   - This includes doors/gates that have been placed backwards 
 - DO NOT block tent doors with walls - Minimum 5 metre gap
 - Doors must be at least 1 metre apart from each other
-- All loot must be accessible by raiding up to a maximum of 10 layers (any in excess will be removed without warning)
-- Maximum of 14 codelocks per base
-  - 10 codelocks for doors/gates
+- All loot must be accessible by raiding up to a maximum of 12 doors/gates (any in excess will be removed without warning)
+- Maximum of 16 codelocks per base
+  - 12 codelocks for doors/gates
   - 4 codelocks for tents
 - Bases must not be built to abuse animations and prevent raids
      - If a player has to crawl/jump/crouch through walkways
 
 - Bases must not exceed this limit of tiles:
-  - 24 tiles for free standing (1x24, 2x12 3x6 etc)
-  - 16 tiles for adding additions to a pre-existing structure
+  - 30 tiles for free standing 
+  - 20 tiles for adding additions to a pre-existing structure
   - Any bases deemed a server fps drain will be reduced without warning.
 
 These rules, unless otherwise specified, apply to all base types, including sky bases, mushroom bases or anything similar, if in doubt please contact staff to verify.
