@@ -10,11 +10,13 @@ You'll be able to find our bank at our custom town "The Reservation".
 
 The Reservation is located between Kabanino & Stary Sobor. You can see this pinned on your map in game.
 
-The Bank is the centre building here:
+The Bank is the centre military hanger building here:
 
-![](https://imgur.com/eWHnqqi.png)
+![image](https://github.com/RedemptionDayZ/Info/assets/157832761/4643207c-8993-4ddb-8cb8-8919a77c6579)
 
-How to rob the bank? Simply go over to the ATM and press `F` to "Start Level X Bank Robbery" - the "X" can be 1-3 Levels:
+## How to rob the bank? 
+
+Simply go over to the ATM and press `F` to "Start Level X Bank Robbery" - the "X" can be 1-3 Levels:
 - **Level 1 Robbery** - **10 Minute rob time** - **100K Reward**
 - **Level 2 Robbery** - **20 Minute rob time** - **200K Reward**
 - **Level 3 Robbery** - **30 Minute rob time** - **300K Reward**
