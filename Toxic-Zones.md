@@ -17,7 +17,7 @@ The Toxic Zone is located at **Tisy Radar Station** (_Shown Below_)
 <img src="https://imgur.com/FaUis2d.png" width="250x250"/>
 
 ## Map Marker
-![image](https://github.com/RedemptionDayZ/Info/assets/152442970/488414b4-f9a1-4f83-89bd-4f6512994ce7)
+![image](https://github.com/RedemptionDayZ/Info/assets/157832761/5ca862c5-7ca4-4d0a-bcb4-ad80165be2b0)
 
 
 
