@@ -24,10 +24,8 @@ Green-Blue-Yellow-Red-Purple  (Green = Tier1/2 loot Yellow = Tier2/3 Blue = Buil
 
 Youtube tutorial -  https://youtu.be/EF9ZStgGoj0?feature=shared
 
-![image](https://github.com/RedemptionDayZ/Info/assets/104414201/4b5b56d3-7121-4334-9cac-59fffb4f04ac)
 
-
-
+![image](https://github.com/RedemptionDayZ/Info/assets/157832761/3b4f3095-e607-4dc8-a247-ae40025acd83)
 
 
 ![image](https://github.com/RedemptionDayZ/Info/assets/104414201/d035ce6b-5c44-40be-879e-78a5500f6473)
