@@ -21,7 +21,7 @@ You get that plus any gear from killing a player so this is usually most peoples
 ## Dog Tags
 Dog tags are a great source of income if you like to PvP. The longer a player has been alive the more the dog tag is worth.  
 
-There are 4 tiers of dogtag you'll find on a dead player. The types vary depending on the time that player has been alive:
+There are 3 tiers of dogtag you'll find on a dead player. The types vary depending on the time that player has been alive:
 
 | Dog Tag Type | Player Alive Time |
 |:------------:|:-----------------:|
@@ -60,7 +60,7 @@ Keep your eyes peeled in Tier 4 Military loot areas for high value items, such a
 * .408 Suppressor
 
 ### Miscellaneous Tips
-* The rifle bag has 140 slots and can attach a rifle on the side
+* The raid bag has 160 slots and can attach 2 rifles on the side!
 * Suppressors sell for a decent amount considering their size
 * Consider taking optics and other attachments to fill up your inventory
 * You can also put attachments on the guns in your inventory to save space
@@ -130,7 +130,7 @@ Each pack of seeds contains 9 seeds. Where they spawn can be found [here](https:
 6. Wait for your plant to grow
 7. If there is a prompt "Gather" then you are good to harvest your plant
 8. Weed plants should drop on the floor
-9. Take them and place them on a Dry Post then press `F` to leave to try **(Dry Post Kit buyable from BM, SZ and Drug Trader) (Needed for Weed Only)**
+9. Take them and place them on a Dry Post then press `F` to leave to dry **(Dry Post Kit buyable from BM, SZ and Drug Trader) (Needed for Weed Only)**
 10. Take the buds from the Dry Post and then put them into empty 1oz bags or on a Cannabis Workbench with a Bagger, Wrapper & Plastic Roll **(Buyable from BM, SZ and Drug Trader) (Needed for Weed Only)**
 
 ### Packing and selling
@@ -173,7 +173,6 @@ Wild animals roam around the map, kill them and skin them to sell their pelts th
 | Deer | 
 | Wolf | 
 | Bear |
-| Black Bear | 
 
 It is worth noting:
 Pelts can be sold for full price regardless of condition (unless ruined)
