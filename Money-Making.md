@@ -1,7 +1,7 @@
 This page will attempt to help you understand how best to start making money. This includes looting (what items to look out for), weed farming and other profitable endeavours.
 
 
-It is also important to understand that a player ATM holds a maximum of 500,000.
+It is also important to understand that a player ATM holds a maximum of 400,000.
 
 If you have a full ATM it's wise to think about finding a safe place to bury it or store it, like your base. However other players can find hidden stashes and dig them up.
 
