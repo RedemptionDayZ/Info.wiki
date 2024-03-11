@@ -45,7 +45,7 @@ They can be combined to fully built doors, hatches or a deployed tent.
 
 - All bases must have a support frame/structure
   - Nothing can be floating
-  - ANYTHING overhanging by more than half a tile must be supported
+  - ANYTHING overhanging by more than 1 tile must be supported
   - Use supports where possible (if in doubt speak to a staff member)
   - No mushroom or sky bases 
   - Bases must be realistic and they must adhere to the laws of gravity
