@@ -21,7 +21,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Bank Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/Bank-Robbery)
 - [ATM Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/ATM-Robbery)
 - [Search & Defuse](https://github.com/RedemptionUK/RedemptionWiki/wiki/Search-&-Defuse)
-- [Key Cards](https://github.com/RedemptionDayZ/Info/wiki/DNA-Keycard)
+- [Key Cards/Keys](https://github.com/RedemptionDayZ/Info/wiki/DNA-Keycard)
 - [Heli Crash Sites](https://github.com/RedemptionUK/RedemptionWiki/wiki/Helicrash-Sites)
 - [Capture The Flag](https://github.com/RedemptionUK/RedemptionWiki/wiki/Capture-The-Flag)
 
