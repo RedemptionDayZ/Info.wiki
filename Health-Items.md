@@ -17,10 +17,10 @@
 | [Trauma Dressing](#trauma-dressing)  | Stops all bleeding sources       | None                                                     |   1  |         2         | SZ              |
 | [Naproxen Tablets](#naproxen-tablets) | Roughly doubles player HP regen  | Does not heal if player over 75 HP (lasts 5 mins)        |   5  |        1.5        | SZ              |
 | [Adrenaline Stim](#adrenaline-stim)  | Gives roughly 6x player HP regen | Player cannot go uncon with effect active (lasts 2 mins) |   1  |        1.5        | Medical T3      |
-| [IFAK](#ifak)             | Gives 10 HP                      | Does not heal player over 50 HP                          |   2  |         10        | SZ              |
-| [AI-2](#ai-2)            | Gives 30 HP                      | Does not heal player over 40 HP                          |   1  |         15        | BM              |
-| [Medkit](#medkit)           | Gives 50 HP                      | Does not heal player over 75 HP                          |   1  |         25        | Medical T3 
-
+| [IFAK](#ifak)             | Gives 15 HP                      | None                       |   2  |         10        | SZ              |
+| [AI-2](#ai-2)            | Gives 40 HP                      | None                         |   1  |         15        | BM              |
+| [Medkit](#medkit)           | Gives 50 HP                      | None                          |   1  |         15        | Medical T3 
+| [First Aid Case](#FirstAidCase)            | Gives 75 HP                      | None                         |   1  |         30        | Toxic T4             |
 
 # Trauma Dressing
 
@@ -85,7 +85,7 @@ Can be found within medical locations in [Tiers 3](https://github.com/Redemption
 
 # IFAK
 
-> Game Description: "Individual First Aid Kit (IFAK) takes 10 seconds to apply and heals the player 10 HP up to a cap of 50 HP."
+> Game Description: "Individual First Aid Kit (IFAK) takes 10 seconds to apply and heals the player 15 HP"
 
 ![IFAK](https://user-images.githubusercontent.com/61466338/162601632-f55b1e68-3300-42e9-a416-177174ce47db.png)
 
@@ -93,16 +93,15 @@ Can be found within medical locations in [Tiers 3](https://github.com/Redemption
 
 - 2 uses
 - 10 seconds to apply
-- 10 HP per use
-- Does not heal over 50 HP
+- 15 HP per use
 
 ## Acquisition
 
-Can be bought in SZ traders for 20,000 Rubles or found within medical and military locations in [Tiers 3 & 4](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns#loot-tier-map).
+Can be bought in SZ traders for 10,000 Rubles or found within medical and military locations in [Tiers 3 & 4](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns#loot-tier-map).
 
 # AI-2
 
-> Game Description: "Takes 15 seconds to apply and gives the player 30 HP up to a cap of 40 HP."
+> Game Description: "Takes 15 seconds to apply and gives the player 40 HP"
 
 ![AI-2](https://user-images.githubusercontent.com/61466338/162601049-1ebd102d-7074-4914-a0c5-1f0aabea07e8.png)
 
@@ -110,8 +109,7 @@ Can be bought in SZ traders for 20,000 Rubles or found within medical and milita
 
 - Single use
 - 15 seconds to apply
-- Gives 30 HP
-- Does not heal over 40 HP
+- Gives 40 HP
 
 ## Acquisition
 
@@ -119,19 +117,34 @@ Can be bought in Black Market trader for 15,000 Rubles or found within medical l
 
 # Medkit
 
-> Game Description: "Takes 25 seconds to apply and gives the player 50 HP up to a cap of 75 HP"
+> Game Description: "Takes 15 seconds to apply and gives the player 50 HP"
 
 ![medkit](https://user-images.githubusercontent.com/61466338/162601420-f87eaca8-b417-4902-b140-e692ebd99629.png)
 
 ## Details
 
 - Single use
-- 25 seconds to apply
+- 15 seconds to apply
 - Gives 50 HP
-- Does not heal over 75 HP
 
 ## Acquisition
 
 Can be found within medical locations in [Tiers 3](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns#loot-tier-map).
+
+# FirstAidCase
+
+> Game Description: "Takes 30 seconds to apply and gives the player 75 HP
+
+![First Aid Case](https://github.com/RedemptionDayZ/Info/assets/157832761/a8da6f72-b02b-4d26-9467-572a702c0850)
+
+## Details
+
+- Single use
+- 30 seconds to apply
+- Gives 75 HP
+
+## Acquisition
+
+Can be found within military and medical locations in [Tier 4](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns#loot-tier-map).
 
 
