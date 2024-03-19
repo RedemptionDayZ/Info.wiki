@@ -46,7 +46,7 @@ On Redemption we utilise the entirety of the DNA Keycard mod, to revolutionise K
 
 4. Now you can remove the card from the helping hands and place it in the reader. This requires no further ingredients, program the card via laptop, then remove and activate.
 
-This amazing youtube tutorial also shows this:  https://youtu.be/EF9ZStgGoj0?feature=shared
+**This amazing youtube tutorial also shows this:  https://youtu.be/EF9ZStgGoj0?feature=shared**
 
 
 ## Security Keys 
