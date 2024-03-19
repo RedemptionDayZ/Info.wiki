@@ -37,7 +37,7 @@ We have Raid Schedule on Redemption, which means bases and vehicles are only rai
 ## Raiding Rules
 
 - Raiding needs to be done in a realistic way
-  - You are only allowed to raid doors, and windows
+  - You are only allowed to raid doors/garage doors
   - No use of glitches (dismantling vehicles through walls, glitching/vaulting/crawling through any kind of window)
   - No item stacking or use of floating objects of any kind can be used 
   - One player boosts only, vehicles, barrels, etc. may also be used where possible, provided they are not glitched into walls to gain an advantage
