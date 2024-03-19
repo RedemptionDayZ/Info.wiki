@@ -49,7 +49,7 @@ On Redemption we utilise the entirety of the DNA Keycard mod, to revolutionise K
 **This amazing youtube tutorial also shows this:  https://youtu.be/EF9ZStgGoj0?feature=shared**
 
 
-## Security Keys 
+# Security Keys 
 
 Throughout the map of Chernarus you will find many Security Keys that will unlock a secure door where you can loot a crate. 
 
@@ -65,7 +65,7 @@ See the table below for all the locations/contents:
 | Purple Key | Bashanya | High Tier Weapons |
 | Red Key | Tisy - _next to yellow military building_ | Raidtools |
 
-## Keycard / Key Map 
+# Keycard / Key Map 
 
 
 <img src="https://imgur.com/sHxRiov.png" width="750x750"/>
