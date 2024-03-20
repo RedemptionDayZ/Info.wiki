@@ -4,7 +4,7 @@ On Redemption we utilise the entirety of the DNA Keycard mod, to revolutionise K
 
 
 
-# Keycards
+# Keycards <img src="https://imgur.com/qTpYvSx.png" width="40x40"/>
 ### There are 5 tiers of keycards, these ranging from having lower tier loot all the way to high tier loot. 
 
 | Item | Saferoom Location | Contents | 
@@ -49,7 +49,7 @@ On Redemption we utilise the entirety of the DNA Keycard mod, to revolutionise K
 **This amazing youtube tutorial also shows this:  https://youtu.be/EF9ZStgGoj0?feature=shared**
 
 
-# Security Keys 
+# Security Keys <img src="https://imgur.com/crWmJBi.png" width="15x15"/> 
 
 Throughout the map of Chernarus you will find many Security Keys that will unlock a secure door where you can loot a crate. 
 
