@@ -59,10 +59,10 @@ See the table below for all the locations/contents:
 
 | Item | Key Room Location | Contents | 
 | :-: | :-: | :-: |
-| Green Key | Mogilevka / Gorka / Novodmitrovsk | Tier 1 / 2 military loot|
-| Yellow Key | Grishino Market / Vybor Office / Novaya Petrovka Carousel shed | Tier 2 / 3 military loot |
-| Blue Key| Bor / Myskino Dam / Severograd Chappel | Building Supplies |
-| Purple Key | Bashanya | High Tier Weapons |
+| Green Key | Mogilevka / Gorka / Novodmitrovsk | Tier 2 / 3 loot|
+| Blue Key| Bor / Myskino Dam / Severograd Chappel | Tier 3 loot / Low tier raid supplies|
+| Yellow Key | Grishino Market / Vybor Office / Novaya Petrovka Carousel shed | Tier 3 / 4 loot |
+| Purple Key | Bashanya | Tier 4 Military loot|
 | Red Key | Tisy - _next to yellow military building_ | Raidtools |
 
 # Keycard / Key Map 
