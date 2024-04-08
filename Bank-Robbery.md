@@ -17,9 +17,9 @@ The Bank is the centre military hanger building here:
 ## How to rob the bank? 
 
 Simply go over to the ATM and press `F` to "Start Level X Bank Robbery" - the "X" can be 1-3 Levels:
-- **Level 1 Robbery** - **10 Minute rob time** - **100K Reward**
-- **Level 2 Robbery** - **20 Minute rob time** - **200K Reward**
-- **Level 3 Robbery** - **30 Minute rob time** - **300K Reward**
+- **Level 1 Robbery** - **10 Minute rob time** - **50K Reward**
+- **Level 2 Robbery** - **20 Minute rob time** - **100K Reward**
+- **Level 3 Robbery** - **30 Minute rob time** - **150K Reward**
 
 ![](https://imgur.com/RMRWJP8.png)
 
