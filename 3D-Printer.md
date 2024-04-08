@@ -2,6 +2,8 @@
 
 The 3D printer is a new way for people to make money and get high tier items and weapons on Redemption!
 
+> Note: Storing anything inside your 3D printer will result in it despawning. Please avoid doing this as comp will NOT be offered.
+
 ## To use the printer you will need: 
 - A USB stick 
 - The printer kit
