@@ -23,11 +23,17 @@ Tier 3 Door / Window = x1 Homemade & x1 Heavy Breach or x2 Heavy Breach
 
 **Multiple C4 can be placed at one time**
 ##
-### Soft Side Raiding 
+## Soft Side Raiding 
 
-On Redemption, we also have implemented softside raiding. Take advantage of poorly built bases by dismantling the inside of a wall with tools instead of raiding it the traditional way from the external side.
+- On Redemption, we also have implemented softside raiding. Take advantage of poorly built bases by dismantling the inside of a wall with tools instead of raiding it the traditional way from the external side. 
 
-## Garage/Vehicle
+- Bases built in a softside raidable manner will be raidable 24/7 (weekend raids do not apply)
+
+  - Base Raid rules do not apply to poor base building, if you are concerned raise a ticket
+
+  - Make sure when building the green side of blueprint is facing INWARDS
+
+## Garage/Vehicle Raiding 
 
 - Garages will now take 10 minutes to raid
 - Vehicles will spawn locked
