@@ -15,13 +15,17 @@
 - Heavy Breaching Charge is used for all tier doors
 - Garage Hacking tool - Used to hack garages
 ##
-Tier 1 Door = x1 Homemade or x1 Heavy Breach
+Tier 1 Door / Window = x1 Homemade or x1 Heavy Breach
 
-Tier 2 Door = x2 Homemade or x1 Heavy Breach
+Tier 2 Door / Window = x2 Homemade or x1 Heavy Breach
 
-Tier 3 Door = x1 Homemade & x1 Heavy Breach or x2 Heavy Breach
+Tier 3 Door / Window = x1 Homemade & x1 Heavy Breach or x2 Heavy Breach
 
 **Multiple C4 can be placed at one time**
+##
+### Soft Side Raiding 
+
+On Redemption, we also have implemented softside raiding. Take advantage of poorly built bases by dismantling the inside of a wall with tools instead of raiding it the traditional way from the external side.
 
 ## Garage/Vehicle
 
@@ -34,10 +38,11 @@ Tier 3 Door = x1 Homemade & x1 Heavy Breach or x2 Heavy Breach
 
 We have Raid Schedule on Redemption, which means bases and vehicles are only raidable from Friday 4pm UK time till 12am on Sunday midnight.
 
+
 ## Raiding Rules
 
 - Raiding needs to be done in a realistic way
-  - You are only allowed to raid doors/garage doors
+  - You are only allowed to raid doors/garage doors and Windows
   - No use of glitches (dismantling vehicles through walls, glitching/vaulting/crawling through any kind of window)
   - No item stacking or use of floating objects of any kind can be used 
   - One player boosts only, vehicles, barrels, etc. may also be used where possible, provided they are not glitched into walls to gain an advantage
