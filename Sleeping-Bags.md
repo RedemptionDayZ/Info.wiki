@@ -14,7 +14,7 @@ On Redemption, we have unique settings that in our eyes balance this mod.
 
 ### Quick Details:
 - Once you place your **Sleeping Bag** you have to wait 20 minutes to respawn there.
-- Once you die, you will be able to spawn on your bag 1 time, no matter the distance you died from it. 
+- Once you die, you will be able to spawn on your sleeping bag 1 time. This will then start a 20 minute timer until you can spawn on it again. 
 
 To spawn at a **Sleeping Bag**, simply scroll to the bottom of the **Spawn Select Menu** and press `Spawn Here` on your bag.
 
