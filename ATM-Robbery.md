@@ -29,3 +29,4 @@ Here is a list of possible ATM spawn locations:
 - VMC (Camo)
 - Novy Sobor
 - Lopatino
+- Reservation (Office)
