@@ -21,7 +21,7 @@ On Redemption, we have 3 tiers of vest
 | Vest Type | Attachment Slots | Protection Value |  Preview |
 | :-: | :-: | :-: | :-: | 
 | Heavy Plate Carrier| Holster, Pouches, 4 grenades | 5x 308 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/eec57bc7-b022-4544-b92e-ca3550dbc108.png" width="300x300" /> |
-| Thor Vest | Holster, Pouches, radio, glowstick, Four Thor vest accessories | 5x 308 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/1531bc9c-cddc-4cb9-b1af-8cf4076924bd.png" width="300x400" /> |
+| Thor Vest | Holster, Pouches, radio, glowstick, Four Thor vest accessories | 5x 308 <br><br> _Slightly buffed melee and explosion protection_ | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/1531bc9c-cddc-4cb9-b1af-8cf4076924bd.png" width="300x400" /> |
 
 
 # Helmets 
@@ -41,6 +41,4 @@ On Redemption, we have 3 tiers of vest
 | Altyn Helmet | N / A | 2x 308 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/6d4b5f71-dd7e-4f0c-bed5-7cec6b35cea1.png" width="300x300" /> |
 | Mandalorian Helmet | Torch | 2x 308 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/6fb22dca-f765-43be-a334-dc758abc408e.png" width="300x300" /> |
 | Ops-Core Armoured Helmet | N / A | 2x 308 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/dbceacb3-44a6-4c20-8157-7d20363b0b86.png" width="300x400" /> |
-
-
 
