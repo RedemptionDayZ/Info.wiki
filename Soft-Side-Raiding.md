@@ -35,3 +35,5 @@ On **Redemption**, we also have implemented softside raiding. Take advantage of 
 
    ![2x2 Base Redemption](https://github.com/RedemptionDayZ/Info/assets/157832761/2cc68c65-fecc-4f0d-bbbb-6bec86f95d24)
 
+## Support
+If you need additional support regarding this, please create a [Support Ticket](https://discord.com/channels/715233593475072080/1188444123720593480) in our discord.
