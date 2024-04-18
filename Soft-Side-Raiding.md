@@ -17,7 +17,7 @@ On **Redemption**, we also have implemented softside raiding. Take advantage of 
 
 ### Bases within Structures - (Warehouses, Caves, etc) 
 
-- BBP Floor as roof, to avoid dismantling  
+- BBP Floor as roof, to prevent dismantling  
 
 - BBP Walls facing opposite way
 
