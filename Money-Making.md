@@ -144,17 +144,19 @@ Drugs can only be sold as either bags or bricks:
 
 | Strain | Grow Time |
 |:---:|:---:|
-| Skunk | 15 Minutes |
-| Blue God | 15 Minutes |
-| Purple Kush | 15 Minutes |
-| Stardawg | 15 Minutes |
-| Future | 20 Minutes |
-| S1 | 20 Minutes |
-| Nomad | 25 Minutes |
-| Black Frost | 25 Minutes |
-| Coca | 30 Minutes |
+| Skunk | 60 Minutes |
+| Purple Kush | 60 Minutes |
+| Blue God | 75  Minutes |
+| Stardawg | 75 Minutes |
+| Future | 75 Minutes |
+| S1 | 90 Minutes |
+| Nomad | 90 Minutes |
+| Black Frost | 90 Minutes |
+| Coca | 120 Minutes |
 
 Sell prices are set out so that you get a slight profit if you sell a brick rather than a bag.
+
+> Note:  These will spoil after 60 minutes, so make sure you harvest them as soon as they have completed growing. 
 
 ## Hunting
 
