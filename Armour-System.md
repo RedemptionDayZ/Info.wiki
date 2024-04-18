@@ -1,7 +1,6 @@
 
 # Vests 
 
-On Redemption, we have 3 tiers of vest 
 
 ### Tier 1 
 
