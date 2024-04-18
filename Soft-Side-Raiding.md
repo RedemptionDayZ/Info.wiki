@@ -10,8 +10,7 @@ On **Redemption**, we also have implemented softside raiding. Take advantage of 
 
   - Make sure when building the green side of blueprint is facing INWARDS
 
-
-       ![image](https://github.com/RedemptionDayZ/Info/assets/157832761/a26a5c5c-1484-4a18-8cf0-b03f3bb9f11c)
+  ![image](https://github.com/RedemptionDayZ/Info/assets/157832761/a26a5c5c-1484-4a18-8cf0-b03f3bb9f11c)
 
 ## 
 ## Examples of Secure Bases
@@ -25,7 +24,7 @@ On **Redemption**, we also have implemented softside raiding. Take advantage of 
 - Raidable side of door facing player
 
 
-![image](https://github.com/RedemptionDayZ/Info/assets/157832761/a166bba8-215f-4e35-9b99-c978db21649c)
+  ![image](https://github.com/RedemptionDayZ/Info/assets/157832761/a166bba8-215f-4e35-9b99-c978db21649c)
 
 ## 
 
