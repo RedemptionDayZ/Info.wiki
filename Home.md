@@ -7,7 +7,7 @@ Whilst you are here, please make sure you read and understand the rules and come
 
 This wiki was created to help new and experienced DayZ players understand the economy and other changes made to this server. Sometimes when joining a server there are a lot of tiny adjustments that you would never know existed. This aims to rectify that!
 
-> If you find anything you may think is outdated please create a [Support Ticket](https://discord.com/channels/715233593475072080/715277974160670731/965686297547124877) in our discord.
+> If you find anything you may think is outdated please create a [Support Ticket](https://discord.com/channels/715233593475072080/1188444123720593480) in our discord.
 
 ## Contents
 
