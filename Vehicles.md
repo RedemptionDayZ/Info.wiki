@@ -15,7 +15,7 @@
     - These can be bought at the Heli Trader in **NWAF**.
 
 ### Red Falcon Helicopters
-| Name | Seats | Storage Slots | Preview | Codelockable (Yes / No)|
+| Name | Seats | Storage Slots | Preview | Codelockable <br>(Yes / No)|
 | :-: | :-: | :-: | :-: |:-: |
 | R22 | 2 | 0 Unless Flight Case is purchased<br><br> |<img src="https://imgur.com/ZHuhabJ.png" width="300x400" />| Yes |
 | Little Bird | 4 | 300<br><br> |<img src="https://imgur.com/ngBEpYm.png" width="300x400" />| No <br><br> _Can buy car key from any trader_ |
@@ -24,7 +24,7 @@
 
 ### SIBNIC Heli's 
 
-| Name | Seats | Storage Slots | Preview | Codelockable (Yes / No)|
+| Name | Seats | Storage Slots | Preview | Codelockable <br>(Yes / No)|
 | :-: | :-: | :-: | :-: |:-: |
 | MH6 Little Bird | 4 | 500 <br><br> |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/00b29ae7-3909-4634-8c91-61f58510c767.png" width="300x400" />| No <br><br> _Can buy car key from all traders_ |
 | EC-135 | 6 | 800 <br><br> |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/7555450d-b73d-4a7f-932e-2ae673b7dac0.png" width="300x400" />| No <br><br> _Can buy car key from all traders_ |
@@ -36,7 +36,7 @@
 
 These vehicles can be bought at the Safezone trader and at the Car Trader in **NWAF**.
 
-| Name | Seats | Storage Slots _and Additional Storage_ | Preview | Codelockable (Yes / No)|
+| Name | Seats | Storage Slots _and Additional Storage_ | Preview | Codelockable <br>(Yes / No)|
 | :-: | :-: | :-: | :-: | :-: |
 | Ada 4x4<br><br>_Available in Green, White & Blue_ | 4 | 300 |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/ada.png" width="300x400" />| Yes |
 | Sarka 120<br><br>_Available in Grey, Red & Yellow_ | 4 | 300 |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/sarka.png" width="300x400" />| Yes |
@@ -62,7 +62,7 @@ These vehicles can be bought at the Safezone trader and at the Car Trader in **N
 ## Armoured Vehicles
 These armoured Vehicles can only be bought at the Car Trader in **NWAF**.
 
-| Name | Seats | Storage Slots _and Additional Storage_ | Preview | Codelockable (Yes / No)|
+| Name | Seats | Storage Slots _and Additional Storage_ | Preview | Codelockable <br>(Yes / No) |
 | :-: | :-: | :-: | :-: | :-: |
 | Gaz Tigr <br><br> | 4 | 600|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/e308215d-3689-46ba-94ec-97113cbfcc0c.png" width="300x400" />| Yes |
 | HMMWV M115A1 <br><br> | 4 | 600|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/2d02f944-b6ee-4d82-9e74-6d893deb2f76.png" width="300x400" />| Yes |
