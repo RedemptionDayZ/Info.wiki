@@ -11,8 +11,8 @@
 
 - Raiding Hacksaw is used for Locked Tents
 - Raiding Lockpick is used to raid locked Vehicles
-- Homemade Breaching Charge is used for all tier doors
-- Heavy Breaching Charge is used for all tier doors
+- Homemade Breaching Charge is used for all tier doors / windows
+- Heavy Breaching Charge is used for all tier doors / windows
 - Garage Hacking tool - Used to hack garages
 ##
 Tier 1 Door / Window = x1 Homemade or x1 Heavy Breach
