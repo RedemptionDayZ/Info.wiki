@@ -51,13 +51,11 @@ Keep your eyes peeled in Tier 4 Military loot areas for high value items, such a
 * ACR17S
 * Scar-H
 * MK14 EBR
-* Mcmillan CS5
-* M200
-* Heavy Plate Carriers
+* MCX Spear
+* Heavy Plate Carriers / Thor Vests
 * Altyn Helmets
 * .308 Suppressor
 * .338 Suppressor
-* .408 Suppressor
 
 ### Miscellaneous Tips
 * The raid bag has 160 slots and can attach 2 rifles on the side!
