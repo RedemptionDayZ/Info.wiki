@@ -6,7 +6,7 @@ Redemption has a tiered loot system, much like vanilla DayZ. The map below detai
 
 
 ## Helpful Loot
-Raiding tools can also be found in various dynamic events such as airdrops and care packages.
+Raiding tools can also be found in various dynamic events such as airdrops, KoTH and S&D.
 
 | Item                            | Locations                                                                          | Use                                                                 |
 | ------------------------------- | ---------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
@@ -14,10 +14,6 @@ Raiding tools can also be found in various dynamic events such as airdrops and c
 | Raiding Hacksaw              | `Farm` `Industrial`                                            | Raiding Tents                                                             |
 | Raiding Lockpick             | `Classified`                                                                       | Raiding Cars                                                           |
 | Teddy Bear                      | `Tier 1` `Tier 2` `Tier 3` `Tier 4`                                                | Money making, Collectables and Keycards                                         |
-| Spark Plug                      | `Industrial` `Town` `Village`                                                      | Car                                                               |
-| Car Battery                     | `Industrial` `Town` `Village`                                                      | Car                                                                |
-| Car Radiator                    | `Industrial` `Town` `Village`                                                      | Car                                                                |
-| Wheels                          | `Farm` `Town` `Village`                                                            | Car                                                              |
-| Doors / Hood / Trunk            | `Industrial` `Town` `Village` `Buyable at trader`                                  | Car                                                               |
-
-
+| C4 Sticks                      | `Tier 1` `Tier 2` `Tier 3` `Tier 4`                                                | Crafting 'Heavy breaching charge'                                          |                                                          
+| Detonator | `Tier 1` `Tier 2` `Tier 3` `Tier 4`                                                | Crafting 'Heavy breaching charge'                                      | 
+| Burlap Sack| `Tier 1` `Tier 2` `Tier 3` `Tier 4`                                                | Crafting 'homemade breaching charge'| 
