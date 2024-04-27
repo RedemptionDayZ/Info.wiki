@@ -1,11 +1,24 @@
 ## Raid Tools
 
+### Crafting C4
+
+**Homemade Breaching Charge** <br>
+<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/da03e629-3b34-47a6-8eb7-8a3b55d8df92.png" width="250x250" />
+
+**Heavy Breaching Charge** <br>
+
+<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/d5c16320-1fc3-4e72-a154-99e446ba4562.png" width="250x250" />
+
+##
+
 ### Spawning
 
 - Hacksaw found anywhere on map
 - Lockpick found anywhere on map
 - Homemade & Heavy Breaching Charge components can be found across industrial, military or events
 - Garage Hacking Tool found anywhere on map
+
+##
 
 ### Details
 
