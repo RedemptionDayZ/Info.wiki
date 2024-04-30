@@ -37,7 +37,7 @@ Feel free to ask questions on our [Discord](https://discord.gg/reddayz).
 
 ## Tier 3 construction
 
-Tier 3 constructions require concrete bricks and mortar. Bags of mortar can be found in industrial areas. Bricks can also be found around chernarus, however, can also be made using Concrete Mix and a Cement Mixer.
+Tier 3 constructions require concrete bricks and mortar. Bags of mortar can be found in industrial areas. Bricks can also be found around chernarus, however, they can also be made using Concrete Mix and a Cement Mixer.
 
 To make bricks, you must first find bags of cement and a cement mixer.
 
