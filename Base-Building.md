@@ -35,6 +35,26 @@ Here is a link with all building recipes also! - https://basebuildingplus.fandom
 
 Feel free to ask questions on our [Discord](https://discord.gg/reddayz).
 
+## Tier 3 construction
+
+Tier 3 constructions require concrete bricks and mortar. Bags of mortar can be found in industrial areas. Bricks can also be found around chernarus, however, can also be made using Concrete Mix and a Cement Mixer.
+
+To make bricks, you must first find bags of cement and a cement mixer.
+
+To operate the cement mixer, you need 2 bags of concrete mix, a car/truck battery and metal wire. 
+
+> Note: It will only work with 2 bags of concrete mix
+
+### Cement mixer locations 
+
+- Chenro 
+- Elektro 
+- Severograd 
+- Tolponiki 
+- Solnechny
+- Zelenogorsk
+- Novod
+
 ## Codelocks
 
 Codelocks can either be purchased at a trader or are findable at Industrial Areas, Sheds and Airdrops.
