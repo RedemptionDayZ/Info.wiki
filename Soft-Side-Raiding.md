@@ -1,6 +1,8 @@
 
 
-On **Redemption**, we also have implemented softside raiding. Take advantage of poorly built bases by dismantling the inside of a wall with tools instead of raiding it the traditional way from the external side. 
+On **Redemption**, we have implemented softside raiding. Take advantage of poorly built bases by dismantling the inside of a wall with tools instead of raiding it the traditional way from the external side. 
+
+> Note: Doors, gates and floor/ roof hatches cannot be soft-side raided
 
 - Bases built in a softside raidable manner will be raidable 24/7 (weekend raids do not apply)
 
@@ -11,6 +13,7 @@ On **Redemption**, we also have implemented softside raiding. Take advantage of 
   - Make sure when building the green side of blueprint is facing INWARDS
 
   ![image](https://github.com/RedemptionDayZ/Info/assets/157832761/a26a5c5c-1484-4a18-8cf0-b03f3bb9f11c)
+
 
 ## 
 ## Examples of Secure Bases
