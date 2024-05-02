@@ -46,7 +46,9 @@ Tier 3 Door / Window = x1 Homemade & x1 Heavy Breach or x2 Heavy Breach
 
 ## Raid Schedule
 
-We have Raid Schedule on Redemption, which means bases and vehicles are only raidable from Friday 4pm UK time till 12am on Sunday midnight.
+- We have Raid Schedule on Redemption, which means bases are only c4 raidable from Friday 4pm UK time till 12am on Sunday midnight.
+
+- Vehicle and soft-side raiding is 24/7 
 
 
 ## Raiding Rules
