@@ -68,7 +68,10 @@ See the table below for all the locations/contents:
 # Keycard / Key Map 
 
 
-<img src="https://imgur.com/sHxRiov.png" width="750x750"/>
+<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/7a64dee0-b2d1-4243-a989-12ab584dd52c.png" width="750x750"/>
+
+
+
 
 
 
