@@ -1,4 +1,4 @@
-**Sleeping Bags** are a find only item. They can be found inside hunting cabins, stands, and inland towns.
+**Sleeping Bags** are a unique item that will allow you to respawn at your base. They can either be bought from any safezone or black market trader for 30k or can be found inside hunting cabins, stands, and inland towns.
 
 - [Quick Details](#quick-details)
 
