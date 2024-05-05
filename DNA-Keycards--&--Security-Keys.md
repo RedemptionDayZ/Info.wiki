@@ -57,13 +57,13 @@ The colour of the key is associated with which location to use it at.
 
 See the table below for all the locations/contents:
 
-| Item | Key Room Location | Contents | 
-| :-: | :-: | :-: |
-| Green Key | Mogilevka / Gorka / Novodmitrovsk | Tier 2 / 3 loot|
-| Blue Key| Bor / Myskino Dam / Severograd Chappel | Tier 3 loot / Low tier raid supplies|
-| Yellow Key | Grishino Market / Vybor Office / Novaya Petrovka Carousel shed | Tier 3 / 4 loot |
-| Purple Key | Bashanya | Tier 4 Military loot|
-| Red Key | Tisy - _next to yellow military building_ | Raidtools |
+| Item | Key Room Location | Contents | Preview| 
+| :-: | :-: | :-: |:-: |
+| Green Key | Mogilevka / Gorka / Novodmitrovsk | Tier 2 / 3 loot| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/8e6eb2c5-df9c-4c94-8c83-8037b8514e63.png" width="200x300" /> |
+| Blue Key| Bor / Myskino Dam / Severograd Chappel | Tier 3 loot / Low tier raid supplies| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/26599d53-7078-4f1a-aa76-718bc387e3c3.png" width="200x300" /> |
+| Yellow Key | Grishino Market / Vybor Office / Novaya Petrovka Carousel shed | Tier 3 / 4 loot | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/21d6a2b8-1aad-4e02-810e-728b89c647ea.png" width="200x300" /> |
+| Purple Key | Bashanya | Tier 4 Military loot| <br> _Preview Coming Soon_ <br><br>   |
+| Red Key | Tisy - _next to yellow military building_ | Raidtools | <br> _Preview Coming Soon_ <br><br>  |
 
 # Keycard / Key Map 
 
