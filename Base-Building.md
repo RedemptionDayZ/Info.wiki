@@ -6,8 +6,8 @@ On Redemption we use BaseBuildingPlus building.
 
 More details on flagpoles here! - [Flagpole FAQ's](https://github.com/RedemptionUK/RedemptionWiki/wiki/Flagpole-FAQ's)
 
-To build your base, you must claim the land first. This can be done by using a **Territory Flag Pole**. It can be bought at a safezone, black market and building trader.
-
+To build your base you must claim the land first, You will have to create a group first before-hand, By pressing P and creating a group in this menu. 
+Then you may place a **Territory Flag Pole** , this can be bought at a safezone or black market.
 Try to place the **Flag Pole Kit** down in a location that outsiders cannot access easily.
 
 Once placed, you and your group will have access. Be sure to have all players promoted to member or above otherwise they cannot use your territory.
@@ -37,7 +37,7 @@ Feel free to ask questions on our [Discord](https://discord.gg/reddayz).
 
 ## Tier 3 construction
 
-Tier 3 constructions require concrete bricks and mortar. Bags of mortar can be found in industrial areas. Bricks can also be found around chernarus, however, they can also be made using Concrete Mix and a Cement Mixer.
+Tier 3 constructions require concrete bricks and mortar. Bags of mortar can be found in industrial areas. Bricks can also be found around Chernarus, however, they can also be made using Concrete Mix and a Cement Mixer.
 
 To make bricks, you must first find bags of cement and a cement mixer.
 
@@ -57,7 +57,7 @@ To operate the cement mixer, you need 2 bags of concrete mix, a car/truck batter
 
 ## Codelocks
 
-Codelocks can either be purchased at a trader or are findable at Industrial Areas, Sheds and Airdrops.
+Codelocks can only be found at Industrial Areas, Sheds and Airdrops.
 
 They can be combined to fully built doors, hatches or a deployed tent.
 
