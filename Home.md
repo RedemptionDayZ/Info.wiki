@@ -48,11 +48,4 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [3D Printer](https://github.com/RedemptionUK/RedemptionWiki/wiki/3D-Printer)
 - [Quests](https://github.com/RedemptionDayZ/Info/wiki/Quests)
 
-> Some pages may be outdated, check for the notice at the top.
-
-### Not in use
-- [Mystery Box](https://github.com/RedemptionUK/RedemptionWiki/wiki/Mystery-Box)
-- [Bicycles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Bicycles)
-- [Underground Bunker](https://github.com/RedemptionUK/RedemptionWiki/wiki/Underground-Bunker)
-- [Player to Player Trader](https://github.com/RedemptionUK/RedemptionWiki/wiki/Player-to-Player-Trader)
-- [Underground Bases](https://github.com/RedemptionUK/RedemptionWiki/wiki/Underground-Bases)
+> If you find any outdated information, please notify us in our discord. 
