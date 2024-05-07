@@ -29,7 +29,7 @@ Once this is done, a marker on the map will indicate the flag target.
 
 ## The delivery of Flag
 
-Flag Destination marker on map
+Flag Destination marker on map, which is ONLY visible now to the person holding the flag.
 
 ![image](https://github.com/RedemptionDayZ/Info/assets/152442970/fc64e6d4-2d40-480d-a96e-1ee0eec49a94)
 
