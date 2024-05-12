@@ -40,6 +40,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Karambit](https://github.com/RedemptionUK/RedemptionWiki/wiki/Karambit)
 - [Vehicles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Vehicles)
 - [Armour System](https://github.com/RedemptionDayZ/Info/wiki/Armour-System)
+- [Ammo Chart](https://github.com/RedemptionDayZ/Info/wiki/Ammo-Chart)
 - [Money Making](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-Making)
 - [Collectables](https://github.com/RedemptionUK/RedemptionWiki/wiki/Collectables)
 - [Sellables](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sellables)
