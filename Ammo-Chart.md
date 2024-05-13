@@ -19,7 +19,7 @@ On **Redemption**, we believe in taking your DayZ experience to the next level! 
 |5.56 x 45 | 3 | 5 | 7 | <Br> _Coming Soon_ <Br><Br>
 |7.62 x 39 | 3 | 5 | 7 | <Br> _Coming Soon_ <Br><Br>
 |12ga Buckshot | 2 | 4 | 5 | <Br> _Coming Soon_ <Br><Br>
-|.308 | 2 | 4 | 6 | <Br> _Coming Soon_ <Br><Br>
+|.308 | 2 | 4 | 5 | <Br> _Coming Soon_ <Br><Br>
 |7.62 x 54 | 2 | 4 |5 | <Br> _Coming Soon_ <Br><Br>
 |.300 | 2| 3 | 4 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/a226dc44-1f48-4b8d-b883-0c6ccdd42bf3.png" width="50x50" />
 |7.92x57mm Mauser | 2 | 3 | 4 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/495e12d7-9793-4df9-ad96-46c937c1e3aa.png" width="50x50" />
