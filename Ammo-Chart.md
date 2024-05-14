@@ -8,20 +8,20 @@ On **Redemption**, we believe in taking your DayZ experience to the next level! 
 
 | Bullet Caliber | STK w/ Tier 1 Vest (50m) |  STK w/ Tier 2 Vest (50m) | STK w/ Tier 3 Vest (50m)| Preview
 | :-: | :-: | :-: | :-: | :-: |
-| .22 | 15 | 25 | 30 | <Br> _Coming Soon_ <Br><Br>
-| .45 ACP | 7 | 12 | 14 | <Br> _Coming Soon_ <Br><Br>
-| 9x19 | 7 | 12 | 14 | <Br> _Coming Soon_ <Br><Br>
-|5.45 x 39 | 6 | 9 |11| <Br> _Coming Soon_ <Br><Br>
-|.300 BLK | 5 | 8 | 10 | <Br> _Coming Soon_ <Br><Br>
+| .22 | 15 | 25 | 30 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/9df344d7-9edc-4dfc-bc55-d7cf2f2a724e.png" width="70x70" />
+| .45 ACP | 7 | 12 | 14 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/2874dc88-7e6d-4dfa-981e-e0a37f2f8c77.png" width="70x70" />
+| 9x19 | 7 | 12 | 14 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/3e777c83-6d82-4e72-a130-a1d2e996d634.png" width="80x80" />
+|5.45 x 39 | 6 | 9 |11| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/9c6aef81-8820-4393-a45f-be4b7d4d34e3.png" width="70x70" />
+|.300 BLK | 5 | 8 | 10 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/a226dc44-1f48-4b8d-b883-0c6ccdd42bf3.png" width="70x70" />
 |.6.8 | 5 | 8 | 9 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/60359ff9-2e66-4f03-897f-866246f9c5a3.png" width="50x50" />
-|9x39 AP | 4 | 7 | 8 | <Br> _Coming Soon_ <Br><Br>
-|.357 | 4 | 7 | 8 | <Br> _Coming Soon_ <Br><Br>
-|5.56 x 45 | 3 | 5 | 7 | <Br> _Coming Soon_ <Br><Br>
-|7.62 x 39 | 3 | 5 | 7 | <Br> _Coming Soon_ <Br><Br>
-|12ga Buckshot | 2 | 4 | 5 | <Br> _Coming Soon_ <Br><Br>
-|.308 | 2 | 4 | 5 | <Br> _Coming Soon_ <Br><Br>
-|7.62 x 54 | 2 | 4 |5 | <Br> _Coming Soon_ <Br><Br>
-|.300 | 2| 3 | 4 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/a226dc44-1f48-4b8d-b883-0c6ccdd42bf3.png" width="50x50" />
+|9x39 AP | 4 | 7 | 8 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/36e1f6d1-de23-4e87-9615-daea493dad87.png" width="80x80" />
+|.357 | 4 | 7 | 8 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/7a942f48-e5b3-40e0-b2b5-f6a9ffa76e52.png" width="70x70" />
+|5.56 x 45 | 3 | 5 | 7 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/a77e3a8d-ba98-41af-a282-68d20b7d6fc8.png" width="70x70" />
+|7.62 x 39 | 3 | 5 | 7 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/3cf02286-d210-4eff-848f-edf08f3d60ba.png" width="70x70" />
+|12ga Buckshot | 2 | 4 | 5 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/541af7b6-6fca-40f6-8c70-970e1d90506f.png" width="70x70" />
+|.308 | 2 | 4 | 5 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/b9404f82-c83d-4002-8ac1-c07b06f287ba.png" width="70x70" />
+|7.62 x 54 | 2 | 4 |5 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/a2e0437f-ba20-4142-887b-3b69e723a280.png" width="70x70" />
+|.300 | 2| 3 | 4 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/a226dc44-1f48-4b8d-b883-0c6ccdd42bf3.png" width="70x70" />
 |7.92x57mm Mauser | 2 | 3 | 4 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/495e12d7-9793-4df9-ad96-46c937c1e3aa.png" width="50x50" />
 |.338 | 1 | 2 | 3 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/b7a390a0-4aa0-4e79-96fe-29b228b00fec.png" width="50x50" />
 |.408 | 1 | 1 |1 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/9090ba6f-1fc1-4a3a-9153-ad387be9345c.png" width="50x50" />
