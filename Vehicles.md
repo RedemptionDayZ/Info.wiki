@@ -66,4 +66,4 @@ These armoured Vehicles can only be bought at the Car Trader in **NWAF**.
 | :-: | :-: | :-: | :-: | :-: |
 | Gaz Tigr <br><br> | 4 | 600|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/e308215d-3689-46ba-94ec-97113cbfcc0c.png" width="300x400" />| Yes |
 | HMMWV M115A1 <br><br> | 4 | 600|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/2d02f944-b6ee-4d82-9e74-6d893deb2f76.png" width="300x400" />| Yes |
-
+| Mercedes V250d <br><br> | 6 | 650|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/0e7fdff9-55dc-4932-9dfb-8ed72100f476.png" width="300x400" />| Yes |
