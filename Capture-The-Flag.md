@@ -7,8 +7,6 @@ Once the flag is active, there is a flag target marker that appears randomly on 
 
 ![image](https://github.com/RedemptionDayZ/Info/assets/152442970/f6f8d90f-2f5c-4d77-8462-e7a0c3e51138)
 
-### More locations will be updated in WIKI
-
 ## The capture
 When you are in a certain area near the flag, a progress bar begins to fill up. This takes 10 minutes without interruption.
 
