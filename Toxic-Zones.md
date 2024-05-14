@@ -13,9 +13,10 @@ The Toxic Zone is located at **Tisy Radar Station** (_Shown Below_)
 - A Gas Mask
 - A Gas Mask Filter
 
-![image](https://github.com/RedemptionDayZ/Info/assets/157832761/d77207ce-db6f-4d68-8d4d-7bbe0cfd51ef)
+![file (35)](https://github.com/RedemptionDayZ/Info/assets/157832761/4f9eb0ac-efa7-491d-8b50-4cdfb9d1c185)
 
-![image](https://github.com/RedemptionDayZ/Info/assets/157832761/f8bd66de-b2b5-4ece-bb4c-959092d87140)
+
+![file (36)](https://github.com/RedemptionDayZ/Info/assets/157832761/b30ab93f-ab1e-4497-8253-8878637c5606)
 
 
 ## Map Marker
