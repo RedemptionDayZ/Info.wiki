@@ -69,8 +69,7 @@ They can be combined to fully built doors, hatches or a deployed tent.
   - Use supports where possible (if in doubt speak to a staff member)
   - No mushroom or sky bases 
   - Bases must be realistic and they must adhere to the laws of gravity
-- Bases must be built without the use of Toe Peaks/Sniper Peaks or anything similar (window peaks in corridors only)
-  - This makes the base unraidable
+- Bases must be built with chest high peaks ONLY!
 - No build zones (no building or base items here - These can and will be deleted without warning)
   - 600m from any of the coast (If bases above 600m are used to camp freshies repeatedly or become a nuisance they will be removed without warning)
   - 500m around the NW Auto, Heli and Building Traders
