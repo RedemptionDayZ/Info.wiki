@@ -61,7 +61,6 @@ Tier 3 Door / Window = x1 Homemade & x1 Heavy Breach or x2 Heavy Breach
   - Using any vehicle to illegally gain access to any bases will result in bans (we trace logs)
 - No griefing bases. This includes dismantling building structure without need and despawning or ruining gear you do not wish to take
 - No stacking walls, tents or items
-- If you want to take over a base, you must first remove all codelocks (including tents) before placing any of your own codelocks
 - You may not lock/block other players (including base owners) out of the base you're raiding, mid or post raid
 - Under no circumstances are you allowed to log out in someone else's base during or after a raid
 
