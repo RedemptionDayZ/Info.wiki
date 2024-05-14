@@ -1,5 +1,5 @@
 # Scheduled Airdrops
-Airdrops occur once every 40 minutes.
+Airdrops occur once every 45 minutes.
 
 The location will be announced that an aircraft has been dispatched to a picked location.
 
