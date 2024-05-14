@@ -6,7 +6,7 @@
 | Vest Type | Attachment Slots | Protection Value |  Preview |
 | :-: | :-: | :-: | :-: | 
 | Stab Vest |  4 grenades | 1x 308 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/0a08cbff-55e9-4b57-b0c5-3e3bd5a45f6a.png" width="300x400" /> |
-
+| Press Vest |  24 item slots, 4 grenades | 1x 308 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/22188ed3-b359-4c53-b233-82175165f955.png" width="300x400" /> |
 
 ### Tier 2
 
