@@ -10,9 +10,9 @@ On Redemption we utilise the entirety of the DNA Keycard mod, to revolutionise K
 | Item | Saferoom Location | Contents | 
 | :-: | :-: | :-: |
 | Green Keycard| Balota / North East Airfield | Tier 1 / 2 military loot|
-| Yellow Keycard | NWAF / VMC / Stary Sobor | Tier 2 / 3 military loot |
+| Yellow Keycard | NWAF  | Tier 2 / 3 military loot |
 | Blue Keycard| Gorka / Servegino / Zeleno | Building Supplies |
-| Purple Keycard |  NWAF | High Tier Weapons |
+| Purple Keycard |  Tisy | High Tier Weapons |
 | Red Keycard | Tisy | Raidtools |
 
 
