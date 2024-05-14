@@ -1,10 +1,10 @@
 Search and Defuse is a mod created exclusively for Redemption DayZ and takes an aspect well known in the FPS community and brings it to DayZ.
 
 - [Search and Defuse](#search-and-defuse)
-	* [How It Works](#how-it-works)
-		+ [Active Bombs](#active-bombs)
-		+ [Defusing](#defusing)
-			- [Defuser Jam](#defuser-jam)
+* [How It Works](#how-it-works)
++ [Active Bombs](#active-bombs)
++ [Defusing](#defusing)
+- [Defuser Jam](#defuser-jam)
 
 ## How It Works
 Every x minutes there will be a notifcation on screen that shows you that in **10 minutes** the bombs will be at a random location across the map.  
