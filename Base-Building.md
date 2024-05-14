@@ -71,12 +71,11 @@ They can be combined to fully built doors, hatches or a deployed tent.
   - Bases must be realistic and they must adhere to the laws of gravity
 - Bases must be built with chest high peaks ONLY!
 - No build zones (no building or base items here - These can and will be deleted without warning)
-  - 600m from any of the coast (If bases above 600m are used to camp freshies repeatedly or become a nuisance they will be removed without warning)
   - 500m around the NW Auto, Heli and Building Traders
   - 500m around The Reservation Bank
   - 50m of any ATM's
   - 1,000m from Pulkovo, Altar, Klen & Black Market traders
-  - Event spawns, please confirm your location with staff if unsure
+  - Event spawns, please confirm your location with staff if unsure!!
 - NO base building or blocking of roads and bridges
 - NO stacking walls, tents or items 
 - No blocking military spawns with bases
