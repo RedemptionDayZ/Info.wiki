@@ -35,15 +35,15 @@
 
 | Helmet Type | Attachment Slots | Protection Value |  Preview |
 | :-: | :-: | :-: | :-: | 
-| Assault Helmet | Visor | 2x 556 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/c0b15f63-cdc2-4756-bcad-d539d96d28a7.png" width="300x400" /> |
-| Ops Core Helmet | NVG's + Torch | 2x 556 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/2bb668a5-3423-4508-a794-c730cd78f545.png" width="300x400" /> |
+| Assault Helmet | Visor | 70% Damage Reduction | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/c0b15f63-cdc2-4756-bcad-d539d96d28a7.png" width="300x400" /> |
+| Ops Core Helmet | NVG's + Torch | 70% Damage Reduction | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/2bb668a5-3423-4508-a794-c730cd78f545.png" width="300x400" /> |
 
 
 ### Tier 2/3
 
 | Helmet Type | Attachment Slots | Protection Value |  Preview |
 | :-: | :-: | :-: | :-: | 
-| Altyn Helmet | N / A | 2x 308 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/6d4b5f71-dd7e-4f0c-bed5-7cec6b35cea1.png" width="300x300" /> |
-| Mandalorian Helmet | Torch | 2x 308 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/6fb22dca-f765-43be-a334-dc758abc408e.png" width="300x300" /> |
-| Ops-Core Armoured Helmet | N / A | 2x 308 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/dbceacb3-44a6-4c20-8157-7d20363b0b86.png" width="300x400" /> |
+| Altyn Helmet | N / A | 85% Damage Reduction | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/6d4b5f71-dd7e-4f0c-bed5-7cec6b35cea1.png" width="300x300" /> |
+| Mandalorian Helmet | Torch | 85% Damage Reduction | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/6fb22dca-f765-43be-a334-dc758abc408e.png" width="300x300" /> |
+| Ops-Core Armoured Helmet | N / A | 85% Damage Reduction | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/dbceacb3-44a6-4c20-8157-7d20363b0b86.png" width="300x400" /> |
 
