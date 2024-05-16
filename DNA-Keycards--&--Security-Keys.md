@@ -62,13 +62,13 @@ See the table below for all the locations/contents:
 | Green Key | Mogilevka / Gorka / Novodmitrovsk | Tier 2 / 3 loot| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/8e6eb2c5-df9c-4c94-8c83-8037b8514e63.png" width="200x300" /> |
 | Blue Key| Bor / Myskino Dam / Severograd Chappel | Tier 3 loot / Low tier raid supplies| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/26599d53-7078-4f1a-aa76-718bc387e3c3.png" width="200x300" /> |
 | Yellow Key | Grishino Market / Vybor Office / Novaya Petrovka Carousel shed | Tier 3 / 4 loot | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/21d6a2b8-1aad-4e02-810e-728b89c647ea.png" width="200x300" /> |
-| Purple Key | Bashanya | Tier 4 Military loot| <br> _Preview Coming Soon_ <br><br>   |
-| Red Key | Tisy - _next to yellow military building_ | Raidtools | <br> _Preview Coming Soon_ <br><br>  |
+| Purple Key | Tisy - _Bunker Barracks_ | Tier 4 Military loot| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/d702fc15-5f58-49d5-aada-48cb18b8368a.png" width="200x300" />  |
+| Red Key | Tisy - _Bunker Barracks_ | Raidtools |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/5968ec18-2779-4e88-b942-4e2345ba50e6.png" width="200x300" /> |
 
 # Keycard / Key Map 
 
 
-<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/7a64dee0-b2d1-4243-a989-12ab584dd52c.png" width="750x750"/>
+<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/7c9448ad-68f2-4a67-adcb-3f1b3ffdbd49.png" width="750x750"/>
 
 
 
