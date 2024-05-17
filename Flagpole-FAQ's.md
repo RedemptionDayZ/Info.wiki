@@ -34,6 +34,8 @@ To dismantle/move your Territory Flag Pole you need to use the following steps;
 4. Sledgehammer for the Pole base *(post)*
 5. You will need to purchase another to place it down again
 
-![Dismantling](https://imgur.com/7sw3xfm.png) 
+
+> <img src="https://imgur.com/7sw3xfm.png" width="700x700" /> 
+
 
 ### Disclaimer: You cannot craft a flag pole kit, it has to be bought at any Safezone, Builder or the Black Market Trader.
