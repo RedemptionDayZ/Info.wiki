@@ -61,6 +61,22 @@ Codelocks can only be found at Industrial Areas, Sheds and Airdrops.
 
 They can be combined to fully built doors, hatches or a deployed tent.
 
+## Peaks 
+
+To maintain fair and enjoyable gameplay for everyone, the following peaks are strictly prohibited on the Redemption server:
+
+- Toe Peaks
+- Sniper Peaks
+- Floor Hatch Peaks
+- Mesh Floor/Fence Peaks
+- Any Similar Peaks
+
+These restrictions are enforced to ensure a balanced and competitive environment around base raiding. Please adhere to these rules to contribute to a positive gaming experience for all players! 
+
+See image below for what we allow:
+
+> <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/fe20dc5d-865e-4c6b-86aa-b681d1d39147.png" width="500x500" />
+
 ## Base Building Rules
 
 - All bases must have a support frame/structure
@@ -69,7 +85,8 @@ They can be combined to fully built doors, hatches or a deployed tent.
   - Use supports where possible (if in doubt speak to a staff member)
   - No mushroom or sky bases 
   - Bases must be realistic and they must adhere to the laws of gravity
-- Bases must be built with chest high peaks ONLY!
+  - Bases must be built without the use of Toe Peaks/Sniper Peaks/Floorhatch Peaks/Mesh Peaks or anything similar
+
 - No build zones (no building or base items here - These can and will be deleted without warning)
   - 500m around the NW Auto, Heli and Building Traders
   - 500m around The Reservation Bank
@@ -90,12 +107,13 @@ They can be combined to fully built doors, hatches or a deployed tent.
   - 4 codelocks for tents
 - Bases must not be built to abuse animations and prevent raids
      - If a player has to crawl/jump/crouch through walkways
-
 - Bases must not exceed this limit of tiles:
   - 30 tiles for free standing 
   - 20 tiles for adding additions to a pre-existing structure
   - Any bases deemed a server fps drain will be reduced without warning.
 
 These rules, unless otherwise specified, apply to all base types, including sky bases, mushroom bases or anything similar, if in doubt please contact staff to verify.
+
+If your base is deemed to be illegal and we can reach you via Discord, you will be given 48 hours to adjust your base, if you ignore this warning, the illegal parts will be deleted regardless of whether it leaves your base open or not.
 
 If your base is deemed to be illegal and we can reach you via Discord, you will be given 48 hours to adjust your base, if you ignore this warning, the illegal parts will be deleted regardless of whether it leaves your base open or not.
