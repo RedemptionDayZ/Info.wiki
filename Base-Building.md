@@ -100,7 +100,7 @@ See image below for what we allow:
    unraidable objects will be deleted without prior warning)
   - This includes doors/gates that have been placed backwards 
 - DO NOT block tent doors with walls - Minimum 5 metre gap
-- Doors must be at least 1 metre apart from each other
+- Doors must be at least 3 metres apart from each other
 - All loot must be accessible by raiding up to a maximum of 12 doors/gates (any in excess will be removed without warning)
 - Maximum of 16 codelocks per base
   - 12 codelocks for doors/gates
