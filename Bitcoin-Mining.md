@@ -43,7 +43,7 @@
 > - **Flash Drive Capacity**: Bitcoins will stop accumulating once the Flash Drive is full. Excess Bitcoins will drop under the Mining Rig.
 > - **Persistence**: Mining progress will not continue after a server restart. Plan your mining sessions accordingly.
 > - **GPU Damage:** Each mined Bitcoin will cause 10% damage to the GPUs. After accumulating 100% damage, all GPUs will despawn from the Mining Rig.
-> - **Bitcoin Value:** Sell your mined Bitcoins for 100k at the Black Market Trader.
+> - **Bitcoin Value:** Sell your mined Bitcoins for 25k at the Black Market Trader.
 <Br> 
 
  | GPU1 | GPU2 | GPU3 | 
