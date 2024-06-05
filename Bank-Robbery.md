@@ -1,7 +1,7 @@
 **Bank Robbery** is a mod created exclusively for LDOH. This mods permission was kindly given to use by the LDOH Owners.
 
 
-You'll be able to find our bank at our custom town "The Reservation".
+You'll be able to find our bank at our custom town "KOTOVO MILITARY".
 
 ### Quick Details:
 - The bank can be robbed every 60 minutes after the previous robbery.
