@@ -10,7 +10,7 @@ You'll be able to find our bank at our custom town "KOTOVO MILITARY".
 
 The Reservation is located between Kabanino & Stary Sobor. You can see this pinned on your map in game.
 
-The Bank is the centre military hanger building here:
+The Bank is the centre mound here:
 
 ![image](https://github.com/RedemptionDayZ/Info/assets/104414201/7ba80dd6-6d1e-4fc1-9cbe-09517f8f39cb)
 
