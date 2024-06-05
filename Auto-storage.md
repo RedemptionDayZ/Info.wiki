@@ -6,5 +6,7 @@ Auto storage allows you to store up to 200 slots of gear & 1 full set of armour:
 
 ![image](https://github.com/RedemptionDayZ/Info/assets/104414201/e3ee0d86-030b-40e4-9863-3aec040d21ce)
 
-Buyable from normal traders ( Klen, Altar & PuLK )
+**Buyable from normal traders** 
+
+(Klen, Altar & PuLK)
 
