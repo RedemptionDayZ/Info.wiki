@@ -8,5 +8,5 @@ Auto storage allows you to store up to 200 slots of gear & 1 full set of armour:
 
 **Buyable from normal traders** 
 
-(Klen, Altar & PuLK)
+Klen, Altar & PuLK
 
