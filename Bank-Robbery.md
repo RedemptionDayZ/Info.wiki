@@ -12,7 +12,7 @@ The Reservation is located between Kabanino & Stary Sobor. You can see this pinn
 
 The Bank is the centre military hanger building here:
 
-![image](https://github.com/RedemptionDayZ/Info/assets/157832761/4643207c-8993-4ddb-8cb8-8919a77c6579)
+![image](https://github.com/RedemptionDayZ/Info/assets/104414201/7ba80dd6-6d1e-4fc1-9cbe-09517f8f39cb)
 
 ## How to rob the bank? 
 
