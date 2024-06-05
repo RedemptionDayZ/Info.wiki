@@ -3,7 +3,7 @@
 Raid alarm's are used to give the team a chance to know they are being raided
 
 
-**Items needed to craft raid alarm are**
+**Requirements**
 
 * Raid alert battery
 ![image](https://github.com/RedemptionDayZ/Info/assets/104414201/373fb58d-04e6-4107-ad03-1ff3603650d7)
@@ -24,3 +24,7 @@ All are buyable from normal trader ( Klen, Pulk & Altar )
 Alarm only works with C4 raiding if you get **soft sided you won't be alerted!**
 
 Youtube video on how to construct: https://www.youtube.com/watch?v=3LVSIk_3KFc
+
+**Support**
+
+Please create a ticket for any issues or help https://discord.com/channels/715233593475072080/1188444123720593480
