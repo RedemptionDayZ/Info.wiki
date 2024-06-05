@@ -21,7 +21,7 @@ Simply go over to the ATM and press `F` to "Start Level X Bank Robbery" - the "X
 - **Level 2 Robbery** - **20 Minute rob time** - **100K Reward**
 - **Level 3 Robbery** - **30 Minute rob time** - **150K Reward**
 
-![](https://imgur.com/RMRWJP8.png)
+![image](https://github.com/RedemptionDayZ/Info/assets/104414201/b5897034-fb35-4267-8fc5-a33f6f981766)
 
 How to claim your rewards? Once you finish your robbery, go back to the ATM and hold `Mouse1` to "Dispense stolen cash." (this action takes 5 seconds).
 
