@@ -4,6 +4,10 @@ Airdrops occur once every 45 minutes.
 The location will be announced that an aircraft has been dispatched to a picked location.
 
 <img src="https://imgur.com/fucm4RG.png" width="1920" />
+![image](https://github.com/RedemptionDayZ/Info/assets/104414201/b73289e1-93b8-43cb-b1d3-c8b0201a7e4d)
+![image](https://github.com/RedemptionDayZ/Info/assets/104414201/785ac166-f80d-442e-845e-7dd54569c109)
+
+
 
 Airdrops can contain either military loot or construction loot.
 
