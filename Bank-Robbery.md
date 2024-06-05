@@ -28,4 +28,4 @@ How to claim your rewards? Once you finish your robbery, go back to the ATM and 
 ![](https://imgur.com/iC7lqNA.png)
 > Note: All online players receive a notification that the robbery was successful.
 
-![](https://imgur.com/64ZrelX.png)
+
