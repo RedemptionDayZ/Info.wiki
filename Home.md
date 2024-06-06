@@ -31,23 +31,23 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Grips/Bipods](https://github.com/RedemptionUK/RedemptionWiki/wiki/Grips-&-Bipods)
 - [Assault Rifles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Assault-Rifles)
 
-### Other
-- [Sleeping Bags](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sleeping-Bags)
-- [Advanced Groups](https://github.com/RedemptionUK/RedemptionWiki/wiki/Advanced-Groups)
-- [Health Items](https://github.com/RedemptionUK/RedemptionWiki/wiki/Health-Items)
-- [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
-- [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems)
-- [Karambit](https://github.com/RedemptionUK/RedemptionWiki/wiki/Karambit)
-- [Vehicles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Vehicles)
-- [Armour System](https://github.com/RedemptionDayZ/Info/wiki/Armour-System)
-- [Ammo Chart](https://github.com/RedemptionDayZ/Info/wiki/Ammo-Chart)
-- [Money Making](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-Making)
-- [Collectables](https://github.com/RedemptionUK/RedemptionWiki/wiki/Collectables)
-- [Sellables](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sellables)
-- [Toxic Zone](https://github.com/RedemptionDayZ/Info/wiki/Toxic-Zones)
-- [Virtual Garage](https://github.com/RedemptionUK/RedemptionWiki/wiki/Virtual-Garage)
+### Other Features 
 - [3D Printer](https://github.com/RedemptionUK/RedemptionWiki/wiki/3D-Printer)
 - [Bitcoin Mining](https://github.com/RedemptionDayZ/Info/wiki/Bitcoin-Mining)
 - [Quests](https://github.com/RedemptionDayZ/Info/wiki/Quests)
+- [Virtual Garage](https://github.com/RedemptionUK/RedemptionWiki/wiki/Virtual-Garage)
+- [Sleeping Bags](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sleeping-Bags)
+- [Advanced Groups](https://github.com/RedemptionUK/RedemptionWiki/wiki/Advanced-Groups)
+- [Health Items](https://github.com/RedemptionUK/RedemptionWiki/wiki/Health-Items)
+- [Vehicles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Vehicles)
+- [Armour System](https://github.com/RedemptionDayZ/Info/wiki/Armour-System)
+- [Ammo Chart](https://github.com/RedemptionDayZ/Info/wiki/Ammo-Chart)
+- [Collectables](https://github.com/RedemptionUK/RedemptionWiki/wiki/Collectables)
+- [Sellables](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sellables)
+- [Toxic Zone](https://github.com/RedemptionDayZ/Info/wiki/Toxic-Zones)
+- [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
+- [Money Making](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-Making)
+- [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems)
+
 
 > If you find any outdated information, please notify us in our discord. 
