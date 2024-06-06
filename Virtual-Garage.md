@@ -1,33 +1,68 @@
-Virtual garage is how we want our members to store their vehicles for over 8 hours. 
-Vehicles that are not interacted with until 8 hours, will despawn and compensation will not be given. 
+## Overview
+The Virtual Garage allows members to store their vehicles securely for over 8 hours. Vehicles not interacted with within this period will despawn, and no compensation will be given.
 
-## Steps to setup your Virtual Garage
+## Setting Up Your Virtual Garage
 
-1. Buy Garage kit at Altar, Pulkovo and Building Trader
-2. Go into your territory
-3. Take Garage kit in your hands
-4. Press Choose Placement and hold left click.
-![image](https://github.com/RedemptionDayZ/Info/assets/152442970/5c430bf7-e3e6-4c43-89f0-8b61b1e4892f)
-5. Set your PIN
-![image](https://github.com/RedemptionDayZ/Info/assets/152442970/9c0fc6fd-a96c-4aa8-8683-c96bd3cd6b93)
-6. Scroll Mouse wheel "Setup Spawn Area" and choose your location.
-![image](https://github.com/RedemptionDayZ/Info/assets/152442970/4a740c90-4a59-4854-b208-f62f42cfb1a2)
-7. Scroll till you find "Enable Spawn Area Cones" and enable
-![image](https://github.com/RedemptionDayZ/Info/assets/152442970/ef1025e1-5a7e-454a-b103-0d067fd95dcd)
+### Steps to Setup Your Garage
 
-## Functions of Garage
-![image](https://github.com/RedemptionDayZ/Info/assets/152442970/4091ba79-3324-4b91-b2d1-b934e4028394)
+1. **Purchase Garage Kit**
+   - Locations: Altar, Pulkovo, Klen and Black Market Trader
 
-In order to store your vehicle, you must have been the last one to drive it, and have the key inside your inventory.
+2. **Go to Your Territory**
+   
+3. **Prepare the Garage Kit**
+   - Take the Garage Kit in your hands.
 
-Virtual Garage has a lot of options, which is:
-Upgrading slots, Store Vehicle, Dump vehicles, Reset PIN, Sell Vehicle, Restore Vehicle, Pack Garage, Reset SpawnArea, Fuel and Repair your vehicle. 
+4. **Choose Placement**
+   - Press "Choose Placement" and hold the left click. <Br><Br>
 
-What you will be using most is:
-Store and Restore Vehicle. 
+    > <img src="https://github.com/RedemptionDayZ/Info/assets/152442970/5c430bf7-e3e6-4c43-89f0-8b61b1e4892f.png" width="400x500" />
 
-## Raiding
-The virtual garage is raidable, you can find "Garage Hack Tool" on the map, and use that to gain access to saved vehicles in the garage.
+5. **Set Your PIN** <Br><Br>
 
-## Support
-If you need additional support, please create a [Support Ticket](https://discord.com/channels/715233593475072080/715277974160670731/965686297547124877) in our discord.
+   > <img src="https://github.com/RedemptionDayZ/Info/assets/152442970/9c0fc6fd-a96c-4aa8-8683-c96bd3cd6b93.png" width="400x500" />
+  
+6. **Setup Spawn Area**
+   - Use the mouse wheel to select "Setup Spawn Area" and choose your desired location. <Br> <Br>
+
+   > <img src="https://github.com/RedemptionDayZ/Info/assets/152442970/4a740c90-4a59-4854-b208-f62f42cfb1a2.png" width="400x500" />
+
+7. **Enable Spawn Area Cones**
+   - Scroll to "Enable Spawn Area Cones" and enable it.
+
+## Garage Functions
+
+### Storing Your Vehicle
+- You must be the last person to drive the vehicle.
+- The vehicle key must be inside your inventory.
+
+
+### Commonly Used Functions
+- **Store Vehicle**
+- **Restore Vehicle**
+
+### Other Available Options
+The Virtual Garage offers a range of other options too:
+
+- **Upgrade Slots** 
+  - _Maximum of 8 slots_
+- **Dump Vehicles**
+- **Reset PIN**
+- **Sell Vehicle**
+- **Pack Garage**
+- **Reset Spawn Area**
+- **Fuel and Repair Vehicle**
+
+## Raiding the Virtual Garage
+
+- The Virtual Garage can be raided 24/7. 
+- Find a "Garage Hack Tool" on the map and use it.
+- This allows you to gain access to 1-2 stored vehicles within the garage.
+
+> <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/227d1349-650d-4b82-a2a5-03bcdeccf913.png" width="300x300" />
+
+## Summary
+
+Follow the setup steps carefully to ensure your Virtual Garage is functional. Remember to store your vehicle properly to prevent despawning, and be aware of the potential for raids.
+
+For further assistance, refer to the server's rules or make a ticket via our [Discord](https://discord.gg/reddayz).  
