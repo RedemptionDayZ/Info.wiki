@@ -4,7 +4,7 @@
 - [Trauma Dressing](#trauma-dressing)
 - [Naproxen Tablets](#naproxen-tablets)
 - [Adrenaline Stim](#adrenaline-stim)
-- [SalineBag+](#saline-bag)
+- [SalineBag+](https://github.com/RedemptionDayZ/Info/wiki/Health-Items#saline-bag-)
 - [IFAK](#ifak)
 - [AI-2](#ai-2)
 - [Medkit](#medkit)
@@ -18,7 +18,7 @@
 | [Trauma Dressing](#trauma-dressing)  | Stops all bleeding sources       | None                                                     |   1  |         2         | SZ  Trader            |
 | [Naproxen Tablets](#naproxen-tablets) | Roughly doubles player HP regen  | Does not heal if player over 75 HP (lasts 5 mins)        |   5  |        1.5        | SZ Trader             |
 | [Adrenaline Stim](#adrenaline-stim)  | Gives roughly 6x player HP regen | Player cannot go uncon with effect active (lasts 2 mins) |   1  |        1.5        | Medical T3      |
-| [SalineBag+](#saline-bag) | Gives playing 10HP instantly, along with ~ 30HP  over the course 2 minutes | Increased Blood Regen |   1  |        1       | SZ Trader      |
+| [SalineBag+](#SalineBag+) | Gives playing 10HP instantly, along with ~ 30HP  over the course 2 minutes | Increased Blood Regen |   1  |        1       | SZ Trader      |
 | [IFAK](#ifak)             | Gives 15 HP                      | None                       |   2  |         10        | SZ Trader             |
 | [AI-2](#ai-2)            | Gives 40 HP                      | None                         |   1  |         15        | BM              |
 | [Medkit](#medkit)           | Gives 50 HP                      | None                          |   1  |         15        | Medical T3 
@@ -85,7 +85,7 @@ Can be bought in SZ traders for 12,500 Rubles or found within medical locations 
 
 Can be found within medical locations in [Tiers 3](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns#loot-tier-map).
 
-# Saline Bag +
+# SalineBag+
 
 > Game Description: "A bag of saline solution with an IV set ready for infusion. Used to treat dehydration and accelerate blood regeneration."
 
