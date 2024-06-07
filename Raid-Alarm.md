@@ -28,13 +28,13 @@ Receive Alerts on Your Discord and In Game, when your base is under attack!
 
 1. **Setup on Discord**:
     - Open your Discord server.
-    - Create a new channel for alert messages or select an existing one.
+    - Create or select a channel to receive the raid announcements in
 2. **Webhook Creation**:
     - Edit the channel and go to Integrations.
-    - Click "New Webhook" or select an existing one.
+    - Click "New Webhook" 
 3. **Webhook Configuration**:
-    - Customize the Webhook with a name and icon.
-    - Copy the Webhook URL and paste it in-game using `CTRL + V` while editing the URL. <Br> <Br>
+    - Customize the Webhook with a name (_Redemption Raid Bot_)
+    - Copy the Webhook URL and paste it in-game using `CTRL + V` <Br> <Br>
 
 > <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/f4640705-b2b8-42da-ae56-19797fb761bf.png" width="500x500" />
 
