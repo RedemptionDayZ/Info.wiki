@@ -28,11 +28,16 @@
 - Heavy Breaching Charge is used for all tier doors / windows
 - Garage Hacking tool - Used to hack garages
 ##
-Tier 1 Door / Window = x1 Homemade or x1 Heavy Breach
 
-Tier 2 Door / Window = x2 Homemade or x1 Heavy Breach
-
-Tier 3 Door / Window = x1 Homemade & x1 Heavy Breach or x2 Heavy Breach
+BREACHING CHARGE/C4 RAID INFO
+Doors & Gates ONLY
+ - Tier 1 Door/Gate = 1HP
+ - Tier 2 Door/Gate = 2HP
+ - Tier 3 Door/Gate = 3HP
+ - Homemade Breaching Charge = 1DMG
+ - Heavy Breaching Charge (C4) = 2DMG
+ - Homemade Breaching Charge = 9 minutes
+ - Heavy Breaching Charge (C4) = 7 minutes
 
 **Multiple C4 can be placed at one time**
 ##
