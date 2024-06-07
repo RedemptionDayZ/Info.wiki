@@ -114,7 +114,8 @@ See image below for what we allow:
  - Bases may be built on lakes/rivers/ponds but must have foot access from the ground
  - x1 unsupported floor panel is allowed, anything over MUST have support
 
-These rules, unless otherwise specified, apply to all base types, including sky bases, mushroom bases or anything similar, if in doubt please contact staff to verify.
+
+If unsure about any of these rules, Please reach out to the staff team via a ticket in discord. 
 
 If your base is deemed to be illegal and we can reach you via Discord, you will be given 48 hours to adjust your base, if you ignore this warning, the illegal parts will be deleted regardless of whether it leaves your base open or not.
 
