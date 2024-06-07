@@ -79,39 +79,36 @@ See image below for what we allow:
 
 ## Base Building Rules
 
-- All bases must have a support frame/structure
-  - Nothing can be floating
-  - ANYTHING overhanging by more than 1 tile must be supported
-  - Use supports where possible (if in doubt speak to a staff member)
-  - No mushroom or sky bases 
-  - Bases must be realistic and they must adhere to the laws of gravity
-  - Bases must be built without the use of Toe Peaks/Sniper Peaks/Floorhatch Peaks/Mesh Peaks or anything similar
-
-- No build zones (no building or base items here - These can and will be deleted without warning)
-  - 500m around the NW Auto, Heli and Building Traders
-  - 500m around The Reservation Bank
-  - 50m of any ATM's
-  - 1,000m from Pulkovo, Altar, Klen & Black Market traders
-  - Event spawns, please confirm your location with staff if unsure!!
-- NO base building or blocking of roads and bridges
-- NO stacking walls, tents or items 
-- No blocking military spawns with bases
-- No use of unraidable objects such as, but not exclusive to tents, lockers or storage items to block doorways or entrances or to hide loot (all 
-   unraidable objects will be deleted without prior warning)
-  - This includes doors/gates that have been placed backwards 
-- DO NOT block tent doors with walls - Minimum 5 metre gap
-- Doors must be at least 3 metres apart from each other
-  - You must be able to lay down and do a 360 without glitching through walls
-- All loot must be accessible by raiding up to a maximum of 12 doors/gates (any in excess will be removed without warning)
-- Maximum of 16 codelocks per base
-  - 12 codelocks for doors/gates
-  - 4 codelocks for tents
-- Bases must not be built to abuse animations and prevent raids
-     - If a player has to crawl/jump/crouch through walkways
-- Bases must not exceed this limit of tiles:
-  - 30 tiles for free standing 
-  - 20 tiles for adding additions to a pre-existing structure
-  - Any bases deemed a server fps drain will be reduced without warning.
+Free Standing Bases:
+ - Bases can be built however you wish as long as they fall within your plotpole radius
+ - When you are no longer able to build, you have reached your plotpole radius
+ - If you try to move your flag, anything outside the plotpole radius will despawn
+Pre-existing Structure Base Building:
+ - Bases built in existing buildings may not exceed more than 2 floors above the roof
+ - They also must adhere to the plotpole radius limit to avoid despawning (as above)
+Basic Base Building:
+ - You must be able to lay down and do a 360 between hallways without glitching through a wall
+ - When building your base just test it yourself, if you cant 360, its illegal
+ - No stacking walls, tents or base build items
+ - No blocking tent doors with walls - Players width minimum
+ - All loot must be accessible by raiding (any un-raidable walls/tents hiding loot or blocking entrances will be deleted)
+ - Bases must be built without the force of animation use (vaulting/climbing etc)
+ - Bases built around ladders must not have doors/gates/windows facing the ladder
+ - Bases that have direct line of sight of militaries, events or traders must not use windows facing these
+ - All peaks must be shoulder height or above
+ - Any unfair advantages are not permitted (elevated peaks/mesh peaks/frame peaks etc.)
+ - Creating traps in your base, barbed wire traps or parkour access is not permitted
+ - No blocking main roads/bridges
+CodeLocks:
+ - Maximum of x16 code locks per base
+ - x12 code locks for doors/gates
+ - x4 code locks for tents
+ - Do not share your base codes with other clans/groups/players
+ - No comp will be offered for any loss under these circumstances
+Bases must be realistic and they must adhere to the laws of gravity
+ - No sea bases or sky bases
+ - Bases may be built on lakes/rivers/ponds but must have foot access from the ground
+ - x1 unsupported floor panel is allowed, anything over MUST have support
 
 These rules, unless otherwise specified, apply to all base types, including sky bases, mushroom bases or anything similar, if in doubt please contact staff to verify.
 
