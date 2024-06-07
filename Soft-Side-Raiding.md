@@ -12,7 +12,6 @@ On **Redemption**, we have implemented softside raiding. Take advantage of poorl
 
   ![image](https://github.com/RedemptionDayZ/Info/assets/157832761/a26a5c5c-1484-4a18-8cf0-b03f3bb9f11c)
 
-> Note: Doors, gates and floor/roof hatches cannot be soft-side raided. 
 
 ## 
 ## Examples of Secure Bases
