@@ -71,15 +71,18 @@ ATTACKING / DEFENDING
 
 Soft Side raids are exempt from the 45 minute rule 
  - If you log in and you notice your base has been softsided you cannot re-build until you have cleared out your entire base
+
 Base owners cannot log out with their gear whilst actively being raided, this is Combat Logging 
  - Protect your loot/base or F11 before leaving the game
  - This rule also applies to raiders/attackers, you are not allowed to log off inside an enemies base unless it is a restart
+
 Raiding needs to be done in a realistic way 
  - No item stacking/use of floating objects can be used
  - No use of glitches (dismantling through walls, accessing tents, vaulting/crawling through any kind of window)
  - Windows in vanilla buildings are always considered "open" - DO NOT use as entry point
  - One player boosts only, vehicles may also be used
  - Arming a C4 in a heli is considered as unrealistic
+
 No griefing bases 
  - This includes but is not exclusive to:
  - Dismantling structures you are not planning on taking
@@ -88,6 +91,7 @@ No griefing bases
  - Taking over other clans/groups bases is disabled
  - You are not allowed to attach CodeLocks in other clans/groups bases
  - Do not block players in bases using vehicles
+
 Players must contact an admin during a raid if:
  - You are unable to place a C4 or Homemade Breaching Charge on a Door / Floor/Roof hatch
  - If you notice Illegal parts in the base
