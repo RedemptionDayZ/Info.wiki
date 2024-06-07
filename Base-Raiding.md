@@ -3,11 +3,11 @@
 ### Crafting C4
 
 **Homemade Breaching Charge** <br>
-<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/da03e629-3b34-47a6-8eb7-8a3b55d8df92.png" width="250x250" />
+> <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/da03e629-3b34-47a6-8eb7-8a3b55d8df92.png" width="250x250" />
 
 **Heavy Breaching Charge** <br>
 
-<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/d5c16320-1fc3-4e72-a154-99e446ba4562.png" width="250x250" />
+> <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/d5c16320-1fc3-4e72-a154-99e446ba4562.png" width="250x250" />
 
 ##
 
@@ -24,8 +24,8 @@
 
 - Raiding Hacksaw is used for Locked Tents
 - Raiding Lockpick is used to raid locked Vehicles
-- Homemade Breaching Charge is used for all tier doors / windows
-- Heavy Breaching Charge is used for all tier doors / windows
+- Homemade Breaching Charge is used for all tier doors
+- Heavy Breaching Charge is used for all tier doors 
 - Garage Hacking tool - Used to hack garages
 ##
 
