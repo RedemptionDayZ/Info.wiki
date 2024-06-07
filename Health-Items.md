@@ -4,6 +4,7 @@
 - [Trauma Dressing](#trauma-dressing)
 - [Naproxen Tablets](#naproxen-tablets)
 - [Adrenaline Stim](#adrenaline-stim)
+- [SalineBag+](#saline-bag)
 - [IFAK](#ifak)
 - [AI-2](#ai-2)
 - [Medkit](#medkit)
@@ -14,10 +15,11 @@
 # Overview / Quick Ref
 | Item             | Healing Ability                  | Conditions                                               | Uses | Time to apply (s) | Acquisition     |
 |------------------|----------------------------------|----------------------------------------------------------|:----:|:-----------------:|-----------------|
-| [Trauma Dressing](#trauma-dressing)  | Stops all bleeding sources       | None                                                     |   1  |         2         | SZ              |
-| [Naproxen Tablets](#naproxen-tablets) | Roughly doubles player HP regen  | Does not heal if player over 75 HP (lasts 5 mins)        |   5  |        1.5        | SZ              |
+| [Trauma Dressing](#trauma-dressing)  | Stops all bleeding sources       | None                                                     |   1  |         2         | SZ  Trader            |
+| [Naproxen Tablets](#naproxen-tablets) | Roughly doubles player HP regen  | Does not heal if player over 75 HP (lasts 5 mins)        |   5  |        1.5        | SZ Trader             |
 | [Adrenaline Stim](#adrenaline-stim)  | Gives roughly 6x player HP regen | Player cannot go uncon with effect active (lasts 2 mins) |   1  |        1.5        | Medical T3      |
-| [IFAK](#ifak)             | Gives 15 HP                      | None                       |   2  |         10        | SZ              |
+| [SalineBag+](#saline-bag) | Gives playing 10HP instantly, along with ~ 30HP  over the course 2 minutes | Increased Blood Regen |   1  |        1       | SZ Trader      |
+| [IFAK](#ifak)             | Gives 15 HP                      | None                       |   2  |         10        | SZ Trader             |
 | [AI-2](#ai-2)            | Gives 40 HP                      | None                         |   1  |         15        | BM              |
 | [Medkit](#medkit)           | Gives 50 HP                      | None                          |   1  |         15        | Medical T3 
 | [First Aid Case](#FirstAidCase)            | Gives 75 HP                      | None                         |   1  |         30        | Toxic T4             |
@@ -83,6 +85,28 @@ Can be bought in SZ traders for 12,500 Rubles or found within medical locations 
 
 Can be found within medical locations in [Tiers 3](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns#loot-tier-map).
 
+# Saline Bag +
+
+> Game Description: "A bag of saline solution with an IV set ready for infusion. Used to treat dehydration and accelerate blood regeneration."
+
+<p float="left">
+  <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/5361eb22-11b7-4fdc-9f87-2464e5097736.png" height="300"/>
+  <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/1db4b47e-41f6-431b-9bf3-23e0ede1ba35.png" width="300x700"/> 
+</p>
+
+## Details
+
+- Single use
+- Lasts 2 minutes
+- Increases player health by 10 HP instantly
+- Over the next 2 minutes health will increase by 20-30 HP
+- Blood Regeneration is boosted
+- Hydration Levels are boosted
+
+## Acquisition
+
+Can be bought in SZ traders for 5,000 Rubles
+
 # IFAK
 
 > Game Description: "Individual First Aid Kit (IFAK) takes 10 seconds to apply and heals the player 15 HP"
@@ -135,7 +159,7 @@ Can be found within medical locations in [Tiers 3](https://github.com/Redemption
 
 > Game Description: "Takes 30 seconds to apply and gives the player 75 HP
 
-![First Aid Case](https://github.com/RedemptionDayZ/Info/assets/157832761/a8da6f72-b02b-4d26-9467-572a702c0850)
+<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/16b5e1b0-51ce-47b0-9285-d7b2f0216b8a.png" width="350x700"/> 
 
 ## Details
 
