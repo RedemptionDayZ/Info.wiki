@@ -33,10 +33,10 @@
    - Turn on the Coin Mining Rig.
 
 ### Mining Times:
-- **10x GPU1**: Mining time is 3 hours.
-- **10x GPU2**: Mining time is 2.5 hours.
-- **10x GPU3**: Mining time is 2 hours.
-- **Mixed GPUs**: Mining time is 3 hours regardless of the combination.
+- **10x GPU1**: Mining time is 75 Minutes.
+- **10x GPU2**: Mining time is 60 Minutes. 
+- **10x GPU3**: Mining time is 45 Minutes.
+- **Mixed GPUs**: Mining time is 75 Minutes regardless of the combination.
 
 
 > ### Important Notes:
