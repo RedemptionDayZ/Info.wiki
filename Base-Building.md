@@ -75,7 +75,7 @@ These restrictions are enforced to ensure a balanced and competitive environment
 
 See image below for what we allow:
 
-> <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/fe20dc5d-865e-4c6b-86aa-b681d1d39147.png" width="500x500" />
+> <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/b27e236d-d979-45e2-9fe9-766f4c84fd20.png" width="700x700" />
 
 ## Base Building Rules
 
