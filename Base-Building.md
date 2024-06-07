@@ -47,7 +47,7 @@ To operate the cement mixer, you need 2 bags of concrete mix, a car/truck batter
 
 ### Cement mixer locations 
 
-- Chenro 
+- Cherno 
 - Elektro 
 - Severograd 
 - Tolponiki 
@@ -79,16 +79,16 @@ See image below for what we allow:
 
 ## Base Building Rules
 
- Free Standing Bases:
+**Free Standing Bases:**
  - Bases can be built however you wish as long as they fall within your plotpole radius
  - When you are no longer able to build, you have reached your plotpole radius
  - If you try to move your flag, anything outside the plotpole radius will despawn
 
- Pre-existing Structure Base Building:
+ **Pre-existing Structure Base Building:**
  - Bases built in existing buildings may not exceed more than 2 floors above the roof
  - They also must adhere to the plotpole radius limit to avoid despawning (as above)
 
- Basic Base Building:
+ **Basic Base Building:**
  - You must be able to lay down and do a 360 between hallways without glitching through a wall
  - When building your base just test it yourself, if you cant 360, its illegal
  - No stacking walls, tents or base build items
@@ -102,21 +102,19 @@ See image below for what we allow:
  - Creating traps in your base, barbed wire traps or parkour access is not permitted
  - No blocking main roads/bridges
 
- CodeLocks:
+ **CodeLocks:**
  - Maximum of x16 code locks per base
  - x12 code locks for doors/gates
  - x4 code locks for tents
  - Do not share your base codes with other clans/groups/players
  - No comp will be offered for any loss under these circumstances
 
- Bases must be realistic and they must adhere to the laws of gravity:
+ **Bases must be realistic and they must adhere to the laws of gravity:**
  - No sea bases or sky bases
  - Bases may be built on lakes/rivers/ponds but must have foot access from the ground
  - x1 unsupported floor panel is allowed, anything over MUST have support
 
 
 If unsure about any of these rules, Please reach out to the staff team via a ticket in discord. 
-
-If your base is deemed to be illegal and we can reach you via Discord, you will be given 48 hours to adjust your base, if you ignore this warning, the illegal parts will be deleted regardless of whether it leaves your base open or not.
 
 If your base is deemed to be illegal and we can reach you via Discord, you will be given 48 hours to adjust your base, if you ignore this warning, the illegal parts will be deleted regardless of whether it leaves your base open or not.
