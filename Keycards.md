@@ -18,7 +18,7 @@
 | **TIER 2** | Kotovo, Troitskoe, Zelenogorsk & NEAF | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/148740c4-b647-403b-82ea-a9f23ad579c5.png" width="100x100" />| 
 | **TIER 3**| NWAF, Bashanya & VMC | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/dfc9fabc-7bbd-40c1-b98a-10f866e7fb6a.png" width="100x100" />| 
 | **TIER 4**| Tisy | Tier 4 Weapons |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/782ac06a-88b0-4d85-b03f-7945b2653874.png" width="100x100" />| 
-| **TIER 5**| Tisy Toxic  | High Tier Weapons & Raid Tools |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/d56a0f9d-0a5b-44b2-ac11-817dd4d80752.png" width="100x100" />| 
+| **TIER 5** (TOXIC) | Tisy Toxic  | High Tier Weapons & Raid Tools |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/d56a0f9d-0a5b-44b2-ac11-817dd4d80752.png" width="100x100" />| 
 
 > For exact locations see the map below
 
