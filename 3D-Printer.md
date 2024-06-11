@@ -11,14 +11,6 @@ To use the 3D Printer, you will need:
 - **USB Stick**
 - **Printer Filament**
 - **Power Source**
-  - Can be either:
-    - **Power Generator**
-    - **Jerrycan (Gasoline)**
-    - **Cable Reel**
-    - **Spark Plug**
-    
-  - **OR**
-
  
        - **Car / Truck Battery**
        - **Metal wire**
