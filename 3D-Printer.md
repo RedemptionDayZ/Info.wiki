@@ -12,8 +12,8 @@ To use the 3D Printer, you will need:
 - **Printer Filament**
 - **Power Source**
 
-      - **Car / Truck Battery**
-      - **Metal wire**
+       **Car / Truck Battery**
+       **Metal wire**
 
 ### Obtaining Components
 
