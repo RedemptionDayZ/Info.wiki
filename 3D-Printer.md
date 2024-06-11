@@ -11,9 +11,8 @@ To use the 3D Printer, you will need:
 - **USB Stick**
 - **Printer Filament**
 - **Power Source**
- 
-       - **Car / Truck Battery**
-       - **Metal wire**
+      - **Car / Truck Battery**
+      - **Metal wire**
 
 ### Obtaining Components
 
