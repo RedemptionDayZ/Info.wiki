@@ -1,4 +1,4 @@
-# Quests
+# Quests   Are Removed for now till a Later Date
 
 Redemption features unique quests that allow survivors to earn high tier awards for completing them. You can select which quests you want to begin at one of the three quests NPC's, located at Pulk Trader, Klen Trader and Altar Trader. 
 
