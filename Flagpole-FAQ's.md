@@ -14,7 +14,7 @@
 
 Flagpoles are used to claim territory to stop other players from being able to build near you. 
 
-The flag radius on Redemption is ~ 15 meters. 
+The flag radius on Redemption is ~ 25 meters. 
  > Note: Anything built outside of this radius will despawn!
 
 
