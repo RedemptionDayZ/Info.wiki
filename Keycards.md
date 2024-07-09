@@ -2,7 +2,7 @@
 
 **Usage:** These keycards are used to access special areas and locked doors around the map.
 
-**Spawn Location:** Keycards are hidden within the teddy bears scattered throughout map of Chernarus.
+**Spawn Location:** Keycards can be found in server events and are hidden within the teddy bears scattered throughout map of Chernarus.
 
 > <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/8751b4c5-96a3-4ec5-adf3-8b677a44eacc.png" width="200x200" />
 >
@@ -28,6 +28,3 @@
  <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/84e836e7-899f-4945-a84a-7d1e9cf68373.png" width="800x800" />
 
 
-## 
-
-# More info regarding keycards coming soon!
