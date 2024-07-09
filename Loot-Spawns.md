@@ -2,7 +2,8 @@ Redemption has a tiered loot system, much like vanilla DayZ. The map below detai
 
 ## Loot Tier Map
 
-![image](https://github.com/RedemptionDayZ/Info/assets/104414201/8b684e6a-93d2-4a33-b17b-09522e7b5cea)
+
+![Loot Map Update](https://github.com/RedemptionDayZ/Info/assets/157832761/83b3bc68-57b2-4a9c-b8c2-8cf8b15e7833)
 
 
 ## Helpful Loot
