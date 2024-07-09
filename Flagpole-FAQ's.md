@@ -28,11 +28,8 @@ Anyone in your group will be automatically added to the flag!
 
 ### Dismantling Flagpoles
 
-To dismantle/move your Territory Flag Pole you need to open a ticket via the discord ticket tool.
+To dismantle/move your Territory Flag Pole you need to open a [Support Ticket](https://discord.com/channels/715233593475072080/1188444123720593480) in our discord.
 
-
-
-> <img src="https://imgur.com/7sw3xfm.png" width="700x700" /> 
 
 
 > ### Disclaimer: You cannot craft a flag pole kit, it has to be bought at any Safezone, Builder or the Black Market Trader.
