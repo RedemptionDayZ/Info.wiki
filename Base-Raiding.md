@@ -1,61 +1,47 @@
-## Raid Tools
+## Raiding Details
+
+| Raid Tool| Details | Raid Time | Spawns | Preview | 
+| :-: | :-: | :-: | :-: | :-: |
+| Homemade Breaching Charge| Used to raid all tier doors <Br>  _(See [here](#C4-Damages) for more info regarding C4)_ | 9 minutes | `Industrial` `military` `Server Events`| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/7889629a-ab61-4586-97ef-e72029b2fe4e.png" width="150x150"/> | 
+| Heavy Breaching Charge| Used to raid all tier doors <Br>  _(See [here](#C4-Damages) for more info regarding C4)_  | 7 minutes| `Industrial` `military` `Server Events` | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/082d6eec-2bef-4fd7-a030-4f9c262b3e73.png" width="200x200" />| 
+| Raid Lockpick | Used to raid locked Vehicles | 10 minutes| `Classified` | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/d751993c-1773-4747-afdf-05dcbd1a1355.png" width="150x150" /> | 
+| Raid Hacksaw | Used to raid locked Tents | 10 minutes | `Farm` `Industrial` - `All tiers`| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/7c742573-7564-4761-b97d-04572ce6b3c2.png" width="200x200" /> | 
+| Garage Hacking Tool | Used to hack garages | 10 minutes | `Industrial` `Farm` `Town` `Village` -  `All tiers`| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/227d1349-650d-4b82-a2a5-03bcdeccf913.png" width="170x175" /> | 
+
+##
 
 ### Crafting C4
+| Homemade Breaching Charge| Heavy Breaching Charge|
+| :-: | :-: |
+| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/da03e629-3b34-47a6-8eb7-8a3b55d8df92.png" width="300x300" />| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/d5c16320-1fc3-4e72-a154-99e446ba4562.png" width="300x300" /> |
 
-**Homemade Breaching Charge** <br>
-> <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/da03e629-3b34-47a6-8eb7-8a3b55d8df92.png" width="250x250" />
+## 
 
-**Heavy Breaching Charge** <br>
+### C4 Damages 
 
-> <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/d5c16320-1fc3-4e72-a154-99e446ba4562.png" width="250x250" />
-
-##
-
-### Spawning
-
-- Hacksaw found anywhere on map
-- Lockpick found anywhere on map
-- Homemade & Heavy Breaching Charge components can be found across industrial, military or events
-- Garage Hacking Tool found anywhere on map
-
-##
-
-### Details
-
-- Raiding Hacksaw is used for Locked Tents
-- Raiding Lockpick is used to raid locked Vehicles
-- Homemade Breaching Charge is used for all tier doors
-- Heavy Breaching Charge is used for all tier doors 
-- Garage Hacking tool - Used to hack garages
-##
-
-BREACHING CHARGE/C4 RAID INFO
-Doors & Gates ONLY
  - Tier 1 Door/Gate = 1HP
  - Tier 2 Door/Gate = 2HP
  - Tier 3 Door/Gate = 3HP
  - Homemade Breaching Charge = 1DMG
  - Heavy Breaching Charge (C4) = 2DMG
- - Homemade Breaching Charge = 9 minutes
- - Heavy Breaching Charge (C4) = 7 minutes
 
-**Multiple C4 can be placed at one time**
+
+> ### Important notes: 
+> - **Multiple C4 can be placed at one time**
+> - **Only Doors, Gates & Hatches can be raided**
+
 ##
 
-## Garage/Vehicle Raiding 
 
-- Garages will now take 10 minutes to raid
-- Vehicles will spawn locked
-- You will need a Raid Lockpick to open the vehicle
-- Raid Lockpick will take 10 minutes (change dependant)
-
-## Raid Schedule
+### Raid Schedule
 
 - We have Raid Schedule on Redemption, which means bases are only c4 raidable from Friday 4pm UK time till 12am on Sunday midnight.
 
 - Vehicle, Garage and soft-side raiding is 24/7.
 
-## Raiding Rules
+##
+
+### Raiding Rules
 
  - A raid starts when the first C4 has been placed on the door
  - Once a door has been destroyed, the defenders cannot build anything inside their base for 45 minutes
