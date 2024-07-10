@@ -45,7 +45,6 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Ammo Chart](https://github.com/RedemptionDayZ/Info/wiki/Ammo-Chart)
 - [Collectables](https://github.com/RedemptionUK/RedemptionWiki/wiki/Collectables)
 - [Sellables](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sellables)
-- [Auto Storage](https://github.com/RedemptionDayZ/Info/wiki/Auto-storage)
 - [Toxic Zone](https://github.com/RedemptionDayZ/Info/wiki/Toxic-Zones)
 - [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
 - [Money Making](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-Making)
