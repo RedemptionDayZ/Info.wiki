@@ -8,11 +8,18 @@
 
 > Note: When storing your vehicle in your [Virtual Garage](https://github.com/RedemptionUK/RedemptionWiki/wiki/Virtual-Garage), you will have to re-enter your code.  
 
-## Helicopter List
+## Helicopters
 
- - At Redemption we use two different types of Helicopters, these being SIBNIC/Nightwolf Helis and Red Falcon Helis. 
+At Redemption, we exclusively use **Red Falcon Helis**. 
 
-    - These can be bought at the Heli Trader in **NWAF**.
+### Where to Buy
+
+You can purchase Red Falcon Helis at the **Heli Trader in NWAF (North West Airfield)**. 
+
+### Tutorial
+
+New to flying or need a refresher? Check out this tutorial on how to fly Red Falcon Helis: [Watch the tutorial](https://www.youtube.com/watch?v=tryoHZlXesY). This video will guide you through the basics to ensure you fly safely and effectively.
+
 
 ### Red Falcon Helicopters
 | Name | Seats | Storage Slots | Preview | Codelockable <br>(Yes / No)|
@@ -22,15 +29,7 @@
 | EC135 | 12 | 800<br><br> |<img src="https://imgur.com/AwPcquk.png" width="300x400" />| Yes |
 | Blackhawk | 12 | 800<br><br>|<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Blackhawk.png" width="300x400" />| Yes |
 
-### SIBNIC Heli's 
 
-| Name | Seats | Storage Slots | Preview | Codelockable <br>(Yes / No)|
-| :-: | :-: | :-: | :-: |:-: |
-| MH6 Little Bird | 4 | 500 <br><br> |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/00b29ae7-3909-4634-8c91-61f58510c767.png" width="300x400" />| No <br><br> _Can buy car key from all traders_ |
-| EC-135 | 6 | 800 <br><br> |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/7555450d-b73d-4a7f-932e-2ae673b7dac0.png" width="300x400" />| No <br><br> _Can buy car key from all traders_ |
-| SWAT Helicopter | 5 | 800 <br><br> |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/4093149b-35eb-4f0c-9c73-151b7a946655.png" width="300x400" />| No <br><br> _Can buy car key from all traders_ |
-| UH1D| 6 | 800 <br><br> |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/8c14ebca-c65d-4553-ae5a-53bbd6d34711.png" width="300x400" />| No <br><br> _Can buy car key from all traders_ |
-| BlackHawk - UH-60| 10 | 800 <br><br> |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/ca518610-3fe5-44c3-9178-a9906939bf24.png" width="300x400" />| No <br><br> _Can buy car key from all traders_ |
 
 ## Civilian Vehicles
 
