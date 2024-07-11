@@ -1,27 +1,20 @@
 
 # Vests 
 
-### Tier 1 
-
-| Vest Type | Attachment Slots | Protection Value |  Preview |
-| :-: | :-: | :-: | :-: | 
-| Stab Vest |  4 grenades | 35% Damage Reduction | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/0a08cbff-55e9-4b57-b0c5-3e3bd5a45f6a.png" width="300x400" /> |
-| Press Vest |  24 item slots, 4 grenades | 35% Damage Reduction | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/22188ed3-b359-4c53-b233-82175165f955.png" width="300x400" /> |
-
-### Tier 2
+### Tier 1
 
 | Vest Type | Attachment Slots | Protection Value |  Preview |
 | :-: | :-: | :-: | :-: | 
 | Plate Carrier Vest| Holster, Pouches, 4 grenades | 65% Damage Reduction | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/2622eb08-b707-43ac-9adb-efeb57e6836d.png" width="300x400" /> |
 
-### Tier 3
+### Tier 2
 
 | Vest Type | Attachment Slots | Protection Value |  Preview |
 | :-: | :-: | :-: | :-: | 
 | Tactical Vest | Holster, Pouches, and Canteen | 77% Damage Reduction | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/549516fd-3045-4e1a-a8a1-e6396fb14c8e.png" width="300x400" /> |
 
 
-### Tier 4 
+### Tier 3 
 
 | Vest Type | Attachment Slots | Protection Value |  Preview |
 | :-: | :-: | :-: | :-: | 
