@@ -25,7 +25,6 @@
 
 ## KeyCard Location Map
 
- <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/af67ebb5-f392-408b-8aaf-5d5c80d2d653.png" width="1500x1500" />
-
+ <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/70ec3adc-a92b-4c48-8a57-22de08e7d3c7.png" width="1500x1500" />
 
 
