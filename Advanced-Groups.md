@@ -51,10 +51,9 @@ However for each member you add, your maximum limit will increase by 25,000. So 
 
 | **Level** |  **Cost** | **Clan Size** | **Subgroup Size**  | **Number of Subgroups** | **Group Marker Limit** |
 | :-------: | --------: | :-----------: | :----------------: | :------------------:    | :--------------------: |
-|     0     |         0 |       8       |         6          |          3              |           10           |
-|     1     |   250,000 |       10      |         6          |          4              |           15           |
-|     2     |   500,000 |       14      |         6          |          5              |           20           |
-|     3     |   750,000 |       18      |         6          |          6              |           25           |
+|     0     |         0 |       6       |         5          |          3              |           10           |
+|     1     |   150,000 |       7      |         5          |          4              |           15           |
+|     2     |   250,000 |        8     |         5          |          5              |           20           |
 
 ### Group Ranks
 
