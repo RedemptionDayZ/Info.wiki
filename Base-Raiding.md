@@ -8,14 +8,14 @@
 | Raid Hacksaw | Used to raid locked Tents | 10 minutes | `Farm` `Industrial` - `All tiers`| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/69c0adb8-2093-4f51-844b-63ec282b8949.png" width="200x200" /> | 
 | Garage Hacking Tool | Used to hack garages | 10 minutes | `Industrial` `Farm` `Town` `Village` -  `All tiers`| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/dda9b3ea-8e26-43f0-bebc-c5c2f236232d.png" width="170x175" /> | 
 
-##
+***
 
 ### Crafting C4
 | Homemade Breaching Charge| Heavy Breaching Charge|
 | :-: | :-: |
 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/da03e629-3b34-47a6-8eb7-8a3b55d8df92.png" width="300x300" />| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/d5c16320-1fc3-4e72-a154-99e446ba4562.png" width="300x300" /> |
 
-## 
+***
 
 ### C4 Damages 
 
@@ -30,7 +30,7 @@
 > - **Multiple C4 can be placed at one time**
 > - **Only Doors, Gates & Hatches can be raided**
 
-##
+***
 
 
 ### Raid Schedule
@@ -39,7 +39,7 @@
 
 - Vehicle, Garage and soft-side raiding is 24/7.
 
-##
+***
 
 ### Raiding Rules
 
