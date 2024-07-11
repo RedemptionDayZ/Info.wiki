@@ -13,18 +13,19 @@
 
 | Keycard Level | Locations | Loot | Preview | 
 | :-: | :-: | :-: | :-: |
-| **BUILDING**| Berezino, Solnichy, Elektrogorsk, Chernogorsk, Severograd & Novaya Petrovka  | Building Supplies |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/59f33176-b2c0-4a08-a793-e6b2e121cb44.png" width="100x100" />| 
-| **TIER 1** | NEAF, Berezino Military, Balota & Pavlovo | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/c210e438-9ac9-4976-a301-29070d746561.png" width="100x100" />| 
-| **TIER 2** | Kotovo, Troitskoe, Zelenogorsk & NEAF | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/148740c4-b647-403b-82ea-a9f23ad579c5.png" width="100x100" />| 
-| **TIER 3**| NWAF, Bashanya & VMC | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/dfc9fabc-7bbd-40c1-b98a-10f866e7fb6a.png" width="100x100" />| 
-| **TIER 4**| Tisy | Tier 4 Weapons |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/782ac06a-88b0-4d85-b03f-7945b2653874.png" width="100x100" />| 
-| **TIER 5** (TOXIC) | Tisy Toxic  | High Tier Weapons & Raid Tools |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/d56a0f9d-0a5b-44b2-ac11-817dd4d80752.png" width="100x100" />| 
+| **BUILDING**| Gvozbno, VMC | Building Supplies |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/2d48ff34-05e7-4a88-bd7a-5206a5770c20.png" width="300x300" />| 
+| **TIER 2** | Zelenogorsk Military, NEAF | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/99b15968-5319-420a-b26d-b4d5bc10f74a.png" width="300x300" />| 
+| **TIER 3** | Lopatino, Black Market | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/d3e91bb0-49be-4faf-8a08-29458811fb86.png" width="300x300" />| 
+| **TIER 4**|  Bashanya Jail | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/c0a2346f-afe6-4aa0-84ed-76e460a0583d.png" width="300x300" />| 
+| **TIER 5**| Tisy HQ | Tier 4 Weapons |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/5be9d083-aaea-4293-989c-58f468c01dcd.png" width="300x300" />| 
+| **TIER 6** (TOXIC) | Tisy Toxic  | High Tier Weapons & Raid Tools |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/b07c371c-dc28-40b4-801d-517d49438da4.png" width="300x300" />| 
 
 > For exact locations see the map below
 
 
 ## KeyCard Location Map
 
- <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/84e836e7-899f-4945-a84a-7d1e9cf68373.png" width="800x800" />
+ <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/af67ebb5-f392-408b-8aaf-5d5c80d2d653.png" width="1500x1500" />
+
 
 
