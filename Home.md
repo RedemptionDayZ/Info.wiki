@@ -34,7 +34,6 @@ This wiki was created to help new and experienced DayZ players understand the ec
 ### Other Features 
 - [3D Printer](https://github.com/RedemptionUK/RedemptionWiki/wiki/3D-Printer)
 - [Bitcoin Mining](https://github.com/RedemptionDayZ/Info/wiki/Bitcoin-Mining)
-- [Quests](https://github.com/RedemptionDayZ/Info/wiki/Quests)
 - [Raid Alert System](https://github.com/RedemptionDayZ/Info/wiki/Raid-Alarm)
 - [Virtual Garage](https://github.com/RedemptionUK/RedemptionWiki/wiki/Virtual-Garage)
 - [Sleeping Bags](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sleeping-Bags)
@@ -43,7 +42,6 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Vehicles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Vehicles)
 - [Armour System](https://github.com/RedemptionDayZ/Info/wiki/Armour-System)
 - [Ammo Chart](https://github.com/RedemptionDayZ/Info/wiki/Ammo-Chart)
-- [Collectables](https://github.com/RedemptionUK/RedemptionWiki/wiki/Collectables)
 - [Sellables](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sellables)
 - [Toxic Zone](https://github.com/RedemptionDayZ/Info/wiki/Toxic-Zones)
 - [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
