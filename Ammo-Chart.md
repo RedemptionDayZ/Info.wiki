@@ -6,7 +6,7 @@ On **Redemption**, we believe in taking your DayZ experience to the next level! 
 
 ## Ammo Damage Table
 
-| Bullet Caliber | STK w/ Tier 2 Vest (50m) |  STK w/ Tier 3 Vest (50m) | STK w/ Tier 4 Vest (50m)| Preview
+| Bullet Caliber | STK w/ Tier 1 Vest (50m) |  STK w/ Tier 2 Vest (50m) | STK w/ Tier 3 Vest (50m)| Preview
 | :-: | :-: | :-: | :-: | :-: |
 | .22 | 15 | 25 | 30 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/9df344d7-9edc-4dfc-bc55-d7cf2f2a724e.png" width="70x70" />
 | .45 ACP | 7 | 12 | 14 | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/2874dc88-7e6d-4dfa-981e-e0a37f2f8c77.png" width="70x70" />
