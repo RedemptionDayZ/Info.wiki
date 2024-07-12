@@ -29,7 +29,7 @@ To use the 3D Printer, you will need:
 | **RED**| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/6b8a541f-fa69-4344-b684-74592f7e78bb.png" width="75x75" /> |  Tappers | 
 | **PINK**| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/213e2c1b-8ebe-4909-8f4f-39007b113b5a.png" width="75x75" /> | Suppressors | 
 | **BLACK** | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/2b2d28b1-db8a-4a68-82f0-5f2758188eb8.png" width="90x90" />  | Armour, Helmets | 
-| **GREEN** | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/86cf759a-4ec5-4f4b-a4d5-400e3d7983e4.png" width="85x85" /> | Lower Tier Weapons | 
+| **GREEN** | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/86cf759a-4ec5-4f4b-a4d5-400e3d7983e4.png" width="85x85" /> | 308 AR's/Snipers | 
 | **YELLOW** | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/c8b886fb-ccb4-4b50-b449-12f924c09bd8.png" width="80x80" /> | Raid Tools | 
 | **BLUE** | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/0d0ec372-943e-418f-9fd6-3e4191fad814.png" width="80x80" /> | Building Tools, Supplies | 
 
