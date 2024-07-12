@@ -12,7 +12,7 @@ Kotovo Military is located between Kabanino & Stary Sobor. You can see this pinn
 
 The Bank is the centre mound here:
 
-![image](https://github.com/RedemptionDayZ/Info/assets/104414201/7ba80dd6-6d1e-4fc1-9cbe-09517f8f39cb)
+![image](https://github.com/user-attachments/assets/831c55c9-a8d1-4f3f-a72f-072705d9d60a)
 
 ## How to rob the bank? 
 
@@ -21,7 +21,7 @@ Simply go over to the ATM and press `F` to "Start Level X Bank Robbery" - the "X
 - **Level 2 Robbery** - **20 Minute rob time** - **100K Reward**
 - **Level 3 Robbery** - **30 Minute rob time** - **150K Reward**
 
-> <img src="https://github.com/RedemptionDayZ/Info/assets/104414201/b5897034-fb35-4267-8fc5-a33f6f981766.png" width="400x400" />
+<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/8252530d-5482-4300-90da-228e97721bcb.png" width="300x300" />
 
 ### Claiming Rewards 
 
