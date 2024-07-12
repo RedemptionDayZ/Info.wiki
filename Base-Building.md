@@ -63,8 +63,9 @@ They can be combined to fully built doors, hatches or a deployed tent.
 
 ## Peaks 
 
-To maintain fair and enjoyable gameplay for everyone, the following peaks are strictly prohibited on the Redemption server:
+To maintain fair and enjoyable gameplay for everyone, Windows are the only form of peeks, The following peaks are strictly prohibited on the Redemption server:
 
+- Gaps of any Type 
 - Toe Peaks
 - Sniper Peaks
 - Floor Hatch Peaks
@@ -75,7 +76,7 @@ These restrictions are enforced to ensure a balanced and competitive environment
 
 See image below for what we allow:
 
-> <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/b27e236d-d979-45e2-9fe9-766f4c84fd20.png" width="700x700" />
+> <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/d0dfc238-354e-4a01-9371-814a0621be97.png" width="1000x1000" />
 
 ## Base Building Rules
 
@@ -110,6 +111,7 @@ See image below for what we allow:
  - No comp will be offered for any loss under these circumstances
 
  **Bases must be realistic and they must adhere to the laws of gravity:**
+> <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/d1d3246d-4361-4197-91fe-d4c072d90d75.png" width="700x700" />
  - No sea bases or sky bases
  - Bases may be built on lakes/rivers/ponds but must have foot access from the ground
  - x1 unsupported floor panel is allowed, anything over MUST have support
