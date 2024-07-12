@@ -12,7 +12,7 @@
 
 | Keycard Level | Locations | Loot | Preview | 
 | :-: | :-: | :-: | :-: |
-| **BUILDING**| Gvozbno, VMC | Building Supplies |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/196caa22-33c1-4caf-a5dc-9140013095e5.png" width="300x300" />| 
+| **BUILDING**| Gvozdno, VMC | Building Supplies |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/196caa22-33c1-4caf-a5dc-9140013095e5.png" width="300x300" />| 
 | **TIER 2** | Zelenogorsk Military, NEAF | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/a0147d6f-f288-4f83-8d87-d499c7151818.png" width="300x300" />| 
 | **TIER 3** | Lopatino, Black Market | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/aa87a243-42fb-437e-90d3-5e6b915606f0.png" width="300x300" />| 
 | **TIER 4**|  Bashanya Jail | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/ee8ce9d9-74fe-4532-abdb-f706d8252abc.png" width="300x300" />| 
