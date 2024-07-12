@@ -10,7 +10,7 @@ You'll be able to find our bank at our custom town "KOTOVO MILITARY".
 
 Kotovo Military is located between Kabanino & Stary Sobor. You can see this pinned on your map in game.
 
-The Bank is the centre mound here:
+The Bank is the camo/prison building here:
 
 ![image](https://github.com/user-attachments/assets/831c55c9-a8d1-4f3f-a72f-072705d9d60a)
 
