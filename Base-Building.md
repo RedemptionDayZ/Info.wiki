@@ -63,7 +63,7 @@ They can be combined to fully built doors, hatches or a deployed tent.
 
 ## Peaks 
 
-To maintain fair and enjoyable gameplay for everyone, Windows are the only form of peeks, The following peaks are strictly prohibited on the Redemption server:
+To maintain fair and enjoyable gameplay for everyone, ___Windows are the only form of peeks___, There is no gray area if you are told your base is illegal you will have 48 hours to fix said problem. The following peaks are strictly prohibited on the Redemption server:
 
 - Gaps of any Type 
 - Toe Peaks
@@ -90,6 +90,8 @@ See image below for what we allow:
  - They also must adhere to the plotpole radius limit to avoid despawning (as above)
 
  **Basic Base Building:**
+> <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/81505a3a-9308-498c-9d74-10fe70257750.png" width="1000x1000" />
+
  - You must be able to lay down and do a 360 between hallways without glitching through a wall
  - When building your base just test it yourself, if you cant 360, its illegal
  - No stacking walls, tents or base build items
@@ -98,7 +100,6 @@ See image below for what we allow:
  - Bases must be built without the force of animation use (vaulting/climbing etc)
  - Bases built around ladders must not have doors/gates/windows facing the ladder
  - Bases that have direct line of sight of militaries, events or traders must not use windows facing these
- - All peaks must be shoulder height or above
  - Any unfair advantages are not permitted (elevated peaks/mesh peaks/frame peaks etc.)
  - Creating traps in your base, barbed wire traps or parkour access is not permitted
  - No blocking main roads/bridges
