@@ -44,25 +44,25 @@ These vehicles can be bought at the Safezone trader and at the Car Trader in **N
 | Kawasaki Mule | 2 | 350<br><br>_1 barrel, 1 sea chest and Weapon Slot_ |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Mule.png" width="300x400" />| Yes |
 | Olga 24<br><br>_Available in White, Wine & Black_ | 4 | 400 |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/olga.png" width="300x400" />| Yes |
 | BMW 525I E34<br><br>_Available in Grey, Black, Red, Purple & Beater_ | 4 | 450<br><br>_Wooden crate & jerry can_ |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/bmw.png" width="300x400" />| Yes |
-| Land Rover Defender 110<br><br>_Available in Green, UN, Red, & Yellow_ | 4 | 600<br><br>_Wooden crate, barrels, sea chest & jerry can_ |<img src="https://imgur.com/MFwhpzr.png" width="300x400" />| Yes |
+| Land Rover Defender 110<br><br>_Available in Green, UN, Red, & Yellow_ | 4 | 600<br><br>_Wooden crate, 2 barrels, sea chest & jerry can_ |<img src="https://imgur.com/MFwhpzr.png" width="300x400" />| Yes |
 | Ford Bronco <br><br>_Available in Black, & Grey_ | 4 | 600<br><br> |<img src="https://imgur.com/RBCa898.png" width="300x400" />| Yes |
 | Hennessey Velociraptor 6x6<br><br>_Available in Black, & Blue_ | 8 | 800<br><br> |<img src="https://imgur.com/RuyINEY.png" width="300x400" />| Yes |
-| Range Rover Evoque <br><br>_Available in Black, White, Blue, Red and Gold_ | 4 | 1000 <br><br> |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/c35108f2-50bb-4ffd-9768-7531446c0821.png" width="300x400" />| Yes |
-| Mercedes AMG GT <br><br>_Available in Orange, White, Blue and Black_ | 2 | 1000 <br><br> |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/d1bc24f8-f667-4089-a2b8-a1252bc7d595.png" width="300x400" />| Yes |
-| Nissan 350Z <br><br>_Available in Purple, Black, White and Red_| 2 | 1000 <br><br> |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/70d96957-23e3-478a-811e-302da96be580.png" width="300x400" />| Yes |
-| Porsche 911 GTRS <br><br>_Available in Green, Blue, Red, Yellow, Black and White_| 2 | 1000 <br><br> |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/f8c92c00-088d-4ea9-9b59-81a7ba24e233.png" width="300x400" />| Yes |
+| Range Rover Evoque <br><br>_Available in Black, White, Blue, Red and Gold_ | 4 | 1000 <br><br>_4 weapons & 1 Backpack_|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/c35108f2-50bb-4ffd-9768-7531446c0821.png" width="300x400" />| Yes |
+| Mercedes AMG GT <br><br>_Available in Orange, White, Blue and Black_ | 2 | 1000 <br><br> _Canteen & Ammo box_ |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/d1bc24f8-f667-4089-a2b8-a1252bc7d595.png" width="300x400" />| Yes |
+| Nissan 350Z <br><br>_Available in Purple, Black, White and Red_| 2 | 1000 <br><br> _1 weapon_ |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/70d96957-23e3-478a-811e-302da96be580.png" width="300x400" />| Yes |
+| Porsche 911 GTRS <br><br>_Available in Green, Blue, Red, Yellow, Black and White_| 2 | 1000 <br><br> _Ammo Box & First Aid Kit_ |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/f8c92c00-088d-4ea9-9b59-81a7ba24e233.png" width="300x400" />| Yes |
 | VW Golf GTI <br><br>_Available in Chrome Purple, Gold , Purple, Black and Red_| 2 | 1000 <br><br> |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/366a1f21-f25d-4ff6-9f54-764a09159504.png" width="300x400" />| Yes |
-| Audi RS6 <br><br>_Available in Red, Chrome Purple, Black, Blue, Grey, Green, Orange and White_| 4 | 1000 <br><br> |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/8c604101-c718-4a2a-8f97-262c3cc66e71.png" width="300x400" />| Yes |
-| Bentley Mulliner <br><br>_Available in Gold, Chrome, Blue, Dark Red, Green, Orange, Black and White_| 2 | 1000 <br><br> |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/51510c21-e2eb-4f7d-84bf-5f181bd67059.png" width="300x400" />| Yes |
-| Mercedes G63 AMG <br><br>_Available in Red, Black, Matte Black, White Camo and White_| 4 | 1000 <br><br> |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/ee724fd3-cc9b-423e-ae5a-39dd6820ba28.png" width="300x400" />| Yes |
-| Shelby Super-Snake <br><br>_Available in Blue, Red, Orange, Green, Silver, Maroon and White_| 4 | 1000 <br><br> |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/4cfa6e25-d1a0-467e-9a20-2b998c569a4f.png" width="300x400" />| Yes |
-| Subaru Impreza WRXF4 <br><br>_Available in Black, White, Blue, Red, Green, Purple and Chrome_| 4 | 1000 <br><br> |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/bf709d13-769b-448e-8fe0-59f3a04f2d4c.png" width="300x400" />| Yes |
+| Audi RS6 <br><br>_Available in Red, Chrome Purple, Black, Blue, Grey, Green, Orange and White_| 4 | 1000 <br><br> _4 weapons & 1 Backpack_ |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/8c604101-c718-4a2a-8f97-262c3cc66e71.png" width="300x400" />| Yes |
+| Bentley Mulliner <br><br>_Available in Gold, Chrome, Blue, Dark Red, Green, Orange, Black and White_| 2 | 1000 <br><br> _1 weapon_ |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/51510c21-e2eb-4f7d-84bf-5f181bd67059.png" width="300x400" />| Yes |
+| Mercedes G63 AMG <br><br>_Available in Red, Black, Matte Black, White Camo and White_| 4 | 1000 <br><br> _2 weapons, 2 wooden crates, 25 logs & 80 planks_ |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/ee724fd3-cc9b-423e-ae5a-39dd6820ba28.png" width="300x400" />| Yes |
+| Shelby Super-Snake <br><br>_Available in Blue, Red, Orange, Green, Silver, Maroon and White_| 4 | 1000 <br><br> _4 weapons_ |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/4cfa6e25-d1a0-467e-9a20-2b998c569a4f.png" width="300x400" />| Yes |
+| Subaru Impreza WRXF4 <br><br>_Available in Black, White, Blue, Red, Green, Purple and Chrome_| 4 | 1000 <br><br> _1 weapon_ |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/bf709d13-769b-448e-8fe0-59f3a04f2d4c.png" width="300x400" />| Yes |
 
 ## Armoured Vehicles
 These armoured Vehicles can only be bought at the Car Trader in **NWAF**.
 
 | Name | Seats | Storage Slots _and Additional Storage_ | Preview | Codelockable <br>(Yes / No) |
 | :-: | :-: | :-: | :-: | :-: |
-| Gaz Tigr <br><br> | 4 | 600|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/e308215d-3689-46ba-94ec-97113cbfcc0c.png" width="300x400" />| Yes |
-| HMMWV M115A1 <br><br> | 4 | 600|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/2d02f944-b6ee-4d82-9e74-6d893deb2f76.png" width="300x400" />| Yes |
+| Gaz Tigr <br><br> | 4 | 600 <Br><Br> _2 Weapons & Handsaw|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/e308215d-3689-46ba-94ec-97113cbfcc0c.png" width="300x400" />| Yes |
+| HMMWV M115A1 <br><br> | 4 | 600 <Br><Br> _Barrel_|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/2d02f944-b6ee-4d82-9e74-6d893deb2f76.png" width="300x400" />| Yes |
 | Mercedes V250d <br><br> | 6 | 650|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/0e7fdff9-55dc-4932-9dfb-8ed72100f476.png" width="300x400" />| Yes |
