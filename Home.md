@@ -49,7 +49,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
 - [Money Making](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-Making)
 - [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems)
-
+- [Mining](https://github.com/RedemptionDayZ/Info/wiki/Mining)
 
 
 
