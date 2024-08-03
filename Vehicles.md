@@ -37,15 +37,8 @@ These vehicles can be bought at the Safezone trader and at the Car Trader in **N
 
 | Name | Seats | Storage Slots _and Additional Storage_ | Preview | Codelockable <br>(Yes / No)|
 | :-: | :-: | :-: | :-: | :-: |
-| Ada 4x4<br><br>_Available in Green, White & Blue_ | 4 | 300 |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/ada.png" width="300x400" />| Yes |
-| Sarka 120<br><br>_Available in Grey, Red & Yellow_ | 4 | 300 |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/sarka.png" width="300x400" />| Yes |
-| Gunter 2<br><br>_Available in Red, Black & Blue_ | 4 | 300 |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/gunter.png" width="300x400" />| Yes |
-|Dune Buggy | 3 | 350<br><br>_1 weapon, 1 Jerry Can_ |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Buggy.png" width="300x400" />| Yes |
 | Kawasaki Mule | 2 | 350<br><br>_1 barrel, 1 sea chest and Weapon Slot_ |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Mule.png" width="300x400" />| Yes |
-| Olga 24<br><br>_Available in White, Wine & Black_ | 4 | 400 |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/olga.png" width="300x400" />| Yes |
-| BMW 525I E34<br><br>_Available in Grey, Black, Red, Purple & Beater_ | 4 | 450<br><br>_Wooden crate & jerry can_ |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/bmw.png" width="300x400" />| Yes |
-| Land Rover Defender 110<br><br>_Available in Green, UN, Red, & Yellow_ | 4 | 600<br><br>_Wooden crate, 2 barrels, sea chest & jerry can_ |<img src="https://imgur.com/MFwhpzr.png" width="300x400" />| Yes |
-| Ford Bronco <br><br>_Available in Black, & Grey_ | 4 | 600<br><br> |<img src="https://imgur.com/RBCa898.png" width="300x400" />| Yes |
+| Ford Bronco <br><br>_Available in White, Rust, Blue, Black, Red_ | 4 | 800<br><br>jerrycanm first aid kit, 300 round ammobox |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/b1bb7ae3-3969-4696-89e4-d3ad20160e55.png" width="300x400" />| Yes |
 | Hennessey Velociraptor 6x6<br><br>_Available in Black, & Blue_ | 8 | 800<br><br> |<img src="https://imgur.com/RuyINEY.png" width="300x400" />| Yes |
 | Range Rover Evoque <br><br>_Available in Black, White, Blue, Red and Gold_ | 4 | 1000 <br><br>_4 Weapons & 1 Backpack_|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/c35108f2-50bb-4ffd-9768-7531446c0821.png" width="300x400" />| Yes |
 | Mercedes AMG GT <br><br>_Available in Orange, White, Blue and Black_ | 2 | 1000 <br><br> _Canteen & Ammo box_ |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/d1bc24f8-f667-4089-a2b8-a1252bc7d595.png" width="300x400" />| Yes |
@@ -63,6 +56,7 @@ These armoured Vehicles can only be bought at the Car Trader in **NWAF**.
 
 | Name | Seats | Storage Slots _and Additional Storage_ | Preview | Codelockable <br>(Yes / No) |
 | :-: | :-: | :-: | :-: | :-: |
+| Ford Velociraptor 6x6<br><br>_Available in Blue, ChromeBlue, Purple, Orange_ | 4 | 1000<br><br> 2 barrels, jerrycan, sheet metal, planks, wooden log, sea chest, backpack, grindign stone kit |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/fc3047a5-4b44-4eb4-9606-d0c1ade856e2.png" width="300x400" />| Yes |
 | Gaz Tigr <br><br> | 4 | 600 <Br><Br> _2 Weapons & Handsaw_ |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/e308215d-3689-46ba-94ec-97113cbfcc0c.png" width="300x400" />| Yes |
 | HMMWV M115A1 <br><br> | 4 | 600 <Br><Br> _Barrel_|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/2d02f944-b6ee-4d82-9e74-6d893deb2f76.png" width="300x400" />| Yes |
 | Mercedes V250d <br><br> | 6 | 650|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/0e7fdff9-55dc-4932-9dfb-8ed72100f476.png" width="300x400" />| Yes |
