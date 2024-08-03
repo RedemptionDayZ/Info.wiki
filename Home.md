@@ -18,7 +18,6 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Flagpole FAQ's](https://github.com/RedemptionDayZ/Info/wiki/Flagpole-FAQ's)
 
 ### Events
-- [Mystery Box](https://github.com/RedemptionDayZ/Info/wiki/Mystery-Box)
 - [Battle Pass](https://github.com/RedemptionUK/RedemptionWiki/wiki/Battle-Pass)
 - [Airdrops](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops)
 - [Bank Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/Bank-Robbery)
@@ -33,7 +32,8 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Grips/Bipods](https://github.com/RedemptionUK/RedemptionWiki/wiki/Grips-&-Bipods)
 - [Assault Rifles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Assault-Rifles)
 
-### Other Features 
+### Other Features
+- [Mystery Box](https://github.com/RedemptionDayZ/Info/wiki/Mystery-Box) 
 - [3D Printer](https://github.com/RedemptionUK/RedemptionWiki/wiki/3D-Printer)
 - [Bitcoin Mining](https://github.com/RedemptionDayZ/Info/wiki/Bitcoin-Mining)
 - [Raid Alert System](https://github.com/RedemptionDayZ/Info/wiki/Raid-Alarm)
