@@ -18,6 +18,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Flagpole FAQ's](https://github.com/RedemptionDayZ/Info/wiki/Flagpole-FAQ's)
 
 ### Events
+- [Battle Pass](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops)
 - [Airdrops](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops)
 - [Bank Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/Bank-Robbery)
 - [ATM Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/ATM-Robbery)
@@ -47,7 +48,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
 - [Money Making](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-Making)
 - [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems)
-- [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems)
+
 
 
 
