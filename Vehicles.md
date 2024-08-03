@@ -39,7 +39,7 @@ These vehicles can be bought at the Safezone trader and at the Car Trader in **N
 | Name | Seats | Storage Slots _and Additional Storage_ | Preview | Codelockable <br>(Yes / No)|
 | :-: | :-: | :-: | :-: | :-: |
 | Kawasaki Mule | 2 | 350<br><br>_1 barrel, 1 sea chest and Weapon Slot_ |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Mule.png" width="300x400" />| Yes |
-| Mercedes AMG GT <br><br>_Available in Orange, White, Blue and Black_ | 2 | 1000 <br><br> _Canteen & Ammo box_ |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/d1bc24f8-f667-4089-a2b8-a1252bc7d595.png" width="300x400" />| Yes |
+| Mercedes AMG GT <br><br>_Available in Orange, White, Blue and Black_ | 2 | 1000 <br><br> _Canteen & Ammo box_ |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/d1bc24f8-f667-4089-a2b8-a1252bc7d595.png" width="500x500" />| Yes |
 | Nissan 350Z <br><br>_Available in Purple, Black, White and Red_| 2 | 1000 <br><br> _1 Weapon_ |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/70d96957-23e3-478a-811e-302da96be580.png" width="300x400" />| Yes |
 | Porsche 911 GTRS <br><br>_Available in Green, Blue, Red, Yellow, Black and White_| 2 | 1000 <br><br> _Ammo Box & First Aid Kit_ |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/f8c92c00-088d-4ea9-9b59-81a7ba24e233.png" width="300x400" />| Yes |
 | VW Golf GTI <br><br>_Available in Chrome Purple, Gold , Purple, Black and Red_| 2 | 1000 <br><br> |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/366a1f21-f25d-4ff6-9f54-764a09159504.png" width="300x400" />| Yes |
