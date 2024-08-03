@@ -10,6 +10,8 @@
 
 ## Keycard Locations 
 
+
+
 | Keycard Level | Locations | Loot | Preview | 
 | :-: | :-: | :-: | :-: |
 | **BUILDING**| Gvozdno, VMC | Building Supplies |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/196caa22-33c1-4caf-a5dc-9140013095e5.png" width="300x300" />| 
