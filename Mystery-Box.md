@@ -1,1 +1,16 @@
-Coming soon
+### **Mystery Box**
+**Mystery Box** is a mod that places a box somewhere around the map where u are able to gamble money for loot.
+
+
+Mystery Box looks just as COD Zombies 
+![image](https://github.com/user-attachments/assets/7bd37a0e-b940-4806-aed9-ec20b15c8192)
+
+To be able to find this boxes there will be a big beam of blue light in the sky 
+![image](https://github.com/user-attachments/assets/80ff266f-86af-4608-bbfe-85febb5c4c7a)
+### Details
+- It Will cost u 50K each role and will move through out the map if u roll enough time
+- The locations of the box will be random any you will have to fine as it isnt call a Mystery Box for nothing 
+- Just about everything this is in the server is in the box and have a chance to receive. 
+
+### Locations
+You Will Have to Find on your own 
