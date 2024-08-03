@@ -32,6 +32,7 @@ New to flying or need a refresher? Check out this tutorial on how to fly Red Fal
 
 
 ## Civilian Vehicles
+<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/369a2f16-c3b1-43bd-a659-9f77b56ec27c.png" width="1000x1000" />
 
 These vehicles can be bought at the Safezone trader and at the Car Trader in **NWAF**.
 
