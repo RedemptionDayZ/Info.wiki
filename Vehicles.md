@@ -22,10 +22,10 @@ New to flying or need a refresher? Check out this tutorial on how to fly Red Fal
 
 
 ### Red Falcon Helicopters
-| Name | Seats | Storage Slots | Preview ||
-| :-: | :-: | :-: | :-: |:-: |
+| Name | Seats | Storage Slots | Preview 
+| :-: | :-: | :-: | :-: |
 | R22 | 2 | 0 Unless Flight Case is purchased<br><br> |<img src="https://imgur.com/ZHuhabJ.png" width="300x400" />|
-| Little Bird | 4 | 300<br><br> |<img src="https://imgur.com/ngBEpYm.png" width="300x400" />| No <br><br> _Can buy car key from any trader_ |
+| Little Bird | 4 | 300<br><br> |<img src="https://imgur.com/ngBEpYm.png" width="300x400" />|
 | EC135 | 12 | 800<br><br> |<img src="https://imgur.com/AwPcquk.png" width="300x400" />|
 | Blackhawk | 12 | 800<br><br>|<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Blackhawk.png" width="300x400" />|
 
