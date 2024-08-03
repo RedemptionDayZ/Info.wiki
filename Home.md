@@ -47,6 +47,8 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
 - [Money Making](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-Making)
 - [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems)
+- [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems)
+
 
 
 > If you find any outdated information, please notify us in our discord. 
