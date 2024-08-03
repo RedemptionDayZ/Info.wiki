@@ -1,7 +1,9 @@
 ## Battle Pass
-You must be online every day for 1 Hour to advance.
+ - You must be online every day for 1 Hour to advance.
+<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/283cd4fb-6e9b-4e7a-94bc-80d88f567044.png" width="500x500" />
 
-Your reward for every day will be collected in your inventory .
+ - Your reward for every day will be collected in your inventory .
+<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/6754e017-e8c3-482b-893d-76535231210a.png" width="500x500" />
 
 
   - Full List of items that you will receive if on every day.
