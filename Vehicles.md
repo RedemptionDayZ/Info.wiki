@@ -36,7 +36,7 @@ New to flying or need a refresher? Check out this tutorial on how to fly Red Fal
 
 These vehicles can be bought at the Safezone trader and at the Car Trader in **NWAF**.
 
-| Name | Seats | Storage Slots _and Additional Storage_ | Preview | Codelockable <br>(Yes / No)|
+| Name | Seats | Storage Slots _and Additional Storage_ | Preview ||
 | :-: | :-: | :-: | :-: | :-: |
 | Kawasaki Mule | 2 | 350<br><br>_1 barrel, 1 sea chest and Weapon Slot_ |<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Mule.png" width="300x400" />
 | Mercedes AMG GT <br><br>_Available in Orange, White, Blue and Black_ | 2 | 1000 <br><br> _Canteen & Ammo box_ |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/d1bc24f8-f667-4089-a2b8-a1252bc7d595.png" width="500x500" />
