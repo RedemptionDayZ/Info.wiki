@@ -22,12 +22,18 @@ New to flying or need a refresher? Check out this tutorial on how to fly Red Fal
 
 
 ### Red Falcon Helicopters
+![image](https://github.com/user-attachments/assets/edd2e553-1c3f-4cd5-8299-ba9a13fb4674)
 | Name | Seats | Storage Slots | Preview 
 | :-: | :-: | :-: | :-: |
-| R22 | 2 | 0 Unless Flight Case is purchased<br><br> |<img src="https://imgur.com/ZHuhabJ.png" width="300x400" />|
-| Little Bird | 4 | 300<br><br> |<img src="https://imgur.com/ngBEpYm.png" width="300x400" />|
-| EC135 | 12 | 800<br><br> |<img src="https://imgur.com/AwPcquk.png" width="300x400" />|
-| Blackhawk | 12 | 800<br><br>|<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Blackhawk.png" width="300x400" />|
+| R22 <br><br> Blue, Black, Red | 2 | Flight Case is <br><br> |<img src="https://imgur.com/ZHuhabJ.png" width="300x400" />|
+| Little Bird <br><br> Black, Camo, Desert | 4 | 300<br><br> 1 Flight Case |<img src="https://imgur.com/ngBEpYm.png" width="300x400" />|
+| BO-105M <br><br> Camo, Black Camo | 4 | 600<br><br> 1 Flight Case |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/b183c487-fa52-4ccf-913d-009db5828a6d.png" width="300x300" />|
+| MIl MI-2 <br><br> Blue, Hornet, Military | 5 | 600<br><br>1 Flight Case  |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/03ea251c-4dbc-4c51-aab5-c25dbe066a88.png" width="300x300" />|
+| EC135 <br><br> Green, Black Camo | 6 | 800<br><br>1 Flight Case  |<img src="https://imgur.com/AwPcquk.png" width="300x400" />|
+| Bell 429 <br><br> Black, Medic, Police, Uganda, Zombie | 6 | 600<br><br> 1 Flight Case |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/29c5171e-c1f1-4f46-bf13-258eda4dc316.png" width="300x300" />|
+| CH47 <br><br> Green | 10 | 1000<br><br> 8x Flight Case |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/6093ceef-b557-4457-9c18-8b079bfa3d8e.png" width="300x300" />|
+| Blackhawk <br><br> Green, Black, Weed, Woodland | 12 | 800<br><br> 2 Flight Case|<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Blackhawk.png" width="300x400" />|
+| CH47 <br><br> White | 26 | 1000<br><br> 2x Flight Case |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/67fb5074-606e-4de1-a137-c345b8ce4855.png" width="300x300" />|
 
 
 
