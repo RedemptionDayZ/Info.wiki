@@ -35,8 +35,6 @@ This wiki was created to help new and experienced DayZ players understand the ec
 ### Other Features
 - [Mystery Box](https://github.com/RedemptionDayZ/Info/wiki/Mystery-Box) 
 - [3D Printer](https://github.com/RedemptionUK/RedemptionWiki/wiki/3D-Printer)
-- [Bitcoin Mining](https://github.com/RedemptionDayZ/Info/wiki/Bitcoin-Mining)
-- [Raid Alert System](https://github.com/RedemptionDayZ/Info/wiki/Raid-Alarm)
 - [Virtual Garage](https://github.com/RedemptionUK/RedemptionWiki/wiki/Virtual-Garage)
 - [Sleeping Bags](https://github.com/RedemptionUK/RedemptionWiki/wiki/Sleeping-Bags)
 - [Advanced Groups](https://github.com/RedemptionUK/RedemptionWiki/wiki/Advanced-Groups)
@@ -51,6 +49,8 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems)
 - [Mining](https://github.com/RedemptionDayZ/Info/wiki/Mining)
 
-
+### Not used anymore 
+- [Bitcoin Mining](https://github.com/RedemptionDayZ/Info/wiki/Bitcoin-Mining)
+- [Raid Alert System](https://github.com/RedemptionDayZ/Info/wiki/Raid-Alarm)
 
 > If you find any outdated information, please notify us in our discord. 
