@@ -18,6 +18,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Flagpole FAQ's](https://github.com/RedemptionDayZ/Info/wiki/Flagpole-FAQ's)
 
 ### Events
+- [Mystery Box](https://github.com/RedemptionDayZ/Info/wiki/Mystery-Box)
 - [Battle Pass](https://github.com/RedemptionUK/RedemptionWiki/wiki/Battle-Pass)
 - [Airdrops](https://github.com/RedemptionUK/RedemptionWiki/wiki/Airdrops)
 - [Bank Robbery](https://github.com/RedemptionUK/RedemptionWiki/wiki/Bank-Robbery)
