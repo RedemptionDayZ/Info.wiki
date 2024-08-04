@@ -3,7 +3,7 @@
 ### Setup
 
 1. Once you've purchased your new vehicle, get in and drive it a couple of meters in front of you. 
-2. Get out of the vehicle, and `Scroll Wheel` on the driver door, for a option to 'Set Pin' 
+2. Get out of the vehicle, and `Scroll Wheel` on the driver door for a option to 'Set Pin'. 
 3. Enter a memorable code and now your car is safe! 
 
 > Note: When storing your vehicle in your [Virtual Garage](https://github.com/RedemptionUK/RedemptionWiki/wiki/Virtual-Garage), you will have to re-enter your code.  
