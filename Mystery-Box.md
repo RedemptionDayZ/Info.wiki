@@ -5,7 +5,7 @@
 Mystery Box looks just as it does in COD Zombies. 
 ![image](https://github.com/user-attachments/assets/7bd37a0e-b940-4806-aed9-ec20b15c8192)
 
-To be able to find this boxes there will be a big beam of blue light in the sky 
+To be able to find this boxes there will be a big beam of blue light in the sky to show u the Mystery Box location. 
 ![image](https://github.com/user-attachments/assets/80ff266f-86af-4608-bbfe-85febb5c4c7a)
 ### Details
 - It Will cost u 50K each role and will move through out the map if u roll enough time
