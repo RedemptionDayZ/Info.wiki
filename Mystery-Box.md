@@ -2,7 +2,7 @@
 **Mystery Box** is a mod that places a box somewhere around the map where you are able to gamble money for loot.
 
 
-Mystery Box looks just as COD Zombies 
+Mystery Box looks just as it does in COD Zombies. 
 ![image](https://github.com/user-attachments/assets/7bd37a0e-b940-4806-aed9-ec20b15c8192)
 
 To be able to find this boxes there will be a big beam of blue light in the sky 
