@@ -25,7 +25,7 @@ New to flying or need a refresher? Check out this tutorial on how to fly Red Fal
 ![image](https://github.com/user-attachments/assets/edd2e553-1c3f-4cd5-8299-ba9a13fb4674)
 | Name | Seats | Storage Slots | Preview 
 | :-: | :-: | :-: | :-: |
-| R22 <br><br> Blue, Black, Red | 2 | Flight Case is <br><br> |<img src="https://imgur.com/ZHuhabJ.png" width="300x400" />|
+| R22 <br><br> Blue, Black, Red | 2 | 0 <br><br> 1 Flight Case |<img src="https://imgur.com/ZHuhabJ.png" width="300x400" />|
 | Little Bird <br><br> Black, Camo, Desert | 4 | 300<br><br> 1 Flight Case |<img src="https://imgur.com/ngBEpYm.png" width="300x400" />|
 | BO-105M <br><br> Camo, Black Camo | 4 | 600<br><br> 1 Flight Case |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/b183c487-fa52-4ccf-913d-009db5828a6d.png" width="300x300" />|
 | MIl MI-2 <br><br> Blue, Hornet, Military | 5 | 600<br><br>1 Flight Case  |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/03ea251c-4dbc-4c51-aab5-c25dbe066a88.png" width="300x300" />|
