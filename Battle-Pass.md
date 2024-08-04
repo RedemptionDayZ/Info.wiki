@@ -1,5 +1,5 @@
 ## Battle Pass
- - You must be online every day for 1 Hour to advance.
+ - You must be online every day Each day for 1 Hour to advance.
 <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/eb604073-b6fd-424e-938e-df5263bc01c1.png" width="500x500" />
 
 
