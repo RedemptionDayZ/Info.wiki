@@ -10,7 +10,7 @@ To be able to find this boxes there will be a big beam of blue light in the sky 
 ### Details
 - It Will cost u 50K to spin to receive an in game item, the box will move through out the map if you spin enough times.
 - The location of the box will be random, and you will have to find it. isnt call a Mystery Box for nothing 
-- Just about everything that is in the server is in the box and have a chance to receive. 
+- You have a chance to receive Just about everything that is in the server is in the box and have a chance to receive. 
 
 ### Locations
-You Will Have to Find on your own 
+You Will Have the box locations on your own. 
