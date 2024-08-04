@@ -16,7 +16,7 @@
 | Double GunRack Kit | 4 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/ead7bcc2-b786-418b-92bc-2bc9e647c674.png" width="300x300" />|
 | Future Pack of Seeds | 5 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/d7a4ff7d-c345-4460-9e96-23bef65b8cb7.png" width="300x300" />|
 | MedKit | 6 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/ad716803-765b-488c-b3fc-bab2c98c4ebc.png" width="300x300" />|
-| SA58 With 60RD Mag | 7 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/1cde3a01-4aa6-43c9-9800-852da8c6240f.png" width="300x300" />|
+| SA58 With 50RD Mag | 7 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/1cde3a01-4aa6-43c9-9800-852da8c6240f.png" width="300x300" />|
 | M110 | 8 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/bbbddb83-1330-4e94-b131-616cd0cd0993.png" width="300x300" />|
 | Tac Vest With Pouches | 9 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/b6c19b6e-97de-44e6-a1f4-2f1e24707ecd.png" width="300x300" />|
 | Opscore Armoured | 10 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/81d5f0b5-ce0a-45bb-ba9d-e51c66dd42e5.png" width="300x300" />|
