@@ -12,7 +12,7 @@
 | Item | Day | Preview 
 | :-: | :-: | :-: |
 | 1x Box Of Nails | 1 |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/32a2d545-d47f-4573-b0f7-ca75df5ef5c2.png" width="300x300" />|
-| Teir 2 Keycard | 2 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/15b5afac-40ff-4bdb-bd4a-8f1bd05fa074.png" width="300x300" />|
+| Tier 2 Keycard | 2 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/15b5afac-40ff-4bdb-bd4a-8f1bd05fa074.png" width="300x300" />|
 | CodeLock | 3 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/64b09ddd-15ce-401b-b120-9e4dc28185ac.png" width="300x300" />|
 | Double GunRack Kit | 4 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/ead7bcc2-b786-418b-92bc-2bc9e647c674.png" width="300x300" />|
 | Future Pack of Seeds | 5 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/d7a4ff7d-c345-4460-9e96-23bef65b8cb7.png" width="300x300" />|
