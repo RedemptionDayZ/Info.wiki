@@ -42,6 +42,7 @@ Mine the Ore: Use the pickaxe to interact with the deposit. This is usually done
 
 **Collect the Materials** Ore: After mining, you’ll receive ores which can be added to your inventory. Different ores may include materials like iron, copper, or stone.
 Gems: If you’re mining for gems, It will be the same process as mining for Ore.
+ - With stone Bolder you have the chance to get any ore of raw Gem
 
 
 **Process the Ores and Gems**
