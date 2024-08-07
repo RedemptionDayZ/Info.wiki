@@ -40,7 +40,7 @@ Gems: If you’re mining for gems, It will be the same process as mining for Ore
 ## List of Ore and Raw Gems
 | . | .  
 | :-: | :-: |
-|<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/6b7a6480-360c-4e86-b5e9-d01b97279c97.png" width="500x500" />| <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/745ac990-a6a6-4d9f-8138-47e358f7a798.png" width="500x500" />|
+|<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/6b7a6480-360c-4e86-b5e9-d01b97279c97.png" width="500x500" />| <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/745ac990-a6a6-4d9f-8138-47e358f7a798.png" width="600x600" />|
 
 
 | Type | Preview  
