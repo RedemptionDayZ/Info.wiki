@@ -73,7 +73,14 @@ First start off by placing down the tools in your base "required to refine your 
 |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/6891a9e1-254e-438c-a1d0-1dbd58f4dde0.png" width="200x200" />| <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/47153b14-9dab-403e-85dc-6d1def3ffd63.png" width="200x200" />|
 |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/de095354-0761-413b-93ca-f770c1a84860.png" width="200x200" />|<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/0b021e14-9f35-4a8e-bcae-84aa7d1fbfcd.png" width="200x200" />|
 |N/A|<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/fd69e6bb-5592-4804-af13-9c8f3322f747.png" width="200x200" />|
+|N/A|<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/4ba6d161-1fa6-4d8f-ae5a-f292f2aee724.png" width="200x200" />|
 
+**High Priced, Specialty Bars, Recipes**
+ - 1x Aquamarine Cut + 10x uranium = 1x Enchanted
+ - 1x Iolite Cut + 7x Enchanted = 1x Adamantite
+ - 1x Turquoise Cut + 5x Adamantite = 1x Cobalt
+ - 1x Ruby Cut  + 3x Cobalt = 1x Crimant
+ - 1x Amethyst Cut + 2x Crimant = 1x Eridium
 
 **Mining Trader Prices**
 
