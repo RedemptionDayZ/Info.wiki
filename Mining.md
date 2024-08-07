@@ -1,25 +1,26 @@
-## Overview 
+## Step-by-Step Guide to Mining Ores and Gems 
 
-**Usage:** These keycards are used to access special areas and locked doors around the map.
+**Gather the Necessary Tools** Pickaxe: You’ll need a pickaxe for mining. You can find pickaxes in various locations like industrial areas, barns, and sometimes in military bases. You will also be able to buy them at the mining trader as well.
+Sledgehammer: Can also be used for mining,  You can find Sledgehammer in various locations like industrial areas, barns, and sometimes in military bases. You will also be able to buy them at the mining trader as well.
 
-**Spawn Location:** Keycards can be found in server events and are hidden within the teddy bears scattered throughout map of Chernarus.
-
-> <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/8751b4c5-96a3-4ec5-adf3-8b677a44eacc.png" width="200x200" />
->
-> <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/2312958e-1e09-4e43-8622-903a666e64b3.png" width="350x350" />
-
-## Keycard Locations 
+**Locate Mining Sites:** Location of the trader and where you mine the ore or gems is marked on your map.  Just North of Severograd.
+> <![image](https://github.com/user-attachments/assets/57e20874-e960-4b43-a068-12e0f2735d88)
 
 
 
-| Keycard Level | Locations | Loot | Preview | 
-| :-: | :-: | :-: | :-: |
-| **BUILDING**| Gvozdno, VMC | Building Supplies |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/196caa22-33c1-4caf-a5dc-9140013095e5.png" width="300x300" />| 
-| **TIER 2** | Zelenogorsk Military, NEAF | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/a0147d6f-f288-4f83-8d87-d499c7151818.png" width="300x300" />| 
-| **TIER 3** | Lopatino, Black Market | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/74cb87b9-e9be-4b90-be7c-d5ac49dce9e4.png" width="300x300" />| 
-| **TIER 4**|  Bashanya Jail | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/ee8ce9d9-74fe-4532-abdb-f706d8252abc.png" width="300x300" />| 
-| **TIER 5**| Tisy HQ | Tier 4 Weapons |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/c2b31c8c-f8c7-474d-be47-fcdc02361b4b.png" width="300x300" />| 
-| **TIER 6** (TOXIC) | Tisy Toxic  | High Tier Weapons & Raid Tools |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/6903bbb7-3941-4502-9807-7a4d8477a103.png" width="300x300" />| 
+## Types of Nodes 
+
+> <![image](https://github.com/user-attachments/assets/8c3c535c-fc24-42ff-8c2c-1f3876f84bde)
+
+
+| Type | Process  
+| :-: | :-: |
+| **copper**| Gvozdno, VMC | Building Supplies |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/196caa22-33c1-4caf-a5dc-9140013095e5.png" width="300x300" />| 
+| **gold** | Zelenogorsk Military, NEAF | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/a0147d6f-f288-4f83-8d87-d499c7151818.png" width="300x300" />| 
+| **iron** | Lopatino, Black Market | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/74cb87b9-e9be-4b90-be7c-d5ac49dce9e4.png" width="300x300" />| 
+| **tin**|  Bashanya Jail | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/ee8ce9d9-74fe-4532-abdb-f706d8252abc.png" width="300x300" />| 
+| **stone**| Tisy HQ | Tier 4 Weapons |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/c2b31c8c-f8c7-474d-be47-fcdc02361b4b.png" width="300x300" />| 
+| **uranium** (TOXIC) | Tisy Toxic  | High Tier Weapons & Raid Tools |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/6903bbb7-3941-4502-9807-7a4d8477a103.png" width="300x300" />| 
 
 > For exact locations see the map below
 
