@@ -4,6 +4,7 @@
 Sledgehammer: Can also be used for mining,  You can find Sledgehammer in various locations like industrial areas, barns, and sometimes in military bases. You will also be able to buy them at the mining trader as well.
 
 **Locate Mining Site:** Location of the trader and where you mine the ore or gems is marked on your map.  Just North of Severograd.
+
 ![image](https://github.com/user-attachments/assets/f05dbe26-52c8-4419-b72a-5466d9d3785c)
 
 **Trader in Mining Site**
@@ -36,7 +37,7 @@ Sledgehammer: Can also be used for mining,  You can find Sledgehammer in various
 
 **Start Mining** Select the pickaxe or Sledgehammer from your inventory.
 Approach the Mining Site: Stand near the ore deposit.
-Mine the Ore: Use the pickaxe to interact with the deposit. This is usually done by pressing the appropriate action button typically the ‘F’ key.
+Mine the Ore: Use the pickaxe to interact with the deposit. This is usually done by pressing the appropriate action button typically the ‘Left Mouse Button’ key.
 
 
 **Collect the Materials** Ore: After mining, you’ll receive ores which can be added to your inventory. Different ores may include materials like iron, copper, or stone.
