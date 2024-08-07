@@ -33,21 +33,13 @@
 
 > ### Important notes: 
 > - **Multiple C4 can be placed at one time**
-> - ** Doors, Gates Windows, & Hatches can be raided**
-
-***
-
-
-### Raid Schedule
-
-- C4/Raid Tools is 24/7.
-
-- Vehicle, Garage and soft-side raiding is 24/7.
+> - **Doors, Gates Windows, & Hatches can be raided**
 
 ***
 
 ### Raiding Rules
 
+ - Raiding is 24/7
  - A raid starts when the first C4 has been placed on the door
  - Once a door has been destroyed, the defenders cannot build anything inside their base for 45 minutes
  - The 45 minute timer is restarted each time a door/gate is destroyed
