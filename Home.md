@@ -25,7 +25,6 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Search & Defuse](https://github.com/RedemptionUK/RedemptionWiki/wiki/Search-&-Defuse)
 - [Key Cards](https://github.com/RedemptionDayZ/Info/wiki/Keycards)
 - [Heli Crash Sites](https://github.com/RedemptionUK/RedemptionWiki/wiki/Helicrash-Sites)
-- [Capture The Flag](https://github.com/RedemptionUK/RedemptionWiki/wiki/Capture-The-Flag)
 
 ### Weapons & Attachments
 
@@ -49,8 +48,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems)
 - [Mining](https://github.com/RedemptionDayZ/Info/wiki/Mining)
 
-### Not used anymore 
-- [Bitcoin Mining](https://github.com/RedemptionDayZ/Info/wiki/Bitcoin-Mining)
-- [Raid Alert System](https://github.com/RedemptionDayZ/Info/wiki/Raid-Alarm)
+### Will be coming back soon 
+- [Capture The Flag](https://github.com/RedemptionUK/RedemptionWiki/wiki/Capture-The-Flag)
 
 > If you find any outdated information, please notify us in our discord. 
