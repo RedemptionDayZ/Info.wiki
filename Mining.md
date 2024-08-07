@@ -4,7 +4,7 @@
 Sledgehammer: Can also be used for mining,  You can find Sledgehammer in various locations like industrial areas, barns, and sometimes in military bases. You will also be able to buy them at the mining trader as well.
 
 **Locate Mining Site:** Location of the trader and where you mine the ore or gems is marked on your map.  Just North of Severograd.
-> <![image](https://github.com/user-attachments/assets/f05dbe26-52c8-4419-b72a-5466d9d3785c)
+![image](https://github.com/user-attachments/assets/f05dbe26-52c8-4419-b72a-5466d9d3785c)
 
 **Trader in Mining Site**
 
