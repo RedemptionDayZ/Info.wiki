@@ -63,20 +63,14 @@ They can be combined to fully built doors, hatches or a deployed tent.
 
 ## Peaks 
 
-To maintain fair and enjoyable gameplay for everyone, ___Windows are the only form of peeks___, There is no gray area if you are told your base is illegal you will have 48 hours to fix said problem. The following peaks are strictly prohibited on the Redemption server:
+Build however you want with your base (half wall/elevated peeks/mesh peeks/frame peeks etc are allowed!!) The following peaks are strictly prohibited on the Redemption server:
 
-- Gaps of any Type 
-- Toe Peaks
-- Sniper Peaks
-- Floor Hatch Peaks
-- Mesh Floor/Fence Peaks
-- Any Similar Peaks
+- NO "Toe Peaks"
+- NO "Grenade Holes" (throwing a Grenade were the attacker cant see you)
 
-These restrictions are enforced to ensure a balanced and competitive environment around base raiding. Please adhere to these rules to contribute to a positive gaming experience for all players! 
 
-See image below for what we allow:
+These restrictions are enforced. Please adhere to these rules to contribute to a positive gaming experience for all players! 
 
-> <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/d0dfc238-354e-4a01-9371-814a0621be97.png" width="1000x1000" />
 
 ## Base Building Rules
 
@@ -97,10 +91,13 @@ See image below for what we allow:
  - No stacking walls, tents or base build items
  - No blocking tent doors with walls - Players width minimum
  - All loot must be accessible by raiding (any un-raidable walls/tents hiding loot or blocking entrances will be deleted)
- - Bases must be built without the force of animation use (vaulting/climbing etc)
+ - Build however you want with your base (half wall/elevated peeks/mesh peeks/frame peeks etc are allowed!!)
+**You may NOT build or USE these**
+ - NO Windows facing a Military locations/Events/KeyCard rooms etc
+ - NO "Toe Peaks"
+ - NO "Grenade Holes" (throwing a Grenade were the attacker cant see you)
+ - NO "Force Animation" (force people to vault/crawl/climbing etc.)
  - Bases built around ladders must not have doors/gates/windows facing the ladder
- - Bases that have direct line of sight of militaries, events or traders must not use windows facing these
- - Any unfair advantages are not permitted (elevated peaks/mesh peaks/frame peaks etc.)
  - Creating traps in your base, barbed wire traps or parkour access is not permitted
  - No blocking main roads/bridges
 
