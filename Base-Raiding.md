@@ -7,8 +7,8 @@
 | Raid Hatchet | Used to raid Tier 1 doors/windows | 7 mins | `Industrial` `military` `Server Events | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/ac29fdf1-c15e-48f8-a2f3-d9252a21e59b.png" width="100x100" /> | 
 | Raid FireAxe | Used to raid Tier 1/2 Doors and Windows | 10 minutes | `Industrial` `military` `Server Events| <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/1eefa457-c29d-4663-832c-0c01ea6c5010.png" width="100x100" /> | 
 | Raid Slegde | Used to raid Tier 1/2/3 Doors and Windows | 15 minutes | `Industrial` `military` `Server Events| <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/1cecf2d4-fa67-4cb9-b15f-bd40b93573a6.png" width="100x100" /> | 
-| Raid Hacksaw | Used to raid Tier 1/Windows | 10 minutes | `Farm` `Industrial` - `All tiers`| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/69c0adb8-2093-4f51-844b-63ec282b8949.png" width="200x200" /> |
-| Raid Lockpick | Used to raid locked Vehicles | 10 minutes| `Classified` | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/0e7f955b-093f-4000-9b16-a73f6d3794f4.png" width="150x150" /> |
+| Raid Hacksaw | Used to raid Tents | 10 minutes | `Industrial` `Farm` `Town` `Village` -  `All tiers`| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/69c0adb8-2093-4f51-844b-63ec282b8949.png" width="200x200" /> |
+| Raid Lockpick | Used to raid locked Vehicles | 10 minutes| `Industrial` `Farm` `Town` `Village` -  `All tiers` | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/0e7f955b-093f-4000-9b16-a73f6d3794f4.png" width="150x150" /> |
 | Garage Hacking Tool | Used to hack garages | 10 minutes | `Industrial` `Farm` `Town` `Village` -  `All tiers`| <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/dda9b3ea-8e26-43f0-bebc-c5c2f236232d.png" width="170x175" /> |
 
 
