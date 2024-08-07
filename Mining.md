@@ -3,8 +3,12 @@
 **Gather the Necessary Tools** Pickaxe: You’ll need a pickaxe for mining. You can find pickaxes in various locations like industrial areas, barns, and sometimes in military bases. You will also be able to buy them at the mining trader as well.
 Sledgehammer: Can also be used for mining,  You can find Sledgehammer in various locations like industrial areas, barns, and sometimes in military bases. You will also be able to buy them at the mining trader as well.
 
-**Locate Mining Sites:** Location of the trader and where you mine the ore or gems is marked on your map.  Just North of Severograd.
+**Locate Mining Site:** Location of the trader and where you mine the ore or gems is marked on your map.  Just North of Severograd.
 > <![image](https://github.com/user-attachments/assets/f05dbe26-52c8-4419-b72a-5466d9d3785c)
+
+**Trader in Mining Site**
+
+![image](https://github.com/user-attachments/assets/c7bb9563-a51d-4352-96b5-a4b5900e94cf)
 
 ## Types of Nodes/Ore/Raw Gems
 | Nodes | Raw Gems | Ore  
@@ -56,7 +60,7 @@ First start off by placing down the tools in your base "required to refine your 
 
 **Bar and Gem List**
 
-| Gems | Bars   
+| Cut Gems | Bars   
 | :-: | :-: 
 |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/c6484754-0f0f-42b2-9f85-deb28ca1725c.png" width="200x200" />|<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/10089e97-4863-4eab-9658-215f09c4d21b.png" width="200x200" />| 
 |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/24381500-ae1d-4e63-96a1-779269e82c96.png" width="200x200" />|<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/71096a82-ec5f-4a39-a68c-4c224e8b5ab8.png" width="200x200" />|
@@ -67,5 +71,11 @@ First start off by placing down the tools in your base "required to refine your 
 |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/6891a9e1-254e-438c-a1d0-1dbd58f4dde0.png" width="200x200" />| <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/47153b14-9dab-403e-85dc-6d1def3ffd63.png" width="200x200" />|
 |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/de095354-0761-413b-93ca-f770c1a84860.png" width="200x200" />|<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/0b021e14-9f35-4a8e-bcae-84aa7d1fbfcd.png" width="200x200" />|
 |N/A|<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/fd69e6bb-5592-4804-af13-9c8f3322f747.png" width="200x200" />|
+
+
+**Mining Trader Prices**
+
+![image](https://github.com/user-attachments/assets/e5e9f3dd-6df5-4210-b463-63398fc74bfd)
+![image](https://github.com/user-attachments/assets/9d48e814-3aa0-413e-b76e-0cc2d11bfa82)
 
 
