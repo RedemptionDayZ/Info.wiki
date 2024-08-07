@@ -37,7 +37,7 @@ Sledgehammer: Can also be used for mining,  You can find Sledgehammer in various
 
 **Start Mining** Select the pickaxe or Sledgehammer from your inventory.
 Approach the Mining Site: Stand near the ore deposit.
-Mine the Ore: Use the pickaxe to interact with the deposit. This is usually done by pressing the appropriate action button typically the ‘Left Mouse Button’ key.
+Mine the Ore: Use the pickaxe to interact with the deposit. This is usually done by pressing the appropriate action button typically the ‘Left Mouse Button’.
 
 
 **Collect the Materials** Ore: After mining, you’ll receive ores which can be added to your inventory. Different ores may include materials like iron, copper, or stone.
@@ -54,7 +54,7 @@ First start off by placing down the tools in your base "required to refine your 
 |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/637a6567-b8de-4a35-a836-ab2236a0805e.png" width="200x200" />|<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/445af942-c9c3-4d70-b928-ca48f4b0e56c.png" width="200x200" />|<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/aef9cf42-ddc0-47d7-b38f-7c7b04f996e4.png" width="200x200" />|
 
  - To get your gems you need to put the raw gem in your hands, then use the grinding stone by holding down F "Key".
- - To make Nugets (which you use to make bars) Place 40 pieces of ore in the Smelting Furnace and Hit F "Key" to turn on.
+ - To make Nugets (which you use to make bars) 1 piece of ore needs to be in each slot to turn on Smelting Furnace, Max 4 Stacks of 10, Hit F "Key" to turn on.
 <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/836add17-139e-4f71-8de9-28b516783331.png" width="400x400" />
 
  - Use A stack of 10 Nuggets on the Crafting Anvil to make Bars
