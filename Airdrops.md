@@ -1,6 +1,6 @@
 ## General
 
-Airdrops are a dynamic event on Redemption that can provide players with valuable loot. These events are similar to helicopter crashes but differ in the nature of their loot and the way they occur. Airdrops present a high-risk, high-reward opportunity, as they often attract both zombies, various animals and other players eager to claim the contents.
+Airdrops are a dynamic event on Redemption that occur once every **45 minutes** and can provide players with extremely valuable loot. These events are similar to helicopter crashes but differ in the nature of their loot and the way they occur. Airdrops present a high-risk, high-reward opportunity, as they often attract both zombies, various animals and other players eager to claim the contents.
 
 Airdrops contain a variety of equipment, weapons, and sometimes even rare items, making them a prime target for all well-prepared survivors.
 
