@@ -25,7 +25,7 @@
 | Mortar mix | 12 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/11635962-227a-4168-9e23-6ec8925bb2ea.png" width="300x300" />|
 |  Cement mix | 13 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/42b277eb-a1df-467a-8c6b-bb69af20c177.png" width="300x300" />|
 |  Black Frost Seeds | 14 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/544d8afd-7cec-4edc-aad8-4b089b554b12.png" width="300x300" />|
-|  Heavey Vest With Pouches | 15 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/971b0743-4ef6-4009-b62a-327c0a3a3d21.png" width="300x300" />|
+|  Heavy Vest With Pouches | 15 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/971b0743-4ef6-4009-b62a-327c0a3a3d21.png" width="300x300" />|
 |  Altyn | 16 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/1d5842dd-beb5-46a6-8849-73e797277417.png" width="300x300" />|
 | Mar10 With scope and mag | 17 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/2b331497-1b5c-4e55-a073-af8f5269d241.png" width="300x300" />|
 | PKP With Mag | 18 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/3c072e06-4fcb-4c1e-b3b1-3c4936e34e59.png" width="300x300" />|
