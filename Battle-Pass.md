@@ -31,7 +31,7 @@
 | PKP With Mag | 18 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/3c072e06-4fcb-4c1e-b3b1-3c4936e34e59.png" width="300x300" />|
 | Raid Hatchet | 19 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/15b99f66-756a-4f6f-ab08-f8c7d87b8e24.png" width="300x300" />|
 | Raid Fireaxe | 20 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/b08dcac0-d62c-409c-9ca8-c98a8cb0ea8c.png" width="300x300" />|
-| Raid Sledge | 21 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/c715bfb6-3f46-43e4-8513-7c3d1c70d6ed.png" width="300x300" />|
+| Raid Sledgehammer | 21 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/c715bfb6-3f46-43e4-8513-7c3d1c70d6ed.png" width="300x300" />|
 | Teir 6 Keycard | 22 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/5c501b32-e61f-471b-b393-d0c72a0bf67f.png" width="300x300" />|
 | Kivvari With scope and mag | 23 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/3afa0d32-ccb7-4dc5-a63f-c0b45f55bd6d.png" width="300x300" />|
 | Homemade C4 | 24 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/76e54408-2059-43b8-891a-a0963f08bc24.png" width="300x300" />|
