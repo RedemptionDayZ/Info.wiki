@@ -14,4 +14,4 @@ To be able to find this boxes there will be a big beam of blue light in the sky 
 - Make sure you Grab your item before the box closes or you will lose that Item. 
 
 ### Locations
-You Will Have the box locations on your own. 
+You Will Have find the mystery box locations on your own. 
