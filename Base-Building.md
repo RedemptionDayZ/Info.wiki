@@ -57,7 +57,7 @@ To operate the cement mixer, you need 2 bags of concrete mix, a car/truck batter
 
 ## Codelocks
 
-Codelocks can only be found at Industrial Areas, Sheds and Airdrops.
+Codelocks can only be found anywhere through out the map.
 
 They can be combined to fully built doors, hatches or a deployed tent.
 
