@@ -31,10 +31,12 @@ New to flying or need a refresher? Check out this tutorial on how to fly Red Fal
 | MIl MI-2 <br><br> Blue, Hornet, Military | 5 | 600<br><br>1 Flight Case  |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/03ea251c-4dbc-4c51-aab5-c25dbe066a88.png" width="300x300" />|
 | EC135 <br><br> Green, Black Camo | 6 | 800<br><br>1 Flight Case  |<img src="https://imgur.com/AwPcquk.png" width="300x400" />|
 | Bell 429 <br><br> Black, Medic, Police, Uganda, Zombie | 6 | 600<br><br> 1 Flight Case |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/29c5171e-c1f1-4f46-bf13-258eda4dc316.png" width="300x300" />|
-| CH47 <br><br> Green | 10 | 1000<br><br> 8x Flight Case |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/6093ceef-b557-4457-9c18-8b079bfa3d8e.png" width="300x300" />|
+| S76 <br><br> Woodland | 6 | 600<br><br> 1 Flight Case |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/32374d05-51e5-4772-95bb-3a23be710f40.png" width="300x300" />|
+| Heli S76 <br><br> Black | 6 | 600<br><br> 1 Flight Case |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/6993934d-7e0b-4f1d-84a7-ba9de9fb62c0.png" width="300x300" />|
+| UH1H <br><br> Black | 8 | 600<br><br> 1x Flight Case |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/6093ceef-b557-4457-9c18-8b079bfa3d8e.png" width="300x300" />|
+| CH47 <br><br> Green | 10 | 1000<br><br> 8x Flight Case |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/e2705b0e-8eac-4f79-964a-be4be9f6b01d.png" width="300x300" />|
 | Blackhawk <br><br> Green, Black, Weed, Woodland | 12 | 800<br><br> 2 Flight Case|<img src="https://github.com/RedemptionUK/RedemptionWiki/blob/main/Wiki/Blackhawk.png" width="300x400" />|
 | CH53E <br><br> White | 26 | 1000<br><br> 2x Flight Case |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/67fb5074-606e-4de1-a137-c345b8ce4855.png" width="300x300" />|
-
 
 
 ## Civilian Vehicles
