@@ -3,7 +3,7 @@
 <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/eb604073-b6fd-424e-938e-df5263bc01c1.png" width="500x500" />
 
 
- - Your reward will be collected in your inventory .
+ - Your reward will be collected in your inventory, But if your inventory is full you will not receive the reward, And we will not comp for this.
 <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/6754e017-e8c3-482b-893d-76535231210a.png" width="500x500" />
 
 
