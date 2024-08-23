@@ -1,5 +1,5 @@
 ### **ATM Robbery**
-**ATM Robbery** is a mod by LBmaster - ATMs are all across the map and spawn dynamically per server restart. You will need to go to the locations and check to see if they are active or not. There must be a total of 20 Players on to do a Robbery.
+**ATM Robbery** is a mod by LBmaster - ATMs are all across the map and spawn dynamically per server restart. You will need to go to the locations and check to see if they are active or not. There must be a total of 25 Players on to do a Robbery.
 
 
 ATMs look the same as the ones inside of our Pulk, Klen & Altar Safezones.
