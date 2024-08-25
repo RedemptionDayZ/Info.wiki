@@ -12,6 +12,11 @@ Try to place the **Flag Pole Kit** down in a location that outsiders cannot acce
 
 Once placed, you and your group will have access. Be sure to have all players promoted to member or above otherwise they cannot use your territory.
 
+## No Build Zone
+
+With in the map there is some locations that is a no build zone these are listed and shown here 
+> <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/f4eae56c-95d9-415b-86c5-01c72370a402.png" width="1000x1000" />
+
 ## Tools
 
 ## All tools that are necessary to set up a base:
