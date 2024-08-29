@@ -2,10 +2,10 @@
 
 Toxic zones are marked on the map in yellow, they are your best chance of the highest tier loot on the server, such as Suppressors, Heavy Vests and even high tier weapons!
 
-The Toxic Zone is located at **Tisy Radar Station** (_Shown Below_)
+The Toxic Zone is located just **North of Tri Kresta Millitary** (_Shown Below_)
 
 
-![image](https://github.com/RedemptionDayZ/Info/assets/157832761/fb8c6600-cc9e-430d-90b1-327a7131e99f)
+![image](https://github.com/user-attachments/assets/f032adbf-7dc8-4438-b78a-737e64b0db41)
 
 
 ### Items Needed to enter
@@ -20,7 +20,7 @@ The Toxic Zone is located at **Tisy Radar Station** (_Shown Below_)
 
 
 ## Map Marker
-![image](https://github.com/RedemptionDayZ/Info/assets/157832761/5ca862c5-7ca4-4d0a-bcb4-ad80165be2b0)
+![image](https://github.com/user-attachments/assets/80aeff24-74b9-40d6-8da6-b35c46c4593f)
 
 
 
