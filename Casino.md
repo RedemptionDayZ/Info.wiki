@@ -53,7 +53,7 @@ This one you can change how much you want to bet.   Goal is to pick a number and
 
 ## BlackJack
 
-Just about everyone knows how to play blackjack but if you dont all you need to do to win is hope to get as close to 21 without going over and beating the dealer.  You can choose to hold the cards you have or ask for another card to try and get to or close to 21, But remember so is the dealer and you need to beat the dealer to win.
+Just about everyone knows how to play blackjack, but if you don't all you need to do to win is get as close to 21 without going over, and and beat the dealer.  You can choose to hold the cards you have or ask for another card to get close to 21, but remember, the dealer is playing too and you need to beat the dealer to win.
 
 <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/6ff875ea-2e53-4469-b7b9-7df49305c0c3.png" width="500x500" />
 
