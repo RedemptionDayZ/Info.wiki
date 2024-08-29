@@ -2,13 +2,13 @@
 
 ## ATM Inside
  
-Once inside the world's finest Redemption casino, You can find two ATMs to withdraw your hard-earned money. This ATM can only be used to pull money out.
+Once inside the world's finest Redemption casino, you can find two ATMs to withdraw your hard-earned money. This ATM can only be used to pull money out.
 
 > <![image](https://github.com/user-attachments/assets/844c1192-1650-48b1-b4ba-baa8ca27fce1)>
 
 ## Casino Loction
 
-The location of the Casino is just northeast of Lopatino. This location is a safe zone but does not apply to camping the zone like normal traders do.
+The location of the Casino is just northeast of Lopatino. This location is a safe-zone, but the normal rules against safe-zone camping do not apply outside the Casino.
 
 > <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/1bed6752-b237-488a-9628-da81d5d0495e.png" width="800x800" />
 
@@ -26,7 +26,7 @@ You will be able to fast travel from any Safe Zone but keep in mind that this is
 
 ## Player Chips
 
-For you to play these games they do require you to take your money and exchange them for player chip.
+In order to play these games, you must exchange your money for Casino chips.
 
 <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/1f16f881-2453-401d-a78c-447225b38c9e.png" width="500x500" />
 
