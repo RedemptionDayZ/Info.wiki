@@ -59,7 +59,7 @@ Just about everyone knows how to play blackjack but if you dont all you need to 
 
 ## Redemptions Double Or Nothing
 
-Here you are not betting with money, here you are putting items in and spinning the wheel to try and double that item.  Just about all item can be doubled.  (Items that can't be doubled is Money, Raid Tools, and Tappers)
+Here you are not betting with money, you are putting items in and spinning the wheel to try and double that item.   Most items can be doubled (Items that cannot be doubled are: Money, Raid Tools, Keycards, Dogtags and/or Tappers).
 
 <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/473c4a1c-d97e-4901-a59f-0cad61e41f0f.png" width="500x500" />
 
