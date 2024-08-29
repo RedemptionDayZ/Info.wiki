@@ -35,7 +35,7 @@ In order to play these games, you must exchange your money for Casino chips.
 
 ## Rat Race
 
-Think of this like horse racing or dog racing.   Goal is to bet on a rat and hope that rat wins. Each rat has there own winning odds and payouts.
+Think of this like horse racing or dog racing. The goal is to bet on a rat and hope that rat wins. Each rat has their own winning odds and payouts.
 
 <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/c15dc9dc-e941-4d27-bc83-ef311f118c9a.png" width="500x500" />
 
