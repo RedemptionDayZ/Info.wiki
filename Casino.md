@@ -2,25 +2,25 @@
 
 ## ATM Inside
  
-Once inside the world's finest Redemption casino You can find two ATM that u can with draw your hard earned money.  This ATM can only be used to pull money out.
+Once inside the world's finest Redemption casino, You can find two ATMs to withdraw your hard-earned money. This ATM can only be used to pull money out.
 
 > <![image](https://github.com/user-attachments/assets/844c1192-1650-48b1-b4ba-baa8ca27fce1)>
 
 ## Casino Loction
 
- Location of the Casino is just North East of Lopatino. This location is a Safe Zone but does not apply for camping the zone like normal Traders.
+The location of the Casino is just northeast of Lopatino. This location is a safe zone but does not apply to camping the zone like normal traders do.
 
 > <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/1bed6752-b237-488a-9628-da81d5d0495e.png" width="800x800" />
 
 ## Casino Fast Travel
 
-You will be able to fast travel from any Safe Zone but keep in mind that this is a one way trip and you will not be able to fast travel back.
+You will be able to fast travel from any Safe Zone but keep in mind that this is a one-way trip and you will not be able to fast travel back.
 
 > <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/083162b9-9a29-4906-92de-af37dd93fd2c.png" width="800x800" />
 
 
-## Types of games For winning money
-| Rat Race | Dice | Black Jack | Spin To Win
+## Types of games for winning money
+| Rat Race | Dice | Blackjack | Spin To Win
 | :-: | :-: | :-: | :-: |
 |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/01aedbda-4fe5-4272-92dc-f9063d70f91b.png" width="500x500" />|<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/cd149d75-1052-495e-8f08-476942fcd6b1.png" width="500x500" />|<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/129e514d-45f6-4e0f-96b5-b635b7dc3255.png" width="500x500" />|<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/36583fb1-ae3f-41f9-a9d2-8437518b8706.png" width="500x500" />|
 
