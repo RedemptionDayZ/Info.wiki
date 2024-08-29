@@ -45,7 +45,7 @@ This one is fairly easy just spin the wheel and hope to land on the jackpot/or w
 
 <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/6ec5f6fc-c0a5-48b7-a6ae-e521f2cc40bc.png" width="500x500" />
 
-##Dice
+## Dice
 
 This one you can change how much you want to bet.   Goal is to pick a number and hope that the dice lands on this number
 
