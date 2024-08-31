@@ -35,5 +35,4 @@ Place the raid alarm battery in the back. (Be sure to have enough room for the b
 
 ## Step By Step Video
 
-https://youtu.be/3LVSIk_3KFc?si=lmwDz_TGqGz9STXq
-
+**For a visual guide, watch this tutorial: [Raid Alert with webhook setup.](https://youtu.be/3LVSIk_3KFc?si=lmwDz_TGqGz9STXq).**
