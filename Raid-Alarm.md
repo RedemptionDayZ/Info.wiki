@@ -8,7 +8,7 @@ Take the sender in your hands and place on the base
 
 ## Raid Alarm Assembly
 
-Place the raid alarm battery in the back. (Be sure to have enough room for the battery).  After the batter is hooked up use pliers on the front to assemble.
+Place the raid alarm battery in the back. (Be sure to have enough room for the battery).  After the battery is hooked up use pliers on the front to assemble.
 
 > <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/4370092f-d011-4ed8-b239-f6e815793d10.png" width="800x800" />
 
