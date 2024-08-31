@@ -32,7 +32,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Assault Rifles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Assault-Rifles)
 
 ### Other Features
-- [Casino](https://github.com/RedemptionDayZ/Info/wiki/Casino)
+- [Casino](https://github.com/RedemptionDayZ/Info/wiki/Raid-Alarm)
 - [Casino](https://github.com/RedemptionDayZ/Info/wiki/Casino)
 - [Mystery Box](https://github.com/RedemptionDayZ/Info/wiki/Mystery-Box) 
 - [3D Printer](https://github.com/RedemptionUK/RedemptionWiki/wiki/3D-Printer)
@@ -48,7 +48,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Money Making](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-Making)
 - [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems)
 - [Mining](https://github.com/RedemptionDayZ/Info/wiki/Mining)
-
+https://github.com/RedemptionDayZ/Info/wiki/Raid-Alarm
 ### Will be coming back soon 
 - [Capture The Flag](https://github.com/RedemptionUK/RedemptionWiki/wiki/Capture-The-Flag)
 - [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
