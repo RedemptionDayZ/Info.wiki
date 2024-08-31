@@ -33,3 +33,7 @@ Place the raid alarm battery in the back. (Be sure to have enough room for the b
  - When the attackers fully complete the raid and get to your raid alarm, they can dismantle it to turn off alarm.
 > <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/d15f8e34-0761-49e8-a57d-8b6fbca8baa3.png" width="800x800" />
 
+## Step By Step Video
+
+https://youtu.be/3LVSIk_3KFc?si=lmwDz_TGqGz9STXq
+
