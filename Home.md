@@ -32,7 +32,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Assault Rifles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Assault-Rifles)
 
 ### Other Features
-- [Casino](https://github.com/RedemptionDayZ/Info/wiki/Raid-Alarm)
+- [Raid Alarm](https://github.com/RedemptionDayZ/Info/wiki/Raid-Alarm)
 - [Casino](https://github.com/RedemptionDayZ/Info/wiki/Casino)
 - [Mystery Box](https://github.com/RedemptionDayZ/Info/wiki/Mystery-Box) 
 - [3D Printer](https://github.com/RedemptionUK/RedemptionWiki/wiki/3D-Printer)
