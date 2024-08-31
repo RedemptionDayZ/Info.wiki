@@ -33,6 +33,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 
 ### Other Features
 - [Casino](https://github.com/RedemptionDayZ/Info/wiki/Casino)
+- [Casino](https://github.com/RedemptionDayZ/Info/wiki/Casino)
 - [Mystery Box](https://github.com/RedemptionDayZ/Info/wiki/Mystery-Box) 
 - [3D Printer](https://github.com/RedemptionUK/RedemptionWiki/wiki/3D-Printer)
 - [Virtual Garage](https://github.com/RedemptionUK/RedemptionWiki/wiki/Virtual-Garage)
