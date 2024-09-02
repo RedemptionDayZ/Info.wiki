@@ -25,7 +25,7 @@
 
  - Tier 1 door/gate = 1x Raid Hatchet / FireAxe / Slegde or 1x Heavy or 1x Homemade
  - Tier 2 door/gate = 1x Raid FireAaxe / Sledge   or 1x Heavy or 2x Homemade
- - Tier 3 door/gate = 1x Raid Sledge or 1x heavy or 2x Homemade
+ - Tier 3 door/gate = 1x Raid Sledge or 1x heavy and 1x Homemade or 3x Homemade
  - Tier 1 window      = 1x Raid Hatchet / FireAxe / Sledge
  - Tier 2 window     = 1x Raid FireAxe / Sledge
  - Tier 3 window     = 1x Raid Sledge
