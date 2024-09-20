@@ -1,3 +1,7 @@
+## Buying Vehicles
+When you Buy a Car or a Heli and you'll get a receipt in your inventory. 
+You can throw the receipt (yes, you’re right, throw it like a PokeBall) and it will deploy the car when it reaches the ground. Make sure the area where you are placing it is clear, also make sure you are outside of the saft zone or it will not spawn in. 
+
 ## Car Codelock 
 
 ### Setup
@@ -42,6 +46,8 @@ New to flying or need a refresher? Check out this tutorial on how to fly Red Fal
 ## Civilian Vehicles
 <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/369a2f16-c3b1-43bd-a659-9f77b56ec27c.png" width="1000x1000" />
 
+
+
 These vehicles can be bought at the Safezone Trader and at the Car Trader in **NWAF**.
 
 | Name | Seats | Storage Slots _and Additional Storage_ | Preview 
@@ -72,6 +78,17 @@ These armoured Vehicles can only be bought at the Car Trader in **NWAF**.
 | Gaz Tigr <br><br> | 4 | 600 <Br><Br> _2 Weapons & Handsaw_ |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/e308215d-3689-46ba-94ec-97113cbfcc0c.png" width="300x400" />|
 | HMMWV M115A1 <br><br> | 4 | 600 <Br><Br> _Barrel_|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/2d02f944-b6ee-4d82-9e74-6d893deb2f76.png" width="300x400" />|
 | Hmvee <br><br> | 4 | 1000 <Br><Br> _ 2x Barrel_|<img src="https://github.com/user-attachments/assets/4c965039-205f-4749-8dd4-ccdf17962e9a" width="300x400" />|
+| BlackMamba <br><br> | 4 | 1000 <Br><Br> _ 2x Barrel_|<img src="https://github.com/user-attachments/assets/7763a420-a1cf-43d9-9c79-4bc14b7c06c1" width="300x400" />|
+| LAPV <br><br> | 8 | 1000 <Br><Br> _ Gun slots_|<img src="https://github.com/user-attachments/assets/be619e21-2ace-4cc3-84fb-41f19dfbd079" width="300x400" />|
+| MRAP Cougar <br><br> | 7 | 1000 <Br><Br> _ Gun slots_|<img src="https://github.com/user-attachments/assets/84e817e3-33f6-4705-8f28-1f1b8e3889dc" width="300x400" />|
+| MRAP Punisher <br><br> | 5 | 1000 <Br><Br> _ Military case_|<img src="https://github.com/user-attachments/assets/0b3b9d5f-6bcb-4181-9013-014c77c2ea00" width="300x400" />|
+| MercedesZetros <br><br> | 13 | 1000 <Br><Br> _ 4x Barrel_|<img src="https://github.com/user-attachments/assets/3d9f766b-41f9-4955-8da1-c16e83c5cdf1" width="300x400" />|
+| HEMTT <br><br> | 16 | 1000 <Br><Br> _ None_|<img src="https://github.com/user-attachments/assets/a39fc7e3-d645-4964-a40c-3d3c9c0b77da" width="300x400" />|
+
+
+
+
+
 
 
 
