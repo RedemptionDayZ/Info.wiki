@@ -1,6 +1,6 @@
 ## Buying Vehicles
 When you Buy a Car or a Heli and you'll get a receipt in your inventory. 
-You can throw the receipt (yes, you’re right, throw it like a PokeBall) and it will deploy the car when it reaches the ground. Make sure the area where you are placing it is clear, also make sure you are outside of the saft zone or it will not spawn in. 
+You can throw the receipt (yes, you’re right, throw it like a PokeBall) and it will deploy the car when it reaches the ground. Make sure the area where you are placing it is clear, also make sure you are inside of the safe zone when you throw it. 
 
 ## Car Codelock 
 
