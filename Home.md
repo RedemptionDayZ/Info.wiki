@@ -48,6 +48,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Money Making](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-Making)
 - [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems)
 - [Mining](https://github.com/RedemptionDayZ/Info/wiki/Mining)
+- [P2P](https://github.com/RedemptionDayZ/Info/wiki/P2P)
 
 ### Will be coming back soon 
 - [Capture The Flag](https://github.com/RedemptionUK/RedemptionWiki/wiki/Capture-The-Flag)
