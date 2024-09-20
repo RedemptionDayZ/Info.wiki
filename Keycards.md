@@ -16,7 +16,8 @@
 | **TIER 2** | NEAF, Balota Air Feild | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/3b7e7135-6234-4c73-a686-411ad676b347.png" width="300x300" />| 
 | **TIER 3** | Black Market Lopatino | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/0e1ebc2e-4494-4099-a62e-108d645ebbc6.png" width="300x300" />| 
 | **TIER 4**|  NWAF | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/52e5db9d-1a30-4d1a-a07a-0445a4029be0.png" width="300x300" />| 
-| **TIER 5**| Tisy | Tier 4 Weapons |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/0375fed2-c7fc-4823-9cc7-ac427e2cbfb2.png" width="300x300" />| 
+| **TIER 5**| Tisy | Tier 4 Weapons |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/0375fed2-c7fc-4823-9cc7-ac427e2cbfb2.png" width="300x300" />|
+
 
 ## Key Room Locations
 
