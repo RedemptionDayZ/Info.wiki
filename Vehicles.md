@@ -71,6 +71,9 @@ These armoured Vehicles can only be bought at the Car Trader in **NWAF**.
 | Ford Velociraptor 6x6<br><br>_Available in Blue, ChromeBlue, Purple, Orange_ | 4 | 1000<br><br> 2 barrels, jerrycan, sheet metal, planks, wooden log, sea chest, backpack, grindign stone kit |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/fc3047a5-4b44-4eb4-9606-d0c1ade856e2.png" width="300x400" />|
 | Gaz Tigr <br><br> | 4 | 600 <Br><Br> _2 Weapons & Handsaw_ |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/e308215d-3689-46ba-94ec-97113cbfcc0c.png" width="300x400" />|
 | HMMWV M115A1 <br><br> | 4 | 600 <Br><Br> _Barrel_|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/2d02f944-b6ee-4d82-9e74-6d893deb2f76.png" width="300x400" />|
+| Hmvee <br><br> | 4 | 1000 <Br><Br> _ 2x Barrel_|<img src="https://github.com/user-attachments/assets/4c965039-205f-4749-8dd4-ccdf17962e9a" width="300x400" />|
+
+
 
 
 
