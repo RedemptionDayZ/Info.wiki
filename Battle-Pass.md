@@ -33,7 +33,7 @@
 | Raid Fireaxe | 20 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/717b208b-9b7e-4b61-b28a-ef3b93b199be.png" width="300x300" />|
 | Raid Sledgehammer | 21 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/5a86fe87-40d6-4f1a-8851-038ac26973b1.png" width="300x300" />|
 | Blister Pack Chip Red | 22 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/66f3d13f-ffa8-441a-8208-2b0c5e72da48.png" width="300x300" />|
-| Kivvari With scope and mag | 23 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/9fc35f01-e028-43f4-9025-7aaecf6b9b9a.png" width="300x300" />|
+| Kivaari With scope and mag | 23 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/9fc35f01-e028-43f4-9025-7aaecf6b9b9a.png" width="300x300" />|
 | Homemade C4 | 24 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/2a2e8980-5ce0-4744-914a-f77b5476609c.png" width="300x300" />|
 | Heavy C4 | 25 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/15c8a58b-70e7-4653-a626-3e58913ff02b.png" width="300x300" />|
 | M200 | 26 | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/842902f4-4a5b-4957-8d0a-d8754c00b621.png" width="300x300" />|
