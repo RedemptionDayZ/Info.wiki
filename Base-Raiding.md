@@ -39,7 +39,7 @@
 
 ### Raiding Rules
 
- - Raiding is 24/7
+ - C4/Raid Tools is WEEKEND ONLY/Friday-16:00 to Monday-00:00 (UK/Server Times)
  - A raid starts when the first C4 has been placed on the door
  - Once a door has been destroyed, the defenders cannot build anything inside their base for 45 minutes
  - The 45 minute timer is restarted each time a door/gate is destroyed
