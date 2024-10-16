@@ -32,6 +32,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Assault Rifles](https://github.com/RedemptionUK/RedemptionWiki/wiki/Assault-Rifles)
 
 ### Other Features
+- [Capture The Flag](https://github.com/RedemptionUK/RedemptionWiki/wiki/Capture-The-Flag)
 - [Raid Alarm](https://github.com/RedemptionDayZ/Info/wiki/Raid-Alarm)
 - [Casino](https://github.com/RedemptionDayZ/Info/wiki/Casino)
 - [Mystery Box](https://github.com/RedemptionDayZ/Info/wiki/Mystery-Box) 
@@ -51,6 +52,5 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [P2P](https://github.com/RedemptionDayZ/Info/wiki/P2P)
 
 ### Will be coming back soon 
-- [Capture The Flag](https://github.com/RedemptionUK/RedemptionWiki/wiki/Capture-The-Flag)
 - [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
 > If you find any outdated information, please notify us in our discord. 
