@@ -11,6 +11,31 @@
 | Raid Lockpick | Used to raid locked Vehicles | 10 minutes|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/0e7f955b-093f-4000-9b16-a73f6d3794f4.png" width="150x150" /> |
 | Garage Hacking Tool | Used to hack garages | 10 minutes |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/dda9b3ea-8e26-43f0-bebc-c5c2f236232d.png" width="170x175" /> |
 
+***
+
+### Storage Raiding 
+
+ - How To Use 
+
+ -```First is to find raiding table and batterys```
+
+<img src="https://github.com/user-attachments/assets/81e54531-9d4c-40e2-8e90-c01554d0b590" width="500x500" />
+
+ -```Once you have these it will take a total of two batteries for the tablet to be usable.  It does hold up to 5 batteries at one time.```
+
+ -```To start the hack you will need to go up to the storge click and hold for 10 seconds.  Once done it will show up on your screen```  
+<img src="https://github.com/user-attachments/assets/ebc9ddf3-f9a3-485d-a96b-2e4d70251b72" width="500x500" />
+<img src="https://github.com/user-attachments/assets/a392ef51-d830-4304-8e4c-49474917b5d8" width="500x500" />
+
+ -```Next is to stay with in 10 meters of the storge that is being hacked without dropping or putting the tablet in your inventory (This takes 10 mins to hack one storge).  If you do go to far or drop the tablet it will stop the hack and you will need to start it again (This does not reset the hack time and you can keep going from where u left off).```
+
+<img src="https://github.com/user-attachments/assets/8916604b-bc12-49ad-bb9e-ca107d36eebe" width="500x500" /> 
+<img src="https://github.com/user-attachments/assets/2839206a-e817-403f-85f9-7f59bea68f54" width="500x500" /> 
+<img src="https://github.com/user-attachments/assets/1ec74e63-fd0d-4e7c-b080-e15a7bbc3333" width="500x500" /> 
+
+
+
+
 
 ***
 
