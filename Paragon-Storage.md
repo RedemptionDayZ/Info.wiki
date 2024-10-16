@@ -24,4 +24,6 @@
 | Double Gun Case | Yes | 12 gun | <img src="https://github.com/user-attachments/assets/1376ec34-68ea-4215-9e12-356856ff7d31" width="300x300" />|
 | Gun Case | Yes | 6 gun | <img src="https://github.com/user-attachments/assets/eaa742e9-09f9-4aae-a894-998cf9980e86" width="300x300" />|
 
+## Code Lock
+ - You must have the storge open to attach the code lock.
 
