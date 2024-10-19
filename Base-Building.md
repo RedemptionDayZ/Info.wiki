@@ -89,10 +89,6 @@ These restrictions are enforced. Please adhere to these rules to contribute to a
  - They also must adhere to the plotpole radius limit to avoid despawning (as above)
 
  **Basic Base Building:**
-> <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/81505a3a-9308-498c-9d74-10fe70257750.png" width="1000x1000" />
-
- - You must be able to lay down and do a 360 between hallways without glitching through a wall
- - When building your base just test it yourself, if you cant 360, its illegal
  - No stacking walls, tents or base build items
  - No blocking tent doors with walls - Players width minimum
  - All loot must be accessible by raiding (any un-raidable walls/tents hiding loot or blocking entrances will be deleted)
@@ -107,17 +103,12 @@ These restrictions are enforced. Please adhere to these rules to contribute to a
  - No blocking main roads/bridges
 
  **CodeLocks:**
- - Maximum of x16 code locks per base
+ - Maximum of x20 code locks per base
  - x12 code locks for doors/gates
- - x4 code locks for tents
+ - x8 code locks for Storages
  - Do not share your base codes with other clans/groups/players
  - No comp will be offered for any loss under these circumstances
 
- **Bases must be realistic and they must adhere to the laws of gravity:**
-> <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/d1d3246d-4361-4197-91fe-d4c072d90d75.png" width="700x700" />
- - No sea bases or sky bases
- - Bases may be built on lakes/rivers/ponds but must have foot access from the ground
- - x1 unsupported floor panel is allowed, anything over MUST have support
 
 
 If unsure about any of these rules, Please reach out to the staff team via a ticket in discord. 
