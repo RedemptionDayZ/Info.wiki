@@ -33,6 +33,7 @@ This wiki was created to help new and experienced DayZ players understand the ec
 
 ### Other Features
 - [Paragon-Storage](https://github.com/RedemptionDayZ/Info/wiki/Paragon-Storage)
+- [Paragon-Storage](https://github.com/RedemptionDayZ/Info/wiki/Paragon-Storage)
 - [Capture The Flag](https://github.com/RedemptionUK/RedemptionWiki/wiki/Capture-The-Flag)
 - [Raid Alarm](https://github.com/RedemptionDayZ/Info/wiki/Raid-Alarm)
 - [Casino](https://github.com/RedemptionDayZ/Info/wiki/Casino)
