@@ -50,9 +50,12 @@ This wiki was created to help new and experienced DayZ players understand the ec
 - [Toxic Zone](https://github.com/RedemptionDayZ/Info/wiki/Toxic-Zones)
 - [Money Making](https://github.com/RedemptionUK/RedemptionWiki/wiki/Money-Making)
 - [Gems](https://github.com/RedemptionUK/RedemptionWiki/wiki/Gems)
-- [Mining](https://github.com/RedemptionDayZ/Info/wiki/Mining)
 - [P2P](https://github.com/RedemptionDayZ/Info/wiki/P2P)
+- [Better Inspect](https://github.com/RedemptionDayZ/Info/wiki/Better-Inspect)
 
 ### Will be coming back soon 
 - [Loot Spawns](https://github.com/RedemptionUK/RedemptionWiki/wiki/Loot-Spawns)
-> If you find any outdated information, please notify us in our discord. 
+> If you find any outdated information, please notify us in our discord.
+
+### Removed  
+- [Mining](https://github.com/RedemptionDayZ/Info/wiki/Mining)
