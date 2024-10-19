@@ -22,6 +22,7 @@
 | **TIER 3** | Pushtoska Chapel, Zaprudnoye Military | _Classified_ |<img src="https://github.com/user-attachments/assets/39e84a58-ffbe-4343-8a1c-f971872a3b68" width="300x300" />| 
 | **TIER 4**|  Bash | _Classified_ |<img src="https://github.com/user-attachments/assets/e3f03207-f721-4e61-af30-fb444aba3f7f" width="300x300" />| 
 | **TIER 5**| Tisy | _Classified_ |<img src="https://github.com/user-attachments/assets/7bbc0c33-6be5-4e2d-899d-2ddcc5b8181c" width="300x300" />|
+| **Toxic**| North of Tri Kresta Military | _Classified_ |<img src="https://github.com/user-attachments/assets/1c2fb4e4-9b86-44c3-b1c7-d0803e6f2eae" width="300x300" />|
 
 
 ## Key Room Locations
@@ -33,7 +34,7 @@
 | **TIER 3** | Grishino Police | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/9521967e-052e-4ed2-85af-e78ec2b3318f.png" width="300x300" />| 
 | **TIER 4**| Vybor Police | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/01414af4-38c2-4376-a525-09d602767a6d.png" width="300x300" />| 
 | **TIER 5**| Tisy Camo | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/aeb49a62-189d-4033-a304-466d32df9c2e.png" width="300x300" />|
-| **Toxic**| North of Tri Kresta Military | _Classified_ |<img src="https://github.com/user-attachments/assets/1c2fb4e4-9b86-44c3-b1c7-d0803e6f2eae" width="300x300" />| 
+
 
 
 
