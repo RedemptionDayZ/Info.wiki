@@ -91,11 +91,23 @@
  - Boosting is allowed (unlimted player boosts)
  - You CANNOT stand on top of a hovering helicopter (be realistic)
 
+**Vehicle usage during raids**
+ - Cars/Trucks/Anything with wheels
+ - These vehicles are permitted for transportation of players & loot
+ - Boosting off vehicles any of these vehicles is permitted as long as it follows the above rules
+
+```Helis```
+
+ - These vehicles are only permitted for transportation of players & loot
+ - THIS INCLUDES DROP OFFS ON BASE ROOFS (not sure why we have to state this but we do)
+ - No boosting off them, no hovering next to windows, no using them to plant C4 or anything in between
+
 **No griefing bases** <br>
  - This includes but is not exclusive to:
- - Dismantling structures you are not planning on taking
+ - You are only permitted to dismantle structures as a path to get inside a base (access only)
+ - The base structure must stay in tact, anything dismantled other than access is a rule violation
  - Dropping loot on the floor from any storage to purposely despawn it without taking the storage
- - This also includes deleting items using a trashcan (We can check logs)
+ - This also includes deleting items using a trashcan (we can check logs)
  - Taking over other clans/groups bases is disabled
  - You are not allowed to attach CodeLocks in other clans/groups bases
  - Do not block players in bases using vehicles
