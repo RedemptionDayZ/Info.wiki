@@ -47,4 +47,4 @@
 
 ## Redemption KeyCard Location Map 
 
-![image](https://github.com/user-attachments/assets/c03dda61-62a4-4614-a664-45ac778b6a91)
+![image](https://github.com/user-attachments/assets/50dfb150-56e7-42c3-b657-4ed9c7647f35)
