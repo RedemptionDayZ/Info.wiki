@@ -1,20 +1,20 @@
 
 # Vests 
 
-### Tier 1
+### 65%
 
 | Vest Type | Attachment Slots | Protection Value |  Preview |
 | :-: | :-: | :-: | :-: | 
 | Plate Carrier Vest| Holster, Pouches, 4 grenades | 65% Damage Reduction | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/2622eb08-b707-43ac-9adb-efeb57e6836d.png" width="300x400" /> |
 
-### Tier 2
+### 77%
 
 | Vest Type | Attachment Slots | Protection Value |  Preview |
 | :-: | :-: | :-: | :-: | 
 | Tactical Vest | Holster, Pouches, and Canteen | 77% Damage Reduction | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/549516fd-3045-4e1a-a8a1-e6396fb14c8e.png" width="300x400" /> |
 
 
-### Tier 3 
+### 85% 
 
 | Vest Type | Attachment Slots | Protection Value |  Preview |
 | :-: | :-: | :-: | :-: | 
@@ -24,19 +24,19 @@
 
 # Helmets 
 
-### Tier 1 
+### 60% 
 
 | Helmet Type | Attachment Slots | Protection Value |  Preview |
 | :-: | :-: | :-: | :-: | 
 | Assault Helmet | Visor | 60% Damage Reduction | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/c0b15f63-cdc2-4756-bcad-d539d96d28a7.png" width="300x400" /> |
 | Ops Core Helmet | NVG's + Torch | 60% Damage Reduction | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/2bb668a5-3423-4508-a794-c730cd78f545.png" width="300x400" /> |
 
-### Tier 2 
+### 75% 
 
 | Helmet Type | Attachment Slots | Protection Value |  Preview |
 | :-: | :-: | :-: | :-: | 
 | Ops-Core Armoured Helmet | N / A | 75% Damage Reduction | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/dbceacb3-44a6-4c20-8157-7d20363b0b86.png" width="300x400" /> |
-### Tier 3
+### 85%
 
 | Helmet Type | Attachment Slots | Protection Value |  Preview |
 | :-: | :-: | :-: | :-: | 
