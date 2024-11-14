@@ -3,10 +3,7 @@
 | Raid Tool| Details | Raid Time |  Preview | 
 | :-: | :-: | :-: | :-: |
 | Homemade Breaching Charge| Used to raid all tier doors <Br>  _(See [here](#Raid-Tool-Tiers ) for more info regarding C4)_ | 7 minutes |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/7889629a-ab61-4586-97ef-e72029b2fe4e.png" width="150x150"/> | 
-| Heavy Breaching Charge| Used to raid all tier doors <Br>  _(See [here](#Raid-Tool-Tiers ) for more info regarding C4)_  | 5 minutes|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/082d6eec-2bef-4fd7-a030-4f9c262b3e73.png" width="180x180" />| 
-| Raid Hatchet | Used to raid Tier 1 doors/windows | 7 mins  | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/ac29fdf1-c15e-48f8-a2f3-d9252a21e59b.png" width="100x100" /> | 
-| Raid FireAxe | Used to raid Tier 1/2 Doors and Windows | 10 minutes | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/1eefa457-c29d-4663-832c-0c01ea6c5010.png" width="100x100" /> | 
-| Raid Slegde | Used to raid Tier 1/2/3 Doors and Windows | 15 minutes | <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/1cecf2d4-fa67-4cb9-b15f-bd40b93573a6.png" width="100x100" /> | 
+| Heavy Breaching Charge| Used to raid all tier doors <Br>  _(See [here](#Raid-Tool-Tiers ) for more info regarding C4)_  | 5 minutes|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/082d6eec-2bef-4fd7-a030-4f9c262b3e73.png" width="180x180" />|  
 | Raid Hacksaw | Used to raid Tents | 10 minutes | <img src="https://github.com/RedemptionDayZ/Info/assets/157832761/69c0adb8-2093-4f51-844b-63ec282b8949.png" width="200x200" /> |
 | Raid Lockpick | Used to raid locked Vehicles | 10 minutes|<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/0e7f955b-093f-4000-9b16-a73f6d3794f4.png" width="150x150" /> |
 | Garage Hacking Tool | Used to hack garages | 10 minutes |<img src="https://github.com/RedemptionDayZ/Info/assets/157832761/dda9b3ea-8e26-43f0-bebc-c5c2f236232d.png" width="170x175" /> |
@@ -48,17 +45,15 @@
 
 ### Raid Tool Tiers 
 
-- Tier 1 door/gate = 1x Raid Hatchet / FireAxe / Slegde or 1x Heavy or 1x Homemade
-- Tier 2 door/gate = 1x Raid FireAaxe / Sledge   or 1x Heavy or 2x Homemade
-- Tier 3 door/gate = 1x Raid Sledge or 1x heavy or 2x Homemade
-- Tier 1 window      = 1x Raid Hatchet / FireAxe / Sledge
-- Tier 2 window     = 1x Raid FireAxe / Sledge
-- Tier 3 window     = 1x Raid Sledge
+- Tier 1 door/gate = 1x Heavy or 1x Homemade
+- Tier 2 door/gate = 1x Heavy or 2x Homemade
+- Tier 3 door/gate = 1x heavy or 2x Homemade
+
 
 
 > ### Important notes: 
 > - **Multiple C4 can be placed at one time**
-> - **Doors, Gates Windows, & Hatches can be raided**
+> - **Doors, Gates, & Hatches can be raided**
 
 ***
 
