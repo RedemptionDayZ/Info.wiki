@@ -7,7 +7,7 @@ Airdrops contain a variety of equipment, weapons, and sometimes even rare items,
 
 ## Possible Locations
 
-Airdrops can happen in various locations throughout the map, though they tend to favour large towns a military locations. You may see and hear a plane flying overhead when nearby the drop location. This will also be marked on your in game map. 
+Airdrops can happen in various locations throughout the map, such as military locations. You may see and hear a plane flying overhead when nearby the drop location. This will also be marked on your in game map. 
 
 ## Types of Airdrops
 
