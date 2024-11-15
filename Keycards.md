@@ -23,21 +23,13 @@
 
 | Keycard Level | Locations | Loot | Preview | 
 | :-: | :-: | :-: | :-: |
-| **TIER 1**| Gorka Police, Mogilevka Barn| Building Supplies |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/be24c4d9-b33b-475a-bfea-de129af654e5.png" width="300x300" />| 
-| **TIER 2** | Servegino Carousel, VMC Tower outside | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/5382362e-63d9-49cc-b80b-ee7d0a4502da.png" width="300x300" />| 
-| **TIER 3** | Grishino Police | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/9521967e-052e-4ed2-85af-e78ec2b3318f.png" width="300x300" />| 
-| **TIER 4**| Vybor Police | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/01414af4-38c2-4376-a525-09d602767a6d.png" width="300x300" />| 
-| **TIER 5**| Tisy Camo | _Classified_ |<img src="https://github.com/RedemptionDayZ/Info/assets/168939312/aeb49a62-189d-4033-a304-466d32df9c2e.png" width="300x300" />|
+
 
 
 
 
 > For exact locations see the map below
 
-
-## DNA KeyCard/Room Location Map
-
- <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/1ac82b65-14bb-458e-8768-4b8e494211a9.png" width="1500x1500" />
 
 ## Redemption KeyCard Location Map 
 
