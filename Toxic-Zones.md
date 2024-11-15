@@ -2,25 +2,24 @@
 
 Toxic zones are marked on the map in yellow, they are your best chance of the highest tier loot on the server, such as Suppressors, Heavy Vests and even high tier weapons!
 
-The Toxic Zone is located just **North of Tri Kresta Millitary** (_Shown Below_)
+The Toxic Zone is located just **Alter** (_Shown Below_)
 
 
-![image](https://github.com/user-attachments/assets/f032adbf-7dc8-4438-b78a-737e64b0db41)
+## Picture coming soon
 
 
 ### Items Needed to enter
 
 - A Gas Mask
 - A Gas Mask Filter
-
-![file (35)](https://github.com/RedemptionDayZ/Info/assets/157832761/4f9eb0ac-efa7-491d-8b50-4cdfb9d1c185)
+- Full NBC Suit
 
 
 ![file (36)](https://github.com/RedemptionDayZ/Info/assets/157832761/b30ab93f-ab1e-4497-8253-8878637c5606)
 
 
 ## Map Marker
-![image](https://github.com/user-attachments/assets/80aeff24-74b9-40d6-8da6-b35c46c4593f)
+Map Coming Soon
 
 
 
