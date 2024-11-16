@@ -22,8 +22,7 @@
 
 ## Redemption KeyCard Location Map 
 
-![image](https://github.com/user-attachments/assets/50dfb150-56e7-42c3-b657-4ed9c7647f35)
-
+![image](https://github.com/user-attachments/assets/948f995e-ae02-43bb-81d6-53790a58c0d0)
 
 
 ## Loot Room Keys
