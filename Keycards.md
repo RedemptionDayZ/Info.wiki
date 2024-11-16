@@ -9,7 +9,7 @@
 ## Keycard Locations 
 
 
-| Key room Level | Locations | Loot | Preview | 
+| Keycard room Level | Locations | Loot | Preview | 
 | :-: | :-: | :-: | :-: |
 | **TIER 1**| VMC, Gvozdno | _Classified_ |<img src="https://github.com/user-attachments/assets/b6588505-11f5-4ccb-9cbf-bd2415e5bc04" width="300x300" />| 
 | **TIER 2** | NEAF, Zelenogorsk Military | _Classified_ |<img src="https://github.com/user-attachments/assets/f2995924-12a8-466d-bbd4-4d48b6d94ba7" width="300x300" />| 
@@ -19,10 +19,22 @@
 | **Toxic**| North of Tri Kresta Military | _Classified_ |<img src="https://github.com/user-attachments/assets/1c2fb4e4-9b86-44c3-b1c7-d0803e6f2eae" width="300x300" />|
 
 
-## Keycard Room Locations
+## Loot Room Keys
 
-| Keycard Level | Locations | Loot | Preview | 
-| :-: | :-: | :-: | :-: |
+| Preview  |  
+| :-: |
+|<img src="https://github.com/user-attachments/assets/7bbc0c33-6be5-4e2d-899d-2ddcc5b8181c" width="300x300" />|
+|<img src="https://github.com/user-attachments/assets/7bbc0c33-6be5-4e2d-899d-2ddcc5b8181c" width="300x300" />|
+|<img src="https://github.com/user-attachments/assets/7bbc0c33-6be5-4e2d-899d-2ddcc5b8181c" width="300x300" />|
+|<img src="https://github.com/user-attachments/assets/7bbc0c33-6be5-4e2d-899d-2ddcc5b8181c" width="300x300" />|
+|<img src="https://github.com/user-attachments/assets/7bbc0c33-6be5-4e2d-899d-2ddcc5b8181c" width="300x300" />|
+|<img src="https://github.com/user-attachments/assets/7bbc0c33-6be5-4e2d-899d-2ddcc5b8181c" width="300x300" />|
+|<img src="https://github.com/user-attachments/assets/7bbc0c33-6be5-4e2d-899d-2ddcc5b8181c" width="300x300" />|
+|<img src="https://github.com/user-attachments/assets/7bbc0c33-6be5-4e2d-899d-2ddcc5b8181c" width="300x300" />|
+|<img src="https://github.com/user-attachments/assets/7bbc0c33-6be5-4e2d-899d-2ddcc5b8181c" width="300x300" />|
+|<img src="https://github.com/user-attachments/assets/7bbc0c33-6be5-4e2d-899d-2ddcc5b8181c" width="300x300" />|
+|<img src="https://github.com/user-attachments/assets/7bbc0c33-6be5-4e2d-899d-2ddcc5b8181c" width="300x300" />|
+|<img src="https://github.com/user-attachments/assets/7bbc0c33-6be5-4e2d-899d-2ddcc5b8181c" width="300x300" />|
 
 
 
