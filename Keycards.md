@@ -19,7 +19,7 @@
 | **Toxic**| North of Tri Kresta Military | _Classified_ |<img src="https://github.com/user-attachments/assets/1c2fb4e4-9b86-44c3-b1c7-d0803e6f2eae" width="300x300" />|
 
 
-## Key Room Locations
+## Keycard Room Locations
 
 | Keycard Level | Locations | Loot | Preview | 
 | :-: | :-: | :-: | :-: |
