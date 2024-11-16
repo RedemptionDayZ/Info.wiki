@@ -15,7 +15,7 @@ Once placed, you and your group will have access. Be sure to have all players pr
 ## No Build Zone
 
 With in the map there is some locations that is a no build zone these are listed and shown here 
-> <img src="https://github.com/RedemptionDayZ/Info/assets/168939312/f4eae56c-95d9-415b-86c5-01c72370a402.png" width="1000x1000" />
+> <img src="https://github.com/user-attachments/assets/0343c9ad-0ce8-4f9c-8aa9-d66460ccfc66" width="1000x1000" />
 
 ## Tools
 
