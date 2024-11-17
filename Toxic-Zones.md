@@ -5,7 +5,8 @@ Toxic zones are marked on the map in yellow, they are your best chance of the hi
 The Toxic Zone is located just **Alter** (_Shown Below_)
 
 
-## Picture coming soon
+## Picture 
+![image](https://github.com/user-attachments/assets/ba4b4a9d-3bc5-45db-b646-f1b02c496944)
 
 
 ### Items Needed to enter
@@ -15,12 +16,12 @@ The Toxic Zone is located just **Alter** (_Shown Below_)
 - Full NBC Suit
 
 
-![file (36)](https://github.com/RedemptionDayZ/Info/assets/157832761/b30ab93f-ab1e-4497-8253-8878637c5606)
+
+![image](https://github.com/user-attachments/assets/4922cdf5-5df1-43f6-9d01-f85ff99efc31)
 
 
 ## Map Marker
-Map Coming Soon
-
+![image](https://github.com/user-attachments/assets/60787bd8-6cc2-4ab2-a769-785489e21894)
 
 
 
