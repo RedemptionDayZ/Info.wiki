@@ -2,10 +2,9 @@
 
 ## Casino Loction
 
-The location of the Casino is at Alter Trader. This location is a safe-zone.
+The location of the Casino is at Green Mountain. This location is a safe-zone.
 
-> <img src="https://github.com/user-attachments/assets/9079707c-6f84-4e81-ad7d-9e4a27111787" width="800x800" />
-
+> <img src="https://github.com/user-attachments/assets/ff675ac4-8799-405e-bf06-da5fc8fd23ff" width="800x800" />
 
 ## Types of games for winning money
 | Rat Race | Dice | Blackjack | Spin To Win
